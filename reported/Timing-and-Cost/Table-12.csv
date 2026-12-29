@@ -1,0 +1,9 @@
+Model,Tasks,Wait starts,Pending cleared,Rollback after extension,Other passes
+Qwen7B-Inst,MBPP 400,2463,296,1852,261
+Qwen7B-Inst,MBPP 312 clean,1975,237,1492,200
+Qwen7B-Inst,HumanEval 160,1314,158,1069,71
+Qwen7B-Inst,HumanEval 69 clean,478,66,373,30
+CodeLlama7B,MBPP 400,2858,200,2213,246
+CodeLlama7B,MBPP 312 clean,2245,164,1724,196
+CodeLlama7B,HumanEval 160,1359,65,1116,56
+CodeLlama7B,HumanEval 69 clean,573,26,467,24

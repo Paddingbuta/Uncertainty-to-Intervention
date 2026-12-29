@@ -1,0 +1,4 @@
+Quota,Tasks/model,Difference (pp) [95% CI],Status
+10%,76,"0.261 [0.105, 0.444]",Post-hoc
+25%,191,"0.105 [-0.078, 0.288]",Original confirmation
+50%,382,"-0.078 [-0.314, 0.131]",Post-hoc

@@ -1,0 +1,6 @@
+Model,Random (%),E (s),E+U (s)
+Qwen3B,52.29,53.65,91.64
+DeepSeek1.3B,30.72,65.18,62.85
+CodeLlama7B,24.64,22.00,21.78
+Qwen7B Base,63.17,39.27,40.03
+Qwen7B Instruct,47.16,53.14,32.60

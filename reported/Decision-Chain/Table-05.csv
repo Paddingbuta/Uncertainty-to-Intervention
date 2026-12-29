@@ -1,0 +1,19 @@
+Model,Dataset,p,States,Difference [95% CI],Action tokens,Resample tokens
+codellama7b,MBPP,1,69,"-16.49 [-25.72, -7.97]",1161,1174
+codellama7b,MBPP,2,69,"-17.39 [-26.99, -8.51]",2075,2121
+codellama7b,MBPP,4,69,"-25.91 [-36.05, -16.30]",3935,3993
+codellama7b,HumanEval,1,31,"-0.81 [-8.87, 4.44]",1096,1133
+codellama7b,HumanEval,2,31,"-7.26 [-18.55, 1.61]",1954,2057
+codellama7b,HumanEval,4,31,"-12.90 [-25.00, -2.42]",3744,3884
+qwen7b base,MBPP,1,78,"-11.86 [-21.31, -2.40]",300,396
+qwen7b base,MBPP,2,78,"-18.43 [-27.56, -9.78]",564,716
+qwen7b base,MBPP,4,78,"-19.39 [-29.01, -10.10]",1093,1343
+qwen7b base,HumanEval,1,62,"-32.26 [-43.75, -21.17]",884,956
+qwen7b base,HumanEval,2,62,"-42.94 [-53.02, -32.86]",1618,1690
+qwen7b base,HumanEval,4,62,"-49.60 [-59.88, -38.91]",3073,3176
+qwen7b instruct,MBPP,1,76,"-15.30 [-24.67, -6.09]",777,827
+qwen7b instruct,MBPP,2,76,"-21.22 [-30.10, -12.50]",1387,1468
+qwen7b instruct,MBPP,4,76,"-26.15 [-35.03, -17.27]",2613,2793
+qwen7b instruct,HumanEval,1,65,"-17.31 [-26.92, -8.08]",845,895
+qwen7b instruct,HumanEval,2,65,"-33.65 [-44.04, -23.27]",1535,1647
+qwen7b instruct,HumanEval,4,65,"-43.46 [-54.42, -31.73]",2927,3104

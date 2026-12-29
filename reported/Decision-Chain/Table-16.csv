@@ -1,0 +1,17 @@
+Model,Dataset,Comparator,Tasks,Pairs,Difference [95% CI],Difference [adjusted CI],R/H
+Qwen3B,MBPP,Continue,66,264,"+2.27 [-1.52, +6.82]","+2.27 [-2.94, +9.85]",13/7
+Qwen3B,MBPP,Latest,66,264,"+1.52 [+0.00, +4.55]","+1.52 [+0.00, +7.58]",4/0
+Qwen3B,HumanEval,Continue,69,276,"+4.71 [+1.09, +9.06]","+4.71 [-0.36, +11.96]",16/3
+Qwen3B,HumanEval,Latest,69,276,"+0.72 [+0.00, +2.17]","+0.72 [+0.00, +3.62]",2/0
+DeepSeek1.3B,MBPP,Continue,79,316,"+0.95 [-1.90, +3.80]","+0.95 [-3.80, +5.38]",15/12
+DeepSeek1.3B,MBPP,Latest,79,316,"+0.32 [+0.00, +0.95]","+0.32 [+0.00, +1.58]",1/0
+DeepSeek1.3B,HumanEval,Continue,68,272,"-1.10 [-2.57, +0.00]","-1.10 [-3.31, +0.00]",2/5
+DeepSeek1.3B,HumanEval,Latest,68,272,0.00 [---],0.00 [---],0/0
+CodeLlama7B,MBPP,Continue,69,276,"+3.26 [-0.36, +7.61]","+3.26 [-1.45, +10.51]",11/2
+CodeLlama7B,MBPP,Latest,69,276,0.00 [---],0.00 [---],0/0
+CodeLlama7B,HumanEval,Continue,68,272,"-1.10 [-4.78, +1.47]","-1.10 [-7.26, +2.21]",3/6
+CodeLlama7B,HumanEval,Latest,68,272,0.00 [---],0.00 [---],0/0
+Qwen7B-Inst,MBPP,Continue,64,256,"-1.17 [-5.47, +3.12]","-1.17 [-7.42, +5.47]",9/12
+Qwen7B-Inst,MBPP,Latest,64,256,0.00 [---],0.00 [---],0/0
+Qwen7B-Inst,HumanEval,Continue,63,252,"+0.79 [-5.56, +7.14]","+0.79 [-8.73, +10.32]",18/16
+Qwen7B-Inst,HumanEval,Latest,63,252,0.00 [---],0.00 [---],0/0

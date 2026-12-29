@@ -1,0 +1,6 @@
+Model,Failure AUC,Benefit AUC,Risk gain,E gain,Entropy gain
+Qwen3B,0.723,0.439,0.261,0.261,0.915
+DeepSeek1.3B,0.797,0.476,0.915,0.784,1.307
+CodeLlama7B,0.880,0.709,0.261,0.392,0.000
+Qwen7B-Base,0.683,0.376,0.261,1.176,1.176
+Qwen7B-Inst,0.813,0.461,0.654,0.523,0.392

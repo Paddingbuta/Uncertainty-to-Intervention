@@ -1,0 +1,40 @@
+row,score,definition_LaTeX
+1,Generated tokens,"$m^{-1}\sum_i L_i$; a length diagnostic, not a calibrated uncertainty probability."
+2,Mean NLL,Average over candidates of $L_i^{-1}\sum_t-\ln p_{it}(y_{it})$.
+3,SAR (adapted),"Candidate NLL weighted by lexical token relevance, then averaged over the pool. The ordered weight rules are: whitespace 0.15; Python keyword 1.5; alphabetic/underscore token 1.2; token containing an arithmetic/comparison/bitwise operator 1.0; standalone punctuation 0.45; other token 0.7. The weighted mean divides by total weight. This replaces SAR's semantic relevance mechanism \cite{duan2024sar} with a fixed lexical heuristic and omits its sentence-level mechanism."
+4,CCP entropy proxy,"Mean $h_{it}$ over tokens whose above relevance weight is at least 1.0, or zero if none qualify; then pool mean. This proxy does not compute claim-conditioned probability \cite{fadeeva2024ccp}."
+5,Mean token entropy,Pool mean of the candidate mean $h_{it}$.
+6,Max token entropy,"Pool mean of $\max_t h_{it}$, rather than the maximum over all candidates."
+7,Token entropy variance,Pool mean of the within-candidate population variance of $h_{it}$.
+8,Mean margin uncertainty,"Mean over tokens and then candidates of $1-(p^{(1)}_{it}-p^{(2)}_{it})$, using the largest two token probabilities."
+9,Mean top-1 uncertainty,Mean over tokens and then candidates of $1-p^{(1)}_{it}$.
+10,AST structural JSD,Mean AST divergence over the $m(m-1)/2$ distinct pairs.
+11,AST kernel entropy,$V(K^{A})$ using the AST distances and bandwidth 0.35.
+12,Execution semantic entropy,$H(q)$ over exact public-signature groups; observed execution replaces language-level semantic grouping \cite{farquhar2024semantic}.
+13,Likelihood-weighted execution entropy,"Assign candidate weight $w_i=\exp(-\overline{\mathrm{NLL}}_i)$, sum weights within signature groups, normalize, and apply $H$. Temperature is 1. This uses mean-token likelihood, not full-sequence probability."
+14,Per-test execution entropy,"Split each signature on \texttt{|}, compute empirical output entropy for each component, and average components. Short signatures receive a missing-component category."
+15,Semantic variation ratio,$1-\max_gq_g$.
+16,Public outcome entropy,"Binary entropy of the fraction of candidates passing all public assertions. This summarizes correctness on public tests, unlike agreement between returned outputs."
+17,Semantic distance entropy,"Mean $D(s_i,s_j)$ over distinct pairs. Despite its historical name, this row is a mean distance, not Shannon entropy."
+18,Density-sensitive distance entropy,"$m^{-1}\sum_i[(m^{-1}\sum_jD_{ij})/\max(d_i,\epsilon)]$ from execution distances."
+19,Kernel language entropy,$V(K^E)$ from execution distances. This is an execution-kernel adaptation of the matrix-entropy idea in KLE \cite{nikitin2024kle}; it does not reproduce KLE's language-based similarity construction.
+20,Lexical kernel entropy,$V(K^L)$ after collapsing source-code whitespace and applying the shared distance routine.
+21,Semantic density uncertainty,"$m^{-1}\sum_i-\ln\max(d_i,\epsilon)$ from the execution kernel."
+22,Eigenscore,"Center the saved hidden-vector matrix $E$ across candidates and set $G=E_cE_c^T/d$, where $d$ is hidden dimension. Return $m^{-1}\sum_j\ln\max(\lambda_j(G)+10^{-4},\epsilon)$. This EigenScore-style diagnostic \cite{chen2024inside} uses the above normalized last-layer vectors and no inference-time feature clipping."
+23,Hidden kernel entropy,$V(K^H)$ from hidden cosine distances at bandwidth 0.2.
+24,Hidden dispersion,Mean $D^H_{ij}$ over distinct candidate pairs.
+25,Execution R\'enyi-2 kernel entropy,$R_2(K^E)$.
+26,First functional-set uncertainty,"$1-n_{g(s_1)}/m$. Unlike modal variation ratio, the reference group is that of candidate 1, even when it is not the largest group."
+27,Soft-neighbor execution uncertainty,"For each $i$, divide $\sum_{j\ne i:s_j=s_i}\exp[(1-D_{ij})/0.25]$ by $\sum_{j\ne i}\exp[(1-D_{ij})/0.25]$, floor numerator and denominator at $\epsilon$, take negative natural log, and average over $i$. Singleton groups thus receive a large finite loss."
+28,Evidential execution entropy (adapted),"Let $u$ be the number of singleton groups divided by $m$, $a_g=(1-u)q_g$, and $F=\max(G+1,2)$ for $G$ observed groups. Return $-\sum_{g:a_g>0}a_g\log_2a_g-u\log_2[u/(2^F-1)]$, omitting the final term when $u=0$. The unknown-behavior mass and frame size are project heuristics."
+29,Execution structural entropy (adapted),"Use execution distance as a weighted adjacency matrix, zero its diagonal, and let $d_i$ be degree and $v=\sum_i d_i$. For every set partition $\mathcal P$ of the six candidates, compute"
+30,Hidden R\'enyi-2 kernel entropy,$R_2(K^H)$.
+31,Multiview kernel entropy (adapted),"$V((K^E+K^A+K^L+K^H)/4)$, aligning all views by candidate index."
+32,Multiview disagreement (adapted),Average $\|K^v-K^w\|_F^2/m^2$ over the six unordered pairs of the four view kernels.
+33,Mean NLL (LD),residual of row 2.
+34,Execution semantic entropy (LD),residual of row 12.
+35,Likelihood-weighted execution entropy (LD),residual of row 13.
+36,Per-test execution entropy (LD),residual of row 14.
+37,Soft-neighbor execution uncertainty (LD),residual of row 27.
+38,Evidential execution entropy (LD),residual of row 28.
+39,Execution structural entropy (LD),residual of row 29.

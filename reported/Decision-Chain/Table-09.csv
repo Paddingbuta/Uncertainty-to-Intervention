@@ -1,0 +1,5 @@
+Model,Dataset,States,Runs,Action (%),Resample (%),Difference [95% CI]
+Qwen7B Base,HumanEval,56,224,28.57,43.75,"-15.18 [-25.89, -4.46]"
+Qwen7B Base,MBPP,70,280,37.86,53.57,"-15.71 [-25.00, -6.43]"
+Qwen7B Instruct,HumanEval,59,236,41.53,54.24,"-12.71 [-23.73, -1.69]"
+Qwen7B Instruct,MBPP,70,280,39.29,44.29,"-5.00 [-14.29, +4.29]"

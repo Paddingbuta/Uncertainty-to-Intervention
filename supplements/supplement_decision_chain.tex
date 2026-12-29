@@ -1,0 +1,172 @@
+\RequirePackage[T1]{fontenc}
+\documentclass[10pt,journal,compsoc,onecolumn]{IEEEtran}
+\usepackage{amsmath,booktabs,float}
+\title{Supplementary Data: Decision Chain and Controller Sensitivity}
+\author{}
+\usepackage[table]{xcolor}
+\definecolor{TableHeader}{RGB}{228,233,238}
+\definecolor{TableStripe}{RGB}{244,247,249}
+\raggedbottom
+\setlength{\intextsep}{7pt plus 1pt minus 1pt}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\begin{document}
+\maketitle
+
+\section{Risk and action value}
+For 458 development states we ranked interventions by the risk of continuing or the estimated gain from switching. Each strategy acts on the top quarter of eligible states, rounding down and averaging over ties at the cutoff. Risk uses continuation probes. Gain uses probes from four actions. The intervals condition on the sampled probes.
+\begin{table}[H]\centering\small
+\caption{Post-hoc value-ranking minus risk-ranking contrast after excluding normalized test overlaps and syntactically invalid tests. Units: percentage points; conditional 95\% task-bootstrap intervals.}
+\label{tab:bridge_posthoc}
+\begin{tabular}{llrl}\toprule
+\rowcolor{TableHeader} \textbf{Model} & \textbf{Dataset} & \textbf{States} & \textbf{Difference [95\% CI]} \\
+\midrule
+CodeLlama7B & MBPP & 69 & 0.41 [-0.83, 1.81] \\
+\rowcolor{TableStripe} CodeLlama7B & HumanEval & 31 & 1.90 [0.48, 3.68] \\
+Qwen7B Base & MBPP & 78 & 0.51 [-0.96, 1.86] \\
+\rowcolor{TableStripe} Qwen7B Base & HumanEval & 62 & 1.34 [-0.48, 3.42] \\
+Qwen7B Instruct & MBPP & 76 & 1.31 [-0.55, 3.51] \\
+\rowcolor{TableStripe} Qwen7B Instruct & HumanEval & 65 & -0.24 [-1.92, 1.18] \\
+\bottomrule\end{tabular}\end{table}
+
+\section{Rollback limits}
+Two seeds and both policies were run at each event cap for the same 89 MBPP and 69 HumanEval tasks, excluding public/outcome overlap. Independent execution reproduced all normalized grades across 2,528 trajectories. Each bootstrap draw retains both seeds and both caps within a task.
+\begin{table}[H]\centering\small
+\caption{Observation minus immediate rollback in percentage points. The interaction is the cap-12 gap minus the cap-3 gap. Brackets show 95\% task-cluster bootstrap intervals (10,000 draws), retaining both seeds per task; no multiplicity adjustment.}
+\label{tab:event_cap_audited}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lllrrr}\toprule
+\rowcolor{TableHeader} \textbf{Model} & \textbf{Dataset} & \textbf{Endpoint} & \textbf{Cap 3} & \textbf{Cap 12} & \textbf{Interaction} \\
+\midrule
+Qwen3B & HumanEval & raw & 7.25 [1.45, 13.77] & 5.80 [0.00, 12.32] & -1.45 [-3.62, 0.00] \\
+\rowcolor{TableStripe} Qwen3B & HumanEval & normalized & 16.67 [8.70, 25.36] & 14.49 [6.52, 23.19] & -2.17 [-5.07, 0.00] \\
+Qwen3B & MBPP & raw & 10.11 [4.49, 16.29] & 6.74 [1.12, 12.92] & -3.37 [-7.30, -0.56] \\
+\rowcolor{TableStripe} Qwen3B & MBPP & normalized & 12.92 [6.74, 19.66] & 9.55 [3.37, 16.29] & -3.37 [-7.30, -0.56] \\
+CodeLlama7B & HumanEval & raw & 2.90 [0.00, 6.52] & 2.17 [0.00, 5.80] & -0.72 [-2.17, 0.00] \\
+\rowcolor{TableStripe} CodeLlama7B & HumanEval & normalized & 16.67 [9.42, 24.64] & 15.22 [7.97, 23.19] & -1.45 [-4.35, 1.45] \\
+CodeLlama7B & MBPP & raw & 3.93 [1.12, 7.87] & 2.81 [-0.56, 6.74] & -1.12 [-3.37, 0.00] \\
+\rowcolor{TableStripe} CodeLlama7B & MBPP & normalized & 10.67 [3.37, 18.54] & 8.43 [1.12, 15.73] & -2.25 [-5.62, 0.56] \\
+\bottomrule\end{tabular}\end{table}
+
+\section{Generation at equal token cost}
+For each development state and seed, all policies spend 768 tokens including probes and end-of-sequence tokens. The action policy probes continuation, one or three steps back, and restart for up to 64 tokens each, preferring a passing public probe in that order. It samples from the chosen prefix with the remaining budget. Resampling starts from the prompt. Both select the public passer with lowest mean NLL, falling back to the lowest mean NLL overall. Probes are excluded from selection. Each sampled candidate is capped at 256 tokens or the remaining budget.
+\begin{table}[H]
+\centering\small
+\caption{Equal realized generation budget on development states. Each policy consumes exactly 768 generated tokens per run. Pass rates use direct execution of selected code without completion cleanup. Difference is action minus resampling (percentage points). Intervals use 10,000 paired task-cluster bootstrap draws, retaining both seeds; no multiplicity adjustment.}
+\label{tab:actual_budget}
+\begin{tabular}{llrrrrl}
+\toprule
+\rowcolor{TableHeader}\textbf{Model} & \textbf{Dataset} & \textbf{States} & \textbf{Runs} & \textbf{Action (\%)} & \textbf{Resample (\%)} & \textbf{Difference [95\% CI]} \\
+\midrule
+Qwen7B Base & HumanEval & 56 & 224 & 28.57 & 43.75 & -15.18 [-25.89, -4.46] \\
+\rowcolor{TableStripe} Qwen7B Base & MBPP & 70 & 280 & 37.86 & 53.57 & -15.71 [-25.00, -6.43] \\
+Qwen7B Instruct & HumanEval & 59 & 236 & 41.53 & 54.24 & -12.71 [-23.73, -1.69] \\
+\rowcolor{TableStripe} Qwen7B Instruct & MBPP & 70 & 280 & 39.29 & 44.29 & -5.00 [-14.29, +4.29] \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[H]\centering\small
+\caption{Policy sensitivities at 768 actual generated tokens. R: random-tie action; N: no-probe continuation; A: original fixed-tie action. Rates and paired differences are percentage points. Intervals use 10,000 task-bootstrap draws retaining both seeds; unadjusted for multiple comparisons.}
+\label{tab:policy_controls}
+\begin{tabular}{llrrll}\toprule
+\rowcolor{TableHeader}\textbf{Model}&\textbf{Dataset}&\textbf{R pass}&\textbf{N pass}&\textbf{R minus A [95\% CI]}&\textbf{N minus A [95\% CI]}\\\midrule
+Base & HumanEval & 33.04 & 36.61 & +4.46 [-3.57, +12.50] & +8.04 [+0.89, +15.18] \\
+\rowcolor{TableStripe} Base & MBPP & 44.29 & 35.00 & +6.43 [+1.43, +11.43] & -2.86 [-7.14, +0.71] \\
+Instruct & HumanEval & 44.07 & 45.76 & +2.54 [-5.08, +9.32] & +4.24 [-5.08, +13.56] \\
+\rowcolor{TableStripe} Instruct & MBPP & 43.57 & 45.00 & +4.29 [+0.00, +8.57] & +5.71 [-0.02, +12.14] \\
+\bottomrule\end{tabular}\end{table}
+
+\section{Test allocation}
+A failure can be rescued only when the selected submission fails and acquiring B changes the choice to a passing one. The following comparison uses the same 765 sealed tasks per model and the original 191-task quota.
+\begin{table}[H]
+\centering
+\small
+\caption{Post-hoc bridge on the same 765 eligible sealed BigCodeBench tasks per model. Risk is one minus the fraction of six candidates passing A. Failure AUROC ranks A-only selected-candidate failure; benefit AUROC ranks tasks where buying B rescues that candidate. Policy gains are percentage points over A-only at the same 191-task B quota. The original E policy is unchanged.}
+\label{tab:bigcode_risk_value_bridge}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+\rowcolor{TableHeader} \textbf{Model} & \textbf{Failure AUC} & \textbf{Benefit AUC} & \textbf{Risk gain} & \textbf{E gain} & \textbf{Entropy gain} \\
+\midrule
+Qwen3B & 0.723 & 0.439 & 0.261 & 0.261 & 0.915 \\
+\rowcolor{TableStripe} DeepSeek1.3B & 0.797 & 0.476 & 0.915 & 0.784 & 1.307 \\
+CodeLlama7B & 0.880 & 0.709 & 0.261 & 0.392 & 0.000 \\
+\rowcolor{TableStripe} Qwen7B-Base & 0.683 & 0.376 & 0.261 & 1.176 & 1.176 \\
+Qwen7B-Inst & 0.813 & 0.461 & 0.654 & 0.523 & 0.392 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Matched failure states}
+A source run saved the first failed executable check and the generation history for each task (temperature 0.2, top-$k$ 50, top-$p$ 1, 384 tokens, twelve events, seed 2026121901). We branch from the same state and give each branch 192 new tokens, with completion and end-of-sequence stopping active.
+
+For RQ3 the source must fail a partial assertion. Ready rolls back only if at least one target call returns explicitly and none falls through or raises an exception. The four policies share two branch seeds (2026121921--22). For RQ4 we selected 80 tasks per model and benchmark by hash and required a captured failure with a restart point. Four of eight probes per position select among up to three recent positions and a restart. Four serve as independent checks. After the initial action, all branches use Observe for partial assertion failures (seeds 2026121931--34).
+\begin{table}[H]\centering\footnotesize
+\caption{Source coverage. RQ3-ineligible includes tasks with no captured failure and tasks whose failure does not meet the partial-assertion criterion; it is not a count of successful programs. RQ4 counts refer to the 80 preselected tasks per cell. All eligible forks are complete.}
+\label{tab:matched_coverage}
+\begin{tabular}{llrrrrrr}\toprule
+\textbf{Model} & \textbf{Dataset} & \textbf{Screened} & \textbf{RQ3 eligible} & \textbf{RQ3 ineligible} & \textbf{RQ4 eligible/80} & \textbf{RQ3 runs} & \textbf{RQ4 runs} \\ \midrule
+Qwen3B & MBPP & 400 & 194 & 206 & 66/80 & 1552 & 792 \\
+Qwen3B & HumanEval & 160 & 126 & 34 & 69/80 & 1008 & 828 \\
+DeepSeek1.3B & MBPP & 400 & 375 & 25 & 79/80 & 3000 & 948 \\
+DeepSeek1.3B & HumanEval & 160 & 121 & 39 & 68/80 & 968 & 816 \\
+CodeLlama7B & MBPP & 400 & 326 & 74 & 69/80 & 2608 & 828 \\
+CodeLlama7B & HumanEval & 160 & 133 & 27 & 68/80 & 1064 & 816 \\
+Qwen7B-Inst & MBPP & 400 & 287 & 113 & 64/80 & 2296 & 768 \\
+Qwen7B-Inst & HumanEval & 160 & 123 & 37 & 63/80 & 984 & 756 \\
+\bottomrule\end{tabular}\end{table}
+
+Independent execution graded raw and cleaned programs. All 25 normalized runner/audit disagreements among 20,032 branches were in RQ3. We use the audit grades. Intervals resample tasks 20,000 times with all branch seeds retained. Bonferroni percentile tails use $0.025/K$ and $1-0.025/K$ with $K=16$ for RQ4 and $K=24$ for RQ3. Raw contrasts are primary. The same adjustment is shown for the secondary cleaned endpoints.
+\begin{table}[H]\centering\footnotesize
+\caption{RQ4. Guided minus the indicated alternative at the first restart. Pass-rate differences in pp with family-adjusted intervals. W/L counts raw gains and losses. Dashes indicate no discordant grades.}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lllrllr}\toprule
+\rowcolor{TableHeader} Model & Dataset & Comparator & Pairs & Raw & After cleanup & W/L \\\midrule
+Qwen3B & MBPP & Continue & 264 & +2.27 [-2.94, +9.85] & +1.89 [-3.03, +9.09] & 13/7 \\
+\rowcolor{TableStripe} Qwen3B & MBPP & Latest & 264 & +1.52 [+0.00, +7.58] & +1.52 [+0.00, +7.58] & 4/0 \\
+Qwen3B & HumanEval & Continue & 276 & +4.71 [-0.36, +11.96] & +6.88 [-0.72, +17.03] & 16/3 \\
+\rowcolor{TableStripe} Qwen3B & HumanEval & Latest & 276 & +0.72 [+0.00, +3.62] & 0.00 [---] & 2/0 \\
+DeepSeek1.3B & MBPP & Continue & 316 & +0.95 [-3.80, +5.38] & +0.95 [-2.53, +4.43] & 15/12 \\
+\rowcolor{TableStripe} DeepSeek1.3B & MBPP & Latest & 316 & +0.32 [+0.00, +1.58] & +0.32 [+0.00, +1.58] & 1/0 \\
+DeepSeek1.3B & HumanEval & Continue & 272 & -1.10 [-3.31, +0.00] & +1.47 [-5.88, +9.47] & 2/5 \\
+\rowcolor{TableStripe} DeepSeek1.3B & HumanEval & Latest & 272 & 0.00 [---] & 0.00 [---] & 0/0 \\
+CodeLlama7B & MBPP & Continue & 276 & +3.26 [-1.45, +10.51] & +3.62 [-1.45, +11.59] & 11/2 \\
+\rowcolor{TableStripe} CodeLlama7B & MBPP & Latest & 276 & 0.00 [---] & 0.00 [---] & 0/0 \\
+CodeLlama7B & HumanEval & Continue & 272 & -1.10 [-7.26, +2.21] & +1.84 [-3.68, +7.72] & 3/6 \\
+\rowcolor{TableStripe} CodeLlama7B & HumanEval & Latest & 272 & 0.00 [---] & 0.00 [---] & 0/0 \\
+Qwen7B-Inst & MBPP & Continue & 256 & -1.17 [-7.42, +5.47] & -1.17 [-8.20, +6.64] & 9/12 \\
+\rowcolor{TableStripe} Qwen7B-Inst & MBPP & Latest & 256 & 0.00 [---] & 0.00 [---] & 0/0 \\
+Qwen7B-Inst & HumanEval & Continue & 252 & +0.79 [-8.73, +10.32] & +1.59 [-8.73, +12.70] & 18/16 \\
+\rowcolor{TableStripe} Qwen7B-Inst & HumanEval & Latest & 252 & 0.00 [---] & 0.00 [---] & 0/0 \\
+\bottomrule\end{tabular}\end{table}
+
+Across 2,184 Guided--Latest pairs, 196 differed in position, twelve in raw code and seven in raw grade. Qwen7B Instruct on HumanEval had 63 eligible states and four seeds per state. The two rules chose different positions in 44 of 252 pairs but produced identical code within every pair. The separate full-policy comparison allows later choices to diverge.
+\begin{table}[H]\centering\footnotesize
+\caption{RQ3. Ready minus the indicated response to the first failed assertion. Pass-rate differences in pp with family-adjusted intervals. W/L counts raw gains and losses. Dashes indicate no discordant grades.}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lllrllr}\toprule
+\rowcolor{TableHeader} Model & Dataset & Comparator & Pairs & Raw & After cleanup & W/L \\\midrule
+Qwen3B & MBPP & At end & 388 & -1.55 [-5.67, +1.55] & -1.55 [-6.19, +2.32] & 3/9 \\
+\rowcolor{TableStripe} Qwen3B & MBPP & Immediate & 388 & +19.59 [+10.57, +29.17] & +21.91 [+12.37, +31.70] & 89/13 \\
+Qwen3B & MBPP & Observe & 388 & +0.77 [+0.00, +2.58] & +1.29 [+0.00, +3.87] & 3/0 \\
+\rowcolor{TableStripe} Qwen3B & HumanEval & At end & 252 & +0.00 [-4.83, +4.76] & +1.98 [-4.76, +9.13] & 6/6 \\
+Qwen3B & HumanEval & Immediate & 252 & +8.33 [-1.19, +18.25] & +26.98 [+13.49, +40.54] & 31/10 \\
+\rowcolor{TableStripe} Qwen3B & HumanEval & Observe & 252 & +0.79 [-3.17, +4.37] & +3.17 [-1.98, +8.73] & 4/2 \\
+DeepSeek1.3B & MBPP & At end & 750 & +0.67 [-0.93, +2.67] & +0.67 [-0.93, +2.67] & 7/2 \\
+\rowcolor{TableStripe} DeepSeek1.3B & MBPP & Immediate & 750 & +16.00 [+10.80, +21.47] & +23.07 [+16.53, +29.87] & 122/2 \\
+DeepSeek1.3B & MBPP & Observe & 750 & +0.67 [-0.93, +2.67] & +0.67 [-0.93, +2.67] & 7/2 \\
+\rowcolor{TableStripe} DeepSeek1.3B & HumanEval & At end & 242 & +0.41 [+0.00, +2.07] & +3.72 [+0.00, +9.09] & 1/0 \\
+DeepSeek1.3B & HumanEval & Immediate & 242 & +2.07 [+0.00, +5.79] & +14.88 [+4.96, +26.10] & 5/0 \\
+\rowcolor{TableStripe} DeepSeek1.3B & HumanEval & Observe & 242 & +0.41 [+0.00, +2.07] & +3.31 [+0.00, +8.68] & 1/0 \\
+CodeLlama7B & MBPP & At end & 652 & +0.46 [-0.46, +1.69] & +1.84 [-0.31, +4.29] & 4/1 \\
+\rowcolor{TableStripe} CodeLlama7B & MBPP & Immediate & 652 & +3.22 [+0.31, +6.44] & +12.27 [+6.11, +18.43] & 27/6 \\
+CodeLlama7B & MBPP & Observe & 652 & +0.46 [+0.00, +1.38] & +1.99 [+0.46, +4.14] & 3/0 \\
+\rowcolor{TableStripe} CodeLlama7B & HumanEval & At end & 266 & +0.75 [-1.50, +3.38] & +4.89 [+0.00, +11.28] & 3/1 \\
+CodeLlama7B & HumanEval & Immediate & 266 & +1.88 [+0.00, +4.89] & +18.42 [+8.27, +29.70] & 5/0 \\
+\rowcolor{TableStripe} CodeLlama7B & HumanEval & Observe & 266 & +1.13 [+0.00, +3.38] & +5.64 [+1.13, +11.65] & 3/0 \\
+Qwen7B-Inst & MBPP & At end & 574 & +0.52 [-2.44, +3.66] & +0.17 [-3.14, +3.51] & 11/8 \\
+\rowcolor{TableStripe} Qwen7B-Inst & MBPP & Immediate & 574 & +26.48 [+18.29, +34.84] & +28.75 [+20.21, +37.63] & 165/13 \\
+Qwen7B-Inst & MBPP & Observe & 574 & +1.57 [-0.17, +4.18] & +1.39 [-0.87, +4.01] & 10/1 \\
+\rowcolor{TableStripe} Qwen7B-Inst & HumanEval & At end & 246 & -4.07 [-11.38, +2.44] & -3.66 [-11.04, +2.85] & 4/14 \\
+Qwen7B-Inst & HumanEval & Immediate & 246 & +55.69 [+42.28, +68.70] & +64.63 [+51.22, +76.83] & 138/1 \\
+\rowcolor{TableStripe} Qwen7B-Inst & HumanEval & Observe & 246 & +1.22 [+0.00, +4.88] & +1.63 [+0.00, +5.28] & 3/0 \\
+\bottomrule\end{tabular}\end{table}
+\end{document}

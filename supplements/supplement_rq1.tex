@@ -1,0 +1,288 @@
+% Load T1 before IEEEtran so XeTeX/Tectonic uses the class fonts during setup.
+\RequirePackage[T1]{fontenc}
+\documentclass[10pt,journal,compsoc,onecolumn]{IEEEtran}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{colortbl}
+\usepackage[nocompress]{cite}
+\usepackage{float}
+\raggedbottom
+\usepackage{balance}
+\usepackage{url}
+\definecolor{TableHeader}{RGB}{228,233,238}
+\definecolor{TableStripe}{RGB}{244,247,249}
+\definecolor{TableRule}{RGB}{72,78,86}
+\title{Supplementary Data: RQ1}
+\author{}
+\raggedbottom
+\setlength{\intextsep}{7pt plus 1pt minus 1pt}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\begin{document}
+\maketitle
+
+\section{Selection and screening}
+Each model supplies two pools of six candidates per task. The first-candidate and public-plus-NLL rules use the same draws. On HumanEval the outcome requires both EvalPlus Base and Plus. Four tasks lack usable public assertions, leaving 160 for conditional ranking. We report the 69-task subset without exact public/outcome overlap separately.
+\begin{table}[H]
+\centering
+\small
+\caption{Candidate selection on MBPP and fresh full HumanEval. Each rate has superscript independent tasks/status ($C$ = completed). MBPP uses its archived outcome suite; HumanEval requires EvalPlus Base AND Plus. Public-test-plus-NLL uses six candidates and public tests, unlike the first-candidate rule.}
+\label{tab:selection_key}
+\begin{tabular}{lcccc}
+\toprule
+\rowcolor{TableHeader} \textbf{Model} & \textbf{MBPP first} & \textbf{MBPP public+NLL} & \textbf{HumanEval first} & \textbf{HumanEval public+NLL} \\
+\midrule
+Qwen3B & 27.0\textsuperscript{400/C} & 48.6\textsuperscript{400/C} & 37.20\textsuperscript{164/C} & 55.79\textsuperscript{164/C} \\
+\rowcolor{TableStripe} DeepSeek1.3B & 21.1\textsuperscript{400/C} & 42.0\textsuperscript{400/C} & 23.17\textsuperscript{164/C} & 33.84\textsuperscript{164/C} \\
+CodeLlama7B & 19.9\textsuperscript{400/C} & 37.9\textsuperscript{400/C} & 1.83\textsuperscript{164/C} & 16.46\textsuperscript{164/C} \\
+\rowcolor{TableStripe} Qwen7B-Base & 36.5\textsuperscript{400/C} & 58.6\textsuperscript{400/C} & 44.51\textsuperscript{164/C} & 63.11\textsuperscript{164/C} \\
+Qwen7B-Inst & 45.0\textsuperscript{400/C} & 61.5\textsuperscript{400/C} & 64.63\textsuperscript{164/C} & 83.23\textsuperscript{164/C} \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[H]
+\centering
+\small
+\caption{Post-hoc MBPP integrity sensitivity. Excluding 109 tasks with normalized assertion overlap and three with invalid outcome assertions leaves 288 tasks (576 task-seed observations) per model. Support is functional-set AUROC; selection is public-test-plus-NLL pass rate. Full columns retain the archived 400-task protocol. No scores are refitted and no tests are re-executed.}
+\label{tab:integrity_sensitivity}
+\begin{tabular}{lrrrrr}
+\toprule
+\rowcolor{TableHeader} \textbf{Model} & \textbf{Support full} & \textbf{Support 288} & \textbf{Public fail 288} & \textbf{Selection full (\%)} & \textbf{Selection 288 (\%)} \\
+\midrule
+Qwen3B & 0.773 & 0.761 & 0.921 & 48.62 & 48.09 \\
+\rowcolor{TableStripe} DeepSeek1.3B & 0.776 & 0.778 & 0.920 & 42.00 & 44.10 \\
+CodeLlama7B & 0.849 & 0.849 & 0.918 & 37.88 & 39.41 \\
+\rowcolor{TableStripe} Qwen7B-Base & 0.817 & 0.820 & 0.916 & 58.63 & 59.20 \\
+Qwen7B-Inst & 0.824 & 0.822 & 0.890 & 61.50 & 59.38 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[H]\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Primary HumanEval outcome: Base AND Plus, 164 tasks, two seeds per model. Selection gain in pp; 95\% intervals use 4,000 paired task-bootstrap draws. Candidate pools and selection rules are unchanged.}
+\label{tab:joint_selection}
+\begin{tabular}{lrrl}\toprule
+\rowcolor{TableHeader} Model & First (\%) & Selected (\%) & Gain [95\% CI] \\ \midrule
+Qwen3B & 37.20 & 55.79 & +18.60 [+13.41, +24.09] \\
+\rowcolor{TableStripe} DeepSeek1.3B & 23.17 & 33.84 & +10.67 [+6.40, +15.24] \\
+CodeLlama7B & 1.83 & 16.46 & +14.63 [+10.06, +19.82] \\
+\rowcolor{TableStripe} Qwen7B-Base & 44.51 & 63.11 & +18.60 [+13.11, +24.09] \\
+Qwen7B-Inst & 64.63 & 83.23 & +18.60 [+13.72, +23.48] \\
+\bottomrule\end{tabular}\end{table}
+
+\begin{table}[H]\centering\footnotesize
+\caption{Joint Base-AND-Plus failure ranking after public passing. Full screening uses the 160 tasks with usable public assertions; clean uses the 69-task exclusion subset. Both seeds stay with their task in 2,000 bootstrap draws. Single-class draws are omitted from the AUROC interval; sparse strata remain unsuitable for precise comparisons.}
+\begin{tabular}{llrrlr}\toprule
+Model & Tasks & Public pass & Failures & AUROC [95\% CI] & Valid draws \\ \midrule
+Qwen3B & 160 & 151 & 34 & 0.538 [0.420, 0.656] & 2000 \\
+Qwen3B & 69 & 69 & 11 & 0.646 [0.452, 0.843] & 2000 \\
+DeepSeek1.3B & 160 & 100 & 26 & 0.766 [0.657, 0.862] & 2000 \\
+DeepSeek1.3B & 69 & 42 & 9 & 0.749 [0.553, 0.911] & 2000 \\
+CodeLlama7B & 160 & 14 & 8 & 0.781 [0.500, 1.000] & 1996 \\
+CodeLlama7B & 69 & 5 & 2 & 1.000 [1.000, 1.000] & 1698 \\
+Qwen7B-Base & 160 & 176 & 36 & 0.458 [0.356, 0.572] & 2000 \\
+Qwen7B-Base & 69 & 78 & 17 & 0.525 [0.346, 0.731] & 2000 \\
+Qwen7B-Inst & 160 & 236 & 28 & 0.579 [0.455, 0.702] & 2000 \\
+Qwen7B-Inst & 69 & 100 & 13 & 0.474 [0.296, 0.679] & 2000 \\
+\bottomrule\end{tabular}\end{table}
+
+\section{Sensitivity to model composition}
+\begin{table}[H]\centering\footnotesize
+\caption{HumanEval failure AUROC for all first candidates. Each row averages model-specific medians for the same 164 tasks. The top row uses all five models. Each remaining row omits one model.}
+\begin{tabular}{lrrrrr}\toprule
+\rowcolor{TableHeader} Model omitted & Token & Source code & Hidden state & Execution & Multiview \\\midrule
+None & 0.600 & 0.613 & 0.584 & 0.731 & 0.659 \\
+Qwen3B & 0.604 & 0.591 & 0.571 & 0.734 & 0.645 \\
+DeepSeek1.3B & 0.567 & 0.571 & 0.561 & 0.709 & 0.616 \\
+CodeLlama7B & 0.625 & 0.713 & 0.645 & 0.755 & 0.760 \\
+Qwen7B-Base & 0.617 & 0.598 & 0.583 & 0.732 & 0.642 \\
+Qwen7B-Inst & 0.588 & 0.589 & 0.561 & 0.725 & 0.632 \\
+\bottomrule\end{tabular}\end{table}
+
+For CodeLlama, six of 328 first candidates pass. Its median AUROCs are 0.636 for execution and 0.254 for multiview measures. Each success contributes to many failure--success pairs, so the contrast depends on a small set of successful programs.
+\section{Target versus Pool Aggregation}
+\begin{table}[H]\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Aggregation control for predicting first-candidate failure. Target uses only that candidate; Pool averages the same token statistic across six candidates. MBPP uses archived outcomes; HumanEval requires Base AND Plus. All models have two observations per task. Values are AUROC point estimates, not tests of paired superiority.}
+\label{tab:target_control}
+\begin{tabular}{llrrrrrr}\toprule
+\rowcolor{TableHeader} Tasks & Model & NLL target & NLL pool & Entropy target & Entropy pool & Margin target & Margin pool \\ \midrule
+HumanEval 164 & Qwen3B & 0.593 & 0.526 & 0.649 & 0.565 & 0.686 & 0.597 \\
+\rowcolor{TableStripe} HumanEval 164 & DeepSeek1.3B & 0.794 & 0.750 & 0.765 & 0.744 & 0.772 & 0.774 \\
+HumanEval 164 & CodeLlama7B & 0.482 & 0.486 & 0.651 & 0.516 & 0.703 & 0.663 \\
+\rowcolor{TableStripe} HumanEval 164 & Qwen7B-Base & 0.596 & 0.486 & 0.603 & 0.519 & 0.623 & 0.529 \\
+HumanEval 164 & Qwen7B-Inst & 0.680 & 0.637 & 0.705 & 0.664 & 0.672 & 0.652 \\
+\rowcolor{TableStripe} MBPP 400 & Qwen3B & 0.732 & 0.679 & 0.694 & 0.659 & 0.698 & 0.651 \\
+MBPP 400 & DeepSeek1.3B & 0.631 & 0.555 & 0.621 & 0.567 & 0.628 & 0.568 \\
+\rowcolor{TableStripe} MBPP 400 & CodeLlama7B & 0.426 & 0.387 & 0.515 & 0.492 & 0.528 & 0.490 \\
+MBPP 400 & Qwen7B-Base & 0.667 & 0.627 & 0.637 & 0.626 & 0.632 & 0.623 \\
+\rowcolor{TableStripe} MBPP 400 & Qwen7B-Inst & 0.575 & 0.589 & 0.576 & 0.594 & 0.576 & 0.583 \\
+\bottomrule\end{tabular}\end{table}
+
+\section{Replacement quotas}
+Three models generated new pools on the same tasks with seeds 2026121701 and 2026121702. Both rules prioritize public failures. Public+UC also ranks by first-candidate disagreement within each public-result group. Quotas round down per seed and allocation group, with uniform tie averaging at the cutoff. We resampled tasks with both seeds and recomputed allocations in 2,000 paired draws. The primary comparisons use normalized submissions at 25\% on 288 MBPP and 69 HumanEval tasks. The two tables below include the full cohorts for comparison.
+\begin{table}[H]
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Quota sensitivity for normalized programs. Public+UC minus Public (pp), over all retained observations. At 100\%, both rules select on every task and their difference is zero. Non-primary quotas are descriptive.}
+\label{tab:newpool_quotas_normalized}
+\begin{tabular}{llrrrrr}\toprule
+\rowcolor{TableHeader} \textbf{Tasks} & \textbf{Model} & \textbf{10\%} & \textbf{25\%} & \textbf{50\%} & \textbf{75\%} & \textbf{100\%} \\ \midrule
+MBPP 288 & Qwen3B & +0.28 & +0.89 & +2.02 & -0.21 & +0.00 \\
+\rowcolor{TableStripe} MBPP 400 & Qwen3B & +0.50 & +1.16 & +1.73 & +0.04 & +0.00 \\
+HumanEval 69 & Qwen3B & +1.06 & +3.00 & +1.46 & +0.07 & +0.00 \\
+\rowcolor{TableStripe} HumanEval 160 & Qwen3B & +0.77 & +1.92 & +1.18 & +0.44 & +0.00 \\
+MBPP 288 & DeepSeek1.3B & +0.42 & +1.20 & +2.07 & +0.52 & +0.00 \\
+\rowcolor{TableStripe} MBPP 400 & DeepSeek1.3B & +0.51 & +1.28 & +2.19 & +0.15 & +0.00 \\
+HumanEval 69 & DeepSeek1.3B & +0.32 & +0.92 & +1.84 & +0.49 & +0.00 \\
+\rowcolor{TableStripe} HumanEval 160 & DeepSeek1.3B & +0.29 & +0.73 & +1.45 & -0.02 & +0.00 \\
+MBPP 288 & Qwen7B-Base & +0.31 & +0.96 & +0.30 & +0.14 & +0.00 \\
+\rowcolor{TableStripe} MBPP 400 & Qwen7B-Base & +0.21 & +0.60 & +0.44 & +0.13 & +0.00 \\
+HumanEval 69 & Qwen7B-Base & +0.20 & +0.70 & -0.17 & +0.16 & +0.00 \\
+\rowcolor{TableStripe} HumanEval 160 & Qwen7B-Base & +0.87 & +2.10 & -0.06 & +0.13 & +0.00 \\
+\bottomrule\end{tabular}
+
+\end{table}
+\begin{table}[H]
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Quota sensitivity for raw programs. Public+UC minus Public (pp), over all retained observations. At 100\%, both rules select on every task and their difference is zero. Non-primary quotas are descriptive.}
+\label{tab:newpool_quotas_raw}
+\begin{tabular}{llrrrrr}\toprule
+\rowcolor{TableHeader} \textbf{Tasks} & \textbf{Model} & \textbf{10\%} & \textbf{25\%} & \textbf{50\%} & \textbf{75\%} & \textbf{100\%} \\ \midrule
+MBPP 288 & Qwen3B & +0.17 & +0.62 & +1.78 & -0.12 & +0.00 \\
+\rowcolor{TableStripe} MBPP 400 & Qwen3B & +0.39 & +0.93 & +1.42 & +0.21 & +0.00 \\
+HumanEval 69 & Qwen3B & +0.50 & +1.42 & +0.88 & -1.14 & +0.00 \\
+\rowcolor{TableStripe} HumanEval 160 & Qwen3B & +0.40 & +1.00 & -0.10 & -0.89 & +0.00 \\
+MBPP 288 & DeepSeek1.3B & +0.32 & +0.90 & +1.69 & +0.49 & +0.00 \\
+\rowcolor{TableStripe} MBPP 400 & DeepSeek1.3B & +0.39 & +0.99 & +1.77 & -0.04 & +0.00 \\
+HumanEval 69 & DeepSeek1.3B & -0.00 & -0.00 & -0.00 & +0.22 & +0.00 \\
+\rowcolor{TableStripe} HumanEval 160 & DeepSeek1.3B & +0.18 & +0.46 & +0.94 & -0.02 & +0.00 \\
+MBPP 288 & Qwen7B-Base & +0.43 & +1.07 & +0.26 & +0.05 & +0.00 \\
+\rowcolor{TableStripe} MBPP 400 & Qwen7B-Base & +0.28 & +0.74 & +0.52 & -0.05 & +0.00 \\
+HumanEval 69 & Qwen7B-Base & +0.39 & +1.22 & -0.01 & +0.98 & +0.00 \\
+\rowcolor{TableStripe} HumanEval 160 & Qwen7B-Base & +0.54 & +1.17 & -0.44 & -0.53 & +0.00 \\
+\bottomrule\end{tabular}
+
+\end{table}
+
+\section{Definitions of the 39 measures}
+The row numbers follow the main article. Adaptations describe the implementation available for inspection. The exact execution-time commit was unavailable for some historical runs.
+\begingroup\small
+\subsection{Shared notation and implementation conventions}
+Each pool has $m=6$ candidates. Candidate $i$ has $L_i$ replay tokens, next-token distribution $p_{it}$, sampled token $y_{it}$, and token entropy $h_{it}=H(p_{it})$. Here $H(q)=-\sum_jq_j\log_2q_j$; NLL and explicitly written $\ln$ use natural logs. Probability-based rows first summarize tokens within a candidate and then take an equally weighted mean over candidates. They are assigned to the failure label of candidate 1. The generated-token field counts replay tokens after cleanup, including the documented one-token fallback for an empty suffix.
+
+Let $s_i$ be the public execution signature, $n_g$ its exact-group counts, and $q_g=n_g/m$. The distance routine $D(a,b)$ returns the fraction of mismatching components when either string contains the signature separator \texttt{|}. Otherwise it returns normalized character edit distance for strings of at most 256 characters, and one minus Python \texttt{SequenceMatcher} similarity on whitespace tokens for longer strings. Equal strings have distance zero; one empty string has distance one. The same routine is reused for whitespace-normalized source text, including its separator branch. Thus its lexical distance is an implementation convention, not a pure edit metric on every program.
+
+For a distance matrix $D$, define $K_{ij}=\exp[-D_{ij}^2/(2b^2)]$ and $d_i=m^{-1}\sum_jK_{ij}$, including self-similarity. The bandwidth is $b=0.35$ for execution, lexical, and AST views, and $b=0.2$ for hidden states. Write $V(K)$ for Shannon entropy of the eigenvalues of the symmetrized $K/\operatorname{tr}K$, after clipping negative eigenvalues to zero and renormalizing. This numerical operation does not prove that the original distance kernel is positive semidefinite. Write $R_2(K)=-\log_2\operatorname{tr}[(K/\operatorname{tr}K)^2]$; this implementation does not apply eigenvalue clipping to $R_2$. Numerical floors use $\epsilon=10^{-12}$.
+
+AST features count node types, normalized identifier occurrences, constant types, and operator types. Identifier names and arguments are renamed in encounter order. A syntax error receives a single SyntaxError feature. Pairwise AST distances are base-2 Jensen--Shannon divergences of normalized feature histograms. Each hidden vector is the mean last-layer state over replay tokens, normalized to unit length and saved to six decimal places. Hidden distance is $D^H_{ij}=(1-\cos(e_i,e_j))/2$, clipped to $[0,1]$ with diagonal zero. AST and lexical views use the full prompt plus retained completion.
+
+\subsection{Token and syntax measures (rows 1--11)}
+\begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\parsep}{0pt}
+% metric: mean_generated_tokens
+\item \textbf{Generated tokens.} $m^{-1}\sum_i L_i$; a length diagnostic, not a calibrated uncertainty probability.
+% metric: mean_nll
+\item \textbf{Mean NLL.} Average over candidates of $L_i^{-1}\sum_t-\ln p_{it}(y_{it})$.
+% metric: sar_code_adapted
+\item \textbf{SAR (adapted).} Candidate NLL weighted by lexical token relevance, then averaged over the pool. The ordered weight rules are: whitespace 0.15; Python keyword 1.5; alphabetic token or underscore 1.2; token with an arithmetic, comparison or bitwise operator 1.0; standalone punctuation 0.45; other token 0.7. The weighted mean divides by total weight. This replaces SAR's semantic relevance mechanism \cite{duan2024sar} with a fixed lexical heuristic and omits its sentence-level mechanism.
+% metric: ccp_decision_entropy_proxy
+\item \textbf{CCP entropy proxy.} Mean $h_{it}$ over tokens whose above relevance weight is at least 1.0, or zero if none qualify; then pool mean. This proxy does not compute claim-conditioned probability \cite{fadeeva2024ccp}.
+% metric: mean_token_entropy
+\item \textbf{Mean token entropy.} Pool mean of the candidate mean $h_{it}$.
+% metric: max_token_entropy
+\item \textbf{Max token entropy.} Pool mean of $\max_t h_{it}$, rather than the maximum over all candidates.
+% metric: token_entropy_variance
+\item \textbf{Token entropy variance.} Pool mean of the within-candidate population variance of $h_{it}$.
+% metric: mean_margin_uncertainty
+\item \textbf{Mean margin uncertainty.} Mean over tokens and then candidates of $1-(p^{(1)}_{it}-p^{(2)}_{it})$, using the largest two token probabilities.
+% metric: mean_top1_uncertainty
+\item \textbf{Mean top-1 uncertainty.} Mean over tokens and then candidates of $1-p^{(1)}_{it}$.
+% metric: ast_structural_jsd
+\item \textbf{AST structural JSD.} Mean AST divergence over the $m(m-1)/2$ distinct pairs.
+% metric: ast_kernel_entropy
+\item \textbf{AST kernel entropy.} $V(K^{A})$ using the AST distances and bandwidth 0.35.
+\end{enumerate}
+
+\subsection{Execution, distance, and hidden-state measures (rows 12--32)}
+\begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\parsep}{0pt}\setcounter{enumi}{11}
+% metric: execution_semantic_entropy
+\item \textbf{Execution semantic entropy.} $H(q)$ over exact public-signature groups; observed execution replaces language-level semantic grouping \cite{farquhar2024semantic}.
+% metric: likelihood_weighted_execution_entropy
+\item \textbf{Likelihood-weighted execution entropy.} Assign candidate weight $w_i=\exp(-\overline{\mathrm{NLL}}_i)$, sum weights within signature groups, normalize, and apply $H$. Temperature is 1. This uses mean-token likelihood, not full-sequence probability.
+% metric: per_test_execution_entropy
+\item \textbf{Per-test execution entropy.} Split each signature on \texttt{|}, compute empirical output entropy for each component, and average components. Short signatures receive a missing-component category.
+% metric: semantic_variation_ratio
+\item \textbf{Semantic variation ratio.} $1-\max_gq_g$.
+% metric: public_outcome_entropy
+\item \textbf{Public outcome entropy.} Binary entropy of the fraction of candidates passing all public assertions. This summarizes correctness on public tests, unlike agreement between returned outputs.
+% metric: semantic_distance_entropy
+\item \textbf{Semantic distance entropy.} Mean $D(s_i,s_j)$ over distinct pairs. Despite its historical name, this row is a mean distance, not Shannon entropy.
+% metric: density_sensitive_distance_entropy
+\item \textbf{Density-sensitive distance entropy.} $m^{-1}\sum_i[(m^{-1}\sum_jD_{ij})/\max(d_i,\epsilon)]$ from execution distances.
+% metric: kernel_language_entropy
+\item \textbf{Kernel language entropy.} $V(K^E)$ from execution distances. This is an execution-kernel adaptation of the matrix-entropy idea in KLE \cite{nikitin2024kle}; it does not reproduce KLE's language-based similarity construction.
+% metric: lexical_kernel_entropy
+\item \textbf{Lexical kernel entropy.} $V(K^L)$ after collapsing source-code whitespace and applying the shared distance routine.
+% metric: semantic_density_uncertainty
+\item \textbf{Semantic density uncertainty.} $m^{-1}\sum_i-\ln\max(d_i,\epsilon)$ from the execution kernel.
+% metric: eigenscore
+\item \textbf{Eigenscore.} Center the saved hidden-vector matrix $E$ across candidates and set $G=E_cE_c^T/d$, where $d$ is hidden dimension. Return $m^{-1}\sum_j\ln\max(\lambda_j(G)+10^{-4},\epsilon)$. This EigenScore-style diagnostic \cite{chen2024inside} uses the above normalized last-layer vectors and no inference-time feature clipping.
+% metric: hidden_kernel_entropy
+\item \textbf{Hidden kernel entropy.} $V(K^H)$ from hidden cosine distances at bandwidth 0.2.
+% metric: hidden_dispersion
+\item \textbf{Hidden dispersion.} Mean $D^H_{ij}$ over distinct candidate pairs.
+% metric: execution_renyi2_kernel_entropy
+\item \textbf{Execution R\'enyi-2 kernel entropy.} $R_2(K^E)$.
+% metric: first_functional_set_uncertainty
+\item \textbf{First functional-set uncertainty.} $1-n_{g(s_1)}/m$. Unlike modal variation ratio, the reference group is that of candidate 1, even when it is not the largest group.
+% metric: soft_nearest_neighbor_execution_uncertainty
+\item \textbf{Soft-neighbor execution uncertainty.} For each $i$, divide $\sum_{j\ne i:s_j=s_i}\exp[(1-D_{ij})/0.25]$ by $\sum_{j\ne i}\exp[(1-D_{ij})/0.25]$, floor numerator and denominator at $\epsilon$, take negative natural log, and average over $i$. Singleton groups thus receive a large finite loss.
+% metric: evidential_execution_entropy_adapted
+\item \textbf{Evidential execution entropy (adapted).} Let $u$ be the number of singleton groups divided by $m$, $a_g=(1-u)q_g$, and $F=\max(G+1,2)$ for $G$ observed groups. Return $-\sum_{g:a_g>0}a_g\log_2a_g-u\log_2[u/(2^F-1)]$, omitting the final term when $u=0$. The unknown-behavior mass and frame size are project heuristics.
+% metric: execution_structural_entropy_adapted
+\item \textbf{Execution structural entropy (adapted).} Use execution distance as a weighted adjacency matrix, zero its diagonal, and let $d_i$ be degree and $v=\sum_i d_i$. For every set partition $\mathcal P$ of the six candidates, compute
+\[
+-\sum_{B\in\mathcal P}\left[\frac{c_B}{v}\log_2\frac{v_B}{v}
++\sum_{i\in B}\frac{d_i}{v}\log_2\frac{d_i}{v_B}\right],
+\]
+where $v_B=\sum_{i\in B}d_i$ and $c_B$ is the cut weight to its complement. Return the minimum over partitions; skip zero-volume terms and return zero for $v\le\epsilon$.
+% metric: hidden_renyi2_kernel_entropy
+\item \textbf{Hidden R\'enyi-2 kernel entropy.} $R_2(K^H)$.
+% metric: multiview_kernel_entropy_adapted
+\item \textbf{Multiview kernel entropy (adapted).} $V((K^E+K^A+K^L+K^H)/4)$, aligning all views by candidate index.
+% metric: multiview_kernel_disagreement_adapted
+\item \textbf{Multiview disagreement (adapted).} Average $\|K^v-K^w\|_F^2/m^2$ over the six unordered pairs of the four view kernels.
+\end{enumerate}
+
+\subsection{Length-adjusted measures (rows 33--39)}
+Within each analyzed model/cohort/seed, regress a base score on pool-mean replay length using the first configured calibration tasks, in archived task order, and report the residual for every task. The fit uses at least two tasks when available, capped by cohort size. If calibration-length variance is at most $10^{-12}$, subtract the calibration-score mean instead. These are post-hoc transformations: the fit tasks remain in the reported matrix and the adjustment is not an independent calibration evaluation. HumanEval uses ten calibration tasks; per-run configuration fixes the MBPP fit subsets.
+\begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\parsep}{0pt}\setcounter{enumi}{32}
+% metric: mean_nll_length_debiased
+\item \textbf{Mean NLL (LD):} residual of row 2.
+% metric: execution_semantic_entropy_length_debiased
+\item \textbf{Execution semantic entropy (LD):} residual of row 12.
+% metric: likelihood_weighted_execution_entropy_length_debiased
+\item \textbf{Likelihood-weighted execution entropy (LD):} residual of row 13.
+% metric: per_test_execution_entropy_length_debiased
+\item \textbf{Per-test execution entropy (LD):} residual of row 14.
+% metric: soft_nearest_neighbor_execution_uncertainty_length_debiased
+\item \textbf{Soft-neighbor execution uncertainty (LD):} residual of row 27.
+% metric: evidential_execution_entropy_adapted_length_debiased
+\item \textbf{Evidential execution entropy (LD):} residual of row 28.
+% metric: execution_structural_entropy_adapted_length_debiased
+\item \textbf{Execution structural entropy (LD):} residual of row 29.
+\end{enumerate}
+
+Rows 1--11, 20, 22--24, and 30 use model outputs, code, or hidden states without public execution. Execution rows use public inputs; row 16 additionally uses expected public outcomes, row 13 also uses likelihood, and rows 31--32 combine all views. Length adjustment inherits the information requirements of its base score. None of these formulas uses held-out correctness labels. The catalog contains related transformations and diagnostics; its 39 rows are not 39 independent published algorithms.
+
+\endgroup
+\begin{thebibliography}{5}
+\bibitem{duan2024sar} J. Duan et al., ``Shifting Attention to Relevance: Towards the Predictive Uncertainty Quantification of Free-Form Large Language Models,'' in \emph{Proc. ACL}, pp. 5050--5063, 2024, doi: 10.18653/v1/2024.acl-long.276.
+\bibitem{fadeeva2024ccp} E. Fadeeva et al., ``Fact-Checking the Output of Large Language Models via Token-Level Uncertainty Quantification,'' in \emph{Findings of ACL}, pp. 9367--9385, 2024, doi: 10.18653/v1/2024.findings-acl.558.
+\bibitem{farquhar2024semantic} S. Farquhar, J. Kossen, L. Kuhn, and Y. Gal, ``Detecting hallucinations in large language models using semantic entropy,'' \emph{Nature}, vol. 630, pp. 625--630, 2024.
+\bibitem{nikitin2024kle} A. Nikitin, J. Kossen, Y. Gal, and P. Marttinen, ``Kernel Language Entropy: Fine-grained Uncertainty Quantification for LLMs from Semantic Similarities,'' in \emph{Advances in Neural Information Processing Systems}, vol. 37, 2024.
+\bibitem{chen2024inside} C. Chen et al., ``INSIDE: LLMs' Internal States Retain the Power of Hallucination Detection,'' in \emph{Proc. ICLR}, 2024; arXiv:2402.03744.
+\end{thebibliography}
+\end{document}

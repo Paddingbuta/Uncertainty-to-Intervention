@@ -1,0 +1,7 @@
+Model,Dataset,States,Mean baseline,Full,H increment [95% CI]
+CodeLlama,HumanEval,30,5.593,5.982,"+0.001 [-0.005, +0.007]"
+CodeLlama,MBPP,67,5.201,5.289,"+0.008 [-0.028, +0.052]"
+Base,HumanEval,60,35.626,37.179,"-0.070 [-0.685, +0.548]"
+Base,MBPP,74,20.215,21.723,"-0.093 [-0.237, +0.051]"
+Instruct,HumanEval,63,9.725,9.832,"-0.030 [-0.194, +0.137]"
+Instruct,MBPP,74,26.470,27.347,"-0.234 [-0.605, +0.150]"

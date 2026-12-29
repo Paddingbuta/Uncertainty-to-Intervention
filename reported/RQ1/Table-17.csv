@@ -1,0 +1,6 @@
+Model,MBPP first,MBPP public+NLL,HumanEval first,HumanEval public+NLL
+Qwen3B,27.0 [400/C],48.6 [400/C],37.20 [164/C],55.79 [164/C]
+DeepSeek1.3B,21.1 [400/C],42.0 [400/C],23.17 [164/C],33.84 [164/C]
+CodeLlama7B,19.9 [400/C],37.9 [400/C],1.83 [164/C],16.46 [164/C]
+Qwen7B-Base,36.5 [400/C],58.6 [400/C],44.51 [164/C],63.11 [164/C]
+Qwen7B-Inst,45.0 [400/C],61.5 [400/C],64.63 [164/C],83.23 [164/C]

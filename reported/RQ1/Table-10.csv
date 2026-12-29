@@ -1,0 +1,11 @@
+Dataset,Model,10%,25%,50%,75%,100%
+MBPP,Qwen3B,+0.29,+0.75,+0.61,-0.67,+0.00
+MBPP,DeepSeek1.3B,+0.23,+0.56,+0.14,-0.70,+0.00
+MBPP,CodeLlama7B,-0.01,-0.15,+0.15,-0.11,+0.00
+MBPP,Qwen7B-Base,+0.14,+0.26,-1.15,-0.46,+0.00
+MBPP,Qwen7B-Inst,+0.22,+0.39,-0.91,-0.01,+0.00
+HumanEval,Qwen3B,-0.02,-0.05,-2.65,-0.78,+0.00
+HumanEval,DeepSeek1.3B,+0.13,+0.36,+0.36,-0.22,+0.00
+HumanEval,CodeLlama7B,-0.15,-0.44,-0.88,-1.31,+0.00
+HumanEval,Qwen7B-Base,+0.45,+0.46,-1.60,-1.26,+0.00
+HumanEval,Qwen7B-Inst,-0.05,-0.68,+0.07,+0.26,+0.00

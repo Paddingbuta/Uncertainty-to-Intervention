@@ -1,0 +1,9 @@
+Model,Dataset,Endpoint,I,O,C,F,F-C [95% CI]
+Base,HumanEval,raw,13.04,23.19,23.19,22.46,"-0.72 [-4.35, 2.17]"
+Base,HumanEval,normalized,34.06,62.32,62.32,62.32,"+0.00 [-3.62, 2.90]"
+Base,MBPP,raw,30.90,44.94,45.51,44.94,"-0.56 [-2.25, 1.12]"
+Base,MBPP,normalized,31.46,48.31,48.88,48.31,"-0.56 [-2.25, 1.12]"
+Instruct,HumanEval,raw,20.29,57.97,57.97,63.04,"+5.07 [1.45, 10.14]"
+Instruct,HumanEval,normalized,29.71,76.09,76.09,82.61,"+6.52 [2.17, 12.32]"
+Instruct,MBPP,raw,29.21,50.56,50.56,48.88,"-1.69 [-5.62, 1.69]"
+Instruct,MBPP,normalized,29.78,52.25,52.25,50.56,"-1.69 [-5.62, 1.69]"

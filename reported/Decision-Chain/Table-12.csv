@@ -1,0 +1,5 @@
+Model,Dataset,States,Observe (%),Rollback (%),Difference [95% CI]
+Base,HumanEval,54,21.30,8.33,"+12.96 [5.56, 21.30]"
+Base,MBPP,68,36.03,17.65,"+18.38 [9.56, 27.94]"
+Instruct,HumanEval,57,34.21,6.14,"+28.07 [17.54, 39.47]"
+Instruct,MBPP,68,25.74,11.76,"+13.97 [6.62, 22.06]"

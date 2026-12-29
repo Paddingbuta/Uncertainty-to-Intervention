@@ -1,0 +1,3879 @@
+{
+  "rq1": {
+    "matrix": [
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "mean_generated_tokens",
+        "auc": 0.3361801242236025
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "mean_nll",
+        "auc": 0.4860248447204969
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "sar_code_adapted",
+        "auc": 0.42598343685300205
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "ccp_decision_entropy_proxy",
+        "auc": 0.5595238095238095
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "mean_token_entropy",
+        "auc": 0.5160455486542443
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "max_token_entropy",
+        "auc": 0.38095238095238093
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "token_entropy_variance",
+        "auc": 0.42339544513457555
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "mean_margin_uncertainty",
+        "auc": 0.6630434782608695
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "mean_top1_uncertainty",
+        "auc": 0.6242236024844721
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "ast_structural_jsd",
+        "auc": 0.21066252587991718
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "ast_kernel_entropy",
+        "auc": 0.1972049689440994
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "execution_semantic_entropy",
+        "auc": 0.644927536231884
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "likelihood_weighted_execution_entropy",
+        "auc": 0.6997929606625258
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "per_test_execution_entropy",
+        "auc": 0.49922360248447206
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "semantic_variation_ratio",
+        "auc": 0.6299171842650103
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "public_outcome_entropy",
+        "auc": 0.07324016563146998
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "semantic_distance_entropy",
+        "auc": 0.2261904761904762
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "density_sensitive_distance_entropy",
+        "auc": 0.2836438923395445
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "kernel_language_entropy",
+        "auc": 0.29037267080745344
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "lexical_kernel_entropy",
+        "auc": 0.4580745341614907
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "semantic_density_uncertainty",
+        "auc": 0.2349896480331263
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "eigenscore",
+        "auc": 0.35093167701863354
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "hidden_kernel_entropy",
+        "auc": 0.3385093167701863
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "hidden_dispersion",
+        "auc": 0.3447204968944099
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "execution_renyi2_kernel_entropy",
+        "auc": 0.2432712215320911
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "first_functional_set_uncertainty",
+        "auc": 0.6842650103519669
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "soft_nearest_neighbor_execution_uncertainty",
+        "auc": 0.6899585921325052
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "evidential_execution_entropy_adapted",
+        "auc": 0.6436335403726708
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "execution_structural_entropy_adapted",
+        "auc": 0.33229813664596275
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "hidden_renyi2_kernel_entropy",
+        "auc": 0.3219461697722567
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "multiview_kernel_entropy_adapted",
+        "auc": 0.2593167701863354
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "multiview_kernel_disagreement_adapted",
+        "auc": 0.2489648033126294
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "mean_nll_length_debiased",
+        "auc": 0.593167701863354
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "execution_semantic_entropy_length_debiased",
+        "auc": 0.7148033126293996
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "likelihood_weighted_execution_entropy_length_debiased",
+        "auc": 0.7329192546583851
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "per_test_execution_entropy_length_debiased",
+        "auc": 0.6428571428571429
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "soft_nearest_neighbor_execution_uncertainty_length_debiased",
+        "auc": 0.7505175983436853
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "evidential_execution_entropy_adapted_length_debiased",
+        "auc": 0.7329192546583851
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "metric": "execution_structural_entropy_adapted_length_debiased",
+        "auc": 0.3830227743271222
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "mean_generated_tokens",
+        "auc": 0.7266081871345029
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "mean_nll",
+        "auc": 0.7503654970760234
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "sar_code_adapted",
+        "auc": 0.7212301587301587
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "ccp_decision_entropy_proxy",
+        "auc": 0.7257727652464494
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "mean_token_entropy",
+        "auc": 0.7435254803675856
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "max_token_entropy",
+        "auc": 0.7512531328320802
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "token_entropy_variance",
+        "auc": 0.7074456975772765
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "mean_margin_uncertainty",
+        "auc": 0.7737573099415205
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "mean_top1_uncertainty",
+        "auc": 0.7705722639933166
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "ast_structural_jsd",
+        "auc": 0.7845133667502089
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "ast_kernel_entropy",
+        "auc": 0.7780388471177945
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "execution_semantic_entropy",
+        "auc": 0.8501461988304093
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "likelihood_weighted_execution_entropy",
+        "auc": 0.8586570593149541
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "per_test_execution_entropy",
+        "auc": 0.8239609440267335
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "semantic_variation_ratio",
+        "auc": 0.8542449874686717
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "public_outcome_entropy",
+        "auc": 0.3399122807017544
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "semantic_distance_entropy",
+        "auc": 0.8249007936507936
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "density_sensitive_distance_entropy",
+        "auc": 0.8103331244778613
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "kernel_language_entropy",
+        "auc": 0.8382153299916458
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "lexical_kernel_entropy",
+        "auc": 0.5891290726817042
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "semantic_density_uncertainty",
+        "auc": 0.8246136173767753
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "eigenscore",
+        "auc": 0.6961675020885547
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "hidden_kernel_entropy",
+        "auc": 0.6712614870509608
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "hidden_dispersion",
+        "auc": 0.6788847117794486
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "execution_renyi2_kernel_entropy",
+        "auc": 0.8398861737677528
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "first_functional_set_uncertainty",
+        "auc": 0.8914734753550543
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "soft_nearest_neighbor_execution_uncertainty",
+        "auc": 0.8035453216374269
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "evidential_execution_entropy_adapted",
+        "auc": 0.8149279448621554
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "execution_structural_entropy_adapted",
+        "auc": 0.8466217627401837
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "hidden_renyi2_kernel_entropy",
+        "auc": 0.665048036758563
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "multiview_kernel_entropy_adapted",
+        "auc": 0.8361006683375104
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "multiview_kernel_disagreement_adapted",
+        "auc": 0.8264411027568922
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "mean_nll_length_debiased",
+        "auc": 0.639672096908939
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "execution_semantic_entropy_length_debiased",
+        "auc": 0.7298715538847118
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "likelihood_weighted_execution_entropy_length_debiased",
+        "auc": 0.743577694235589
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "per_test_execution_entropy_length_debiased",
+        "auc": 0.6511330409356725
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "soft_nearest_neighbor_execution_uncertainty_length_debiased",
+        "auc": 0.5983970342522974
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "evidential_execution_entropy_adapted_length_debiased",
+        "auc": 0.6763523391812866
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "metric": "execution_structural_entropy_adapted_length_debiased",
+        "auc": 0.6380012531328321
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "mean_generated_tokens",
+        "auc": 0.6498686932993792
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "mean_nll",
+        "auc": 0.5261021804870285
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "sar_code_adapted",
+        "auc": 0.5882938086901162
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "ccp_decision_entropy_proxy",
+        "auc": 0.5869409517746299
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "mean_token_entropy",
+        "auc": 0.5646983924876652
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "max_token_entropy",
+        "auc": 0.5852896705395512
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "token_entropy_variance",
+        "auc": 0.5492996975966895
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "mean_margin_uncertainty",
+        "auc": 0.5965303199108706
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "mean_top1_uncertainty",
+        "auc": 0.5826834314817763
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "ast_structural_jsd",
+        "auc": 0.70352538596212
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "ast_kernel_entropy",
+        "auc": 0.6994668152156613
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "execution_semantic_entropy",
+        "auc": 0.7420420181441987
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "likelihood_weighted_execution_entropy",
+        "auc": 0.7475728155339806
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "per_test_execution_entropy",
+        "auc": 0.7294087219481139
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "semantic_variation_ratio",
+        "auc": 0.7442105681999045
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "public_outcome_entropy",
+        "auc": 0.49192264841636163
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "semantic_distance_entropy",
+        "auc": 0.7207743116345695
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "density_sensitive_distance_entropy",
+        "auc": 0.7101504058570747
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "kernel_language_entropy",
+        "auc": 0.726921852618176
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "lexical_kernel_entropy",
+        "auc": 0.6204042654782748
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "semantic_density_uncertainty",
+        "auc": 0.7159398376571702
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "eigenscore",
+        "auc": 0.639503421932198
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "hidden_kernel_entropy",
+        "auc": 0.633694095177463
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "hidden_dispersion",
+        "auc": 0.6388269934744549
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "execution_renyi2_kernel_entropy",
+        "auc": 0.7270810122552921
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "first_functional_set_uncertainty",
+        "auc": 0.8104010822855324
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "soft_nearest_neighbor_execution_uncertainty",
+        "auc": 0.7154822537004616
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "evidential_execution_entropy_adapted",
+        "auc": 0.7216894795479867
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "execution_structural_entropy_adapted",
+        "auc": 0.7345217252904663
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "hidden_renyi2_kernel_entropy",
+        "auc": 0.6342909438166481
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "multiview_kernel_entropy_adapted",
+        "auc": 0.7167754257520292
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "multiview_kernel_disagreement_adapted",
+        "auc": 0.7141492917396148
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "mean_nll_length_debiased",
+        "auc": 0.5343784816170619
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "execution_semantic_entropy_length_debiased",
+        "auc": 0.6210409040267388
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "likelihood_weighted_execution_entropy_length_debiased",
+        "auc": 0.6326595575362088
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "per_test_execution_entropy_length_debiased",
+        "auc": 0.5829818558013687
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "soft_nearest_neighbor_execution_uncertainty_length_debiased",
+        "auc": 0.5442065892089766
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "evidential_execution_entropy_adapted_length_debiased",
+        "auc": 0.5761180964507401
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "metric": "execution_structural_entropy_adapted_length_debiased",
+        "auc": 0.5822059525704282
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "mean_generated_tokens",
+        "auc": 0.6588890561493301
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "mean_nll",
+        "auc": 0.4860003010687942
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "sar_code_adapted",
+        "auc": 0.5349992473280144
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "ccp_decision_entropy_proxy",
+        "auc": 0.5472678006924582
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "mean_token_entropy",
+        "auc": 0.5186286316423303
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "max_token_entropy",
+        "auc": 0.5465151287069095
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "token_entropy_variance",
+        "auc": 0.5084299262381454
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "mean_margin_uncertainty",
+        "auc": 0.5293918410356766
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "mean_top1_uncertainty",
+        "auc": 0.5272090922775854
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "ast_structural_jsd",
+        "auc": 0.669087761553515
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "ast_kernel_entropy",
+        "auc": 0.6692006623513472
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "execution_semantic_entropy",
+        "auc": 0.7591637814240554
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "likelihood_weighted_execution_entropy",
+        "auc": 0.763247026945657
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "per_test_execution_entropy",
+        "auc": 0.7366588890561493
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "semantic_variation_ratio",
+        "auc": 0.7533493903356917
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "public_outcome_entropy",
+        "auc": 0.5011101911786844
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "semantic_distance_entropy",
+        "auc": 0.7247854884841186
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "density_sensitive_distance_entropy",
+        "auc": 0.7059686888454012
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "kernel_language_entropy",
+        "auc": 0.7457285864820111
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "lexical_kernel_entropy",
+        "auc": 0.5941968989914196
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "semantic_density_uncertainty",
+        "auc": 0.726761252446184
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "eigenscore",
+        "auc": 0.5897561342766823
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "hidden_kernel_entropy",
+        "auc": 0.5888529278940238
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "hidden_dispersion",
+        "auc": 0.5899066686737919
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "execution_renyi2_kernel_entropy",
+        "auc": 0.7452769832906819
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "first_functional_set_uncertainty",
+        "auc": 0.8071466205027849
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "soft_nearest_neighbor_execution_uncertainty",
+        "auc": 0.7188581965979226
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "evidential_execution_entropy_adapted",
+        "auc": 0.7304305283757339
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "execution_structural_entropy_adapted",
+        "auc": 0.7585051934367003
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "hidden_renyi2_kernel_entropy",
+        "auc": 0.5885142255005269
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "multiview_kernel_entropy_adapted",
+        "auc": 0.731822971548999
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "multiview_kernel_disagreement_adapted",
+        "auc": 0.7188393797982839
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "mean_nll_length_debiased",
+        "auc": 0.5429399367755532
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "execution_semantic_entropy_length_debiased",
+        "auc": 0.6948855938581966
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "likelihood_weighted_execution_entropy_length_debiased",
+        "auc": 0.7127615535149782
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "per_test_execution_entropy_length_debiased",
+        "auc": 0.646112449194641
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "soft_nearest_neighbor_execution_uncertainty_length_debiased",
+        "auc": 0.6185646545235587
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "evidential_execution_entropy_adapted_length_debiased",
+        "auc": 0.6591713081439109
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "metric": "execution_structural_entropy_adapted_length_debiased",
+        "auc": 0.5783719704952581
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "mean_generated_tokens",
+        "auc": 0.5423918347430059
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "mean_nll",
+        "auc": 0.6365484710474951
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "sar_code_adapted",
+        "auc": 0.6715598568640209
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "ccp_decision_entropy_proxy",
+        "auc": 0.6523259596616786
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "mean_token_entropy",
+        "auc": 0.6641184124918673
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "max_token_entropy",
+        "auc": 0.6416720884840599
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "token_entropy_variance",
+        "auc": 0.6461450878334418
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "mean_margin_uncertainty",
+        "auc": 0.6521633051398829
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "mean_top1_uncertainty",
+        "auc": 0.6580595315549772
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "ast_structural_jsd",
+        "auc": 0.7138906961613533
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "ast_kernel_entropy",
+        "auc": 0.7057173064411191
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "execution_semantic_entropy",
+        "auc": 0.7816769681197138
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "likelihood_weighted_execution_entropy",
+        "auc": 0.7857026675341574
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "per_test_execution_entropy",
+        "auc": 0.7749268054651919
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "semantic_variation_ratio",
+        "auc": 0.7785052049446974
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "public_outcome_entropy",
+        "auc": 0.6622072218607677
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "semantic_distance_entropy",
+        "auc": 0.761324821080026
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "density_sensitive_distance_entropy",
+        "auc": 0.7495527000650618
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "kernel_language_entropy",
+        "auc": 0.7717347104749512
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "lexical_kernel_entropy",
+        "auc": 0.586857514638907
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "semantic_density_uncertainty",
+        "auc": 0.760491216655823
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "eigenscore",
+        "auc": 0.681969746258946
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "hidden_kernel_entropy",
+        "auc": 0.6757075471698113
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "hidden_dispersion",
+        "auc": 0.6800585556278465
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "execution_renyi2_kernel_entropy",
+        "auc": 0.7676480156148341
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "first_functional_set_uncertainty",
+        "auc": 0.8172576447625244
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "soft_nearest_neighbor_execution_uncertainty",
+        "auc": 0.7373332791151594
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "evidential_execution_entropy_adapted",
+        "auc": 0.7459539687703318
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "execution_structural_entropy_adapted",
+        "auc": 0.787044567338972
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "hidden_renyi2_kernel_entropy",
+        "auc": 0.6748129472999349
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "multiview_kernel_entropy_adapted",
+        "auc": 0.7652895250487963
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "multiview_kernel_disagreement_adapted",
+        "auc": 0.7693152244632401
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "mean_nll_length_debiased",
+        "auc": 0.6429326610279765
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "execution_semantic_entropy_length_debiased",
+        "auc": 0.7378009108653221
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "likelihood_weighted_execution_entropy_length_debiased",
+        "auc": 0.7386548471047495
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "per_test_execution_entropy_length_debiased",
+        "auc": 0.7099056603773585
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "soft_nearest_neighbor_execution_uncertainty_length_debiased",
+        "auc": 0.6364264801561483
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "evidential_execution_entropy_adapted_length_debiased",
+        "auc": 0.6935182173064411
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "metric": "execution_structural_entropy_adapted_length_debiased",
+        "auc": 0.6852228366948602
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "mean_generated_tokens",
+        "auc": 0.7455920878344567
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "mean_nll",
+        "auc": 0.3871800155025069
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "sar_code_adapted",
+        "auc": 0.5469637653430666
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "ccp_decision_entropy_proxy",
+        "auc": 0.5573053110803677
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "mean_token_entropy",
+        "auc": 0.4919004307342105
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "max_token_entropy",
+        "auc": 0.6774006809328977
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "token_entropy_variance",
+        "auc": 0.5267614478164032
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "mean_margin_uncertainty",
+        "auc": 0.490203004346589
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "mean_top1_uncertainty",
+        "auc": 0.48677871643167614
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "ast_structural_jsd",
+        "auc": 0.6621925254368666
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "ast_kernel_entropy",
+        "auc": 0.6533227366830522
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "execution_semantic_entropy",
+        "auc": 0.8129838401083214
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "likelihood_weighted_execution_entropy",
+        "auc": 0.8116935998194644
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "per_test_execution_entropy",
+        "auc": 0.8055073146322079
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "semantic_variation_ratio",
+        "auc": 0.8106878992140818
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "public_outcome_entropy",
+        "auc": 0.31865010449474584
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "semantic_distance_entropy",
+        "auc": 0.808225159195047
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "density_sensitive_distance_entropy",
+        "auc": 0.8008565625643894
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "kernel_language_entropy",
+        "auc": 0.8153877098480166
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "lexical_kernel_entropy",
+        "auc": 0.7326994966591116
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "semantic_density_uncertainty",
+        "auc": 0.8118898340839293
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "eigenscore",
+        "auc": 0.5791658081417597
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "hidden_kernel_entropy",
+        "auc": 0.553724035753883
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "hidden_dispersion",
+        "auc": 0.5684317938755286
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "execution_renyi2_kernel_entropy",
+        "auc": 0.8148480656207381
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "first_functional_set_uncertainty",
+        "auc": 0.8489584866413524
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "soft_nearest_neighbor_execution_uncertainty",
+        "auc": 0.7900931131584886
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "evidential_execution_entropy_adapted",
+        "auc": 0.7985998685230428
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "execution_structural_entropy_adapted",
+        "auc": 0.8135332960488231
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "hidden_renyi2_kernel_entropy",
+        "auc": 0.5518794336679127
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "multiview_kernel_entropy_adapted",
+        "auc": 0.8116935998194644
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "multiview_kernel_disagreement_adapted",
+        "auc": 0.8085440398748025
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "mean_nll_length_debiased",
+        "auc": 0.5642421923292026
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "execution_semantic_entropy_length_debiased",
+        "auc": 0.7297608885487495
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "likelihood_weighted_execution_entropy_length_debiased",
+        "auc": 0.7264935880454086
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "per_test_execution_entropy_length_debiased",
+        "auc": 0.7262777303544972
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "soft_nearest_neighbor_execution_uncertainty_length_debiased",
+        "auc": 0.6839303760829678
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "evidential_execution_entropy_adapted_length_debiased",
+        "auc": 0.7130515409295617
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "metric": "execution_structural_entropy_adapted_length_debiased",
+        "auc": 0.593682237855552
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "mean_generated_tokens",
+        "auc": 0.6286255497519669
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "mean_nll",
+        "auc": 0.5549189320980129
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "sar_code_adapted",
+        "auc": 0.5644276484213093
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "ccp_decision_entropy_proxy",
+        "auc": 0.5883494781458941
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "mean_token_entropy",
+        "auc": 0.5668188936505406
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "max_token_entropy",
+        "auc": 0.6281660555706636
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "token_entropy_variance",
+        "auc": 0.5790564427648421
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "mean_margin_uncertainty",
+        "auc": 0.567962940387663
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "mean_top1_uncertainty",
+        "auc": 0.5675222010709028
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "ast_structural_jsd",
+        "auc": 0.558876208516584
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "ast_kernel_entropy",
+        "auc": 0.555847297892891
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "execution_semantic_entropy",
+        "auc": 0.7321102035840547
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "likelihood_weighted_execution_entropy",
+        "auc": 0.7407046202608801
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "per_test_execution_entropy",
+        "auc": 0.7266525380020443
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "semantic_variation_ratio",
+        "auc": 0.7224795806412289
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "public_outcome_entropy",
+        "auc": 0.2512214105533623
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "semantic_distance_entropy",
+        "auc": 0.7278200283198455
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "density_sensitive_distance_entropy",
+        "auc": 0.7272292500867412
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "kernel_language_entropy",
+        "auc": 0.7353313515693133
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "lexical_kernel_entropy",
+        "auc": 0.6403004529299787
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "semantic_density_uncertainty",
+        "auc": 0.730337868884742
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "eigenscore",
+        "auc": 0.5673065201286583
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "hidden_kernel_entropy",
+        "auc": 0.5594200995883307
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "hidden_dispersion",
+        "auc": 0.5586792824388825
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "execution_renyi2_kernel_entropy",
+        "auc": 0.7341779273999194
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "first_functional_set_uncertainty",
+        "auc": 0.7755324037172141
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "soft_nearest_neighbor_execution_uncertainty",
+        "auc": 0.7169093858719605
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "evidential_execution_entropy_adapted",
+        "auc": 0.7226296195575728
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "execution_structural_entropy_adapted",
+        "auc": 0.7202665066251559
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "hidden_renyi2_kernel_entropy",
+        "auc": 0.5575164808372172
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "multiview_kernel_entropy_adapted",
+        "auc": 0.7042732958861204
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "multiview_kernel_disagreement_adapted",
+        "auc": 0.6929922448635115
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "mean_nll_length_debiased",
+        "auc": 0.595692007614475
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "execution_semantic_entropy_length_debiased",
+        "auc": 0.7063879068633426
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "likelihood_weighted_execution_entropy_length_debiased",
+        "auc": 0.7089432571573252
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "per_test_execution_entropy_length_debiased",
+        "auc": 0.7006254747325087
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "soft_nearest_neighbor_execution_uncertainty_length_debiased",
+        "auc": 0.68075469574921
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "evidential_execution_entropy_adapted_length_debiased",
+        "auc": 0.6981263890321552
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "metric": "execution_structural_entropy_adapted_length_debiased",
+        "auc": 0.6298258610827183
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "mean_generated_tokens",
+        "auc": 0.5565544140030442
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "mean_nll",
+        "auc": 0.6790731227803145
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "sar_code_adapted",
+        "auc": 0.6583190639269406
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "ccp_decision_entropy_proxy",
+        "auc": 0.6548785514967022
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "mean_token_entropy",
+        "auc": 0.6588343480466768
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "max_token_entropy",
+        "auc": 0.5931554414003044
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "token_entropy_variance",
+        "auc": 0.599552891933029
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "mean_margin_uncertainty",
+        "auc": 0.650851407914764
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "mean_top1_uncertainty",
+        "auc": 0.6527777777777778
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "ast_structural_jsd",
+        "auc": 0.6430111618467783
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "ast_kernel_entropy",
+        "auc": 0.6328798833079655
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "execution_semantic_entropy",
+        "auc": 0.7589064878234398
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "likelihood_weighted_execution_entropy",
+        "auc": 0.7678843226788432
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "per_test_execution_entropy",
+        "auc": 0.762390601217656
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "semantic_variation_ratio",
+        "auc": 0.7475900558092339
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "public_outcome_entropy",
+        "auc": 0.41853754439370877
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "semantic_distance_entropy",
+        "auc": 0.7605593607305936
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "density_sensitive_distance_entropy",
+        "auc": 0.758228691019787
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "kernel_language_entropy",
+        "auc": 0.7601510971588027
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "lexical_kernel_entropy",
+        "auc": 0.6264269406392694
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "semantic_density_uncertainty",
+        "auc": 0.7612173389142567
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "eigenscore",
+        "auc": 0.6130771182141045
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "hidden_kernel_entropy",
+        "auc": 0.6032629375951294
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "hidden_dispersion",
+        "auc": 0.6106433916793506
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "execution_renyi2_kernel_entropy",
+        "auc": 0.7623192541856926
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "first_functional_set_uncertainty",
+        "auc": 0.7734929921359716
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "soft_nearest_neighbor_execution_uncertainty",
+        "auc": 0.7428415144596652
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "evidential_execution_entropy_adapted",
+        "auc": 0.7524614726027398
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "execution_structural_entropy_adapted",
+        "auc": 0.7520809550989346
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "hidden_renyi2_kernel_entropy",
+        "auc": 0.6019311263318112
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "multiview_kernel_entropy_adapted",
+        "auc": 0.7387747336377474
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "multiview_kernel_disagreement_adapted",
+        "auc": 0.7456557584982243
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "mean_nll_length_debiased",
+        "auc": 0.7272244419076611
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "execution_semantic_entropy_length_debiased",
+        "auc": 0.7345375126839168
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "likelihood_weighted_execution_entropy_length_debiased",
+        "auc": 0.739226598173516
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "per_test_execution_entropy_length_debiased",
+        "auc": 0.7402769850329782
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "soft_nearest_neighbor_execution_uncertainty_length_debiased",
+        "auc": 0.7139380390664637
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "evidential_execution_entropy_adapted_length_debiased",
+        "auc": 0.7295828576864536
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "metric": "execution_structural_entropy_adapted_length_debiased",
+        "auc": 0.671732305936073
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "mean_generated_tokens",
+        "auc": 0.5960252399956855
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "mean_nll",
+        "auc": 0.6265774997303419
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "sar_code_adapted",
+        "auc": 0.6287684715780391
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "ccp_decision_entropy_proxy",
+        "auc": 0.6235033976917269
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "mean_token_entropy",
+        "auc": 0.6264291877898824
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "max_token_entropy",
+        "auc": 0.6363728292525078
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "token_entropy_variance",
+        "auc": 0.5785648797324991
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "mean_margin_uncertainty",
+        "auc": 0.6231326178405782
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "mean_top1_uncertainty",
+        "auc": 0.6304673174414842
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "ast_structural_jsd",
+        "auc": 0.6206821000970769
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "ast_kernel_entropy",
+        "auc": 0.6186428109157588
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "execution_semantic_entropy",
+        "auc": 0.779615197929026
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "likelihood_weighted_execution_entropy",
+        "auc": 0.7869970876928055
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "per_test_execution_entropy",
+        "auc": 0.7752197713299536
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "semantic_variation_ratio",
+        "auc": 0.778175897961385
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "public_outcome_entropy",
+        "auc": 0.46269280552259734
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "semantic_distance_entropy",
+        "auc": 0.7751051666486894
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "density_sensitive_distance_entropy",
+        "auc": 0.7677064232553122
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "kernel_language_entropy",
+        "auc": 0.7816342627548268
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "lexical_kernel_entropy",
+        "auc": 0.6326852550965376
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "semantic_density_uncertainty",
+        "auc": 0.7781084834429943
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "eigenscore",
+        "auc": 0.6168866627116816
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "hidden_kernel_entropy",
+        "auc": 0.6056149552367598
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "hidden_dispersion",
+        "auc": 0.6130271815338151
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "execution_renyi2_kernel_entropy",
+        "auc": 0.7808758494229318
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "first_functional_set_uncertainty",
+        "auc": 0.8165920612663143
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "soft_nearest_neighbor_execution_uncertainty",
+        "auc": 0.7548167673390141
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "evidential_execution_entropy_adapted",
+        "auc": 0.7615649606299213
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "execution_structural_entropy_adapted",
+        "auc": 0.7755332488404703
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "hidden_renyi2_kernel_entropy",
+        "auc": 0.6026352335238917
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "multiview_kernel_entropy_adapted",
+        "auc": 0.7532123018013159
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "multiview_kernel_disagreement_adapted",
+        "auc": 0.7516550264264912
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "mean_nll_length_debiased",
+        "auc": 0.6609251968503937
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "execution_semantic_entropy_length_debiased",
+        "auc": 0.7295767716535433
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "likelihood_weighted_execution_entropy_length_debiased",
+        "auc": 0.7371137148096214
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "per_test_execution_entropy_length_debiased",
+        "auc": 0.7257071782979182
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "soft_nearest_neighbor_execution_uncertainty_length_debiased",
+        "auc": 0.6915010516664869
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "evidential_execution_entropy_adapted_length_debiased",
+        "auc": 0.713592789343113
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "metric": "execution_structural_entropy_adapted_length_debiased",
+        "auc": 0.6567117894509762
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "mean_generated_tokens",
+        "auc": 0.663364898989899
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "mean_nll",
+        "auc": 0.5894381313131313
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "sar_code_adapted",
+        "auc": 0.6295138888888889
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "ccp_decision_entropy_proxy",
+        "auc": 0.5986931818181818
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "mean_token_entropy",
+        "auc": 0.5944065656565657
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "max_token_entropy",
+        "auc": 0.6940530303030303
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "token_entropy_variance",
+        "auc": 0.6015214646464646
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "mean_margin_uncertainty",
+        "auc": 0.5827020202020202
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "mean_top1_uncertainty",
+        "auc": 0.5864457070707071
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "ast_structural_jsd",
+        "auc": 0.6515088383838383
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "ast_kernel_entropy",
+        "auc": 0.6539520202020203
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "execution_semantic_entropy",
+        "auc": 0.7929640151515152
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "likelihood_weighted_execution_entropy",
+        "auc": 0.7929387626262626
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "per_test_execution_entropy",
+        "auc": 0.7832165404040404
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "semantic_variation_ratio",
+        "auc": 0.791489898989899
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "public_outcome_entropy",
+        "auc": 0.5038794191919191
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "semantic_distance_entropy",
+        "auc": 0.7832102272727273
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "density_sensitive_distance_entropy",
+        "auc": 0.777136994949495
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "kernel_language_entropy",
+        "auc": 0.7936363636363636
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "lexical_kernel_entropy",
+        "auc": 0.6806944444444445
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "semantic_density_uncertainty",
+        "auc": 0.7869633838383838
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "eigenscore",
+        "auc": 0.6303724747474747
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "hidden_kernel_entropy",
+        "auc": 0.6120959595959596
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "hidden_dispersion",
+        "auc": 0.6183459595959596
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "execution_renyi2_kernel_entropy",
+        "auc": 0.7887405303030303
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "first_functional_set_uncertainty",
+        "auc": 0.8237847222222222
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "soft_nearest_neighbor_execution_uncertainty",
+        "auc": 0.7735258838383838
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "evidential_execution_entropy_adapted",
+        "auc": 0.7802146464646464
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "execution_structural_entropy_adapted",
+        "auc": 0.7892361111111111
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "hidden_renyi2_kernel_entropy",
+        "auc": 0.6055555555555555
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "multiview_kernel_entropy_adapted",
+        "auc": 0.7821590909090909
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "multiview_kernel_disagreement_adapted",
+        "auc": 0.7747537878787879
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "mean_nll_length_debiased",
+        "auc": 0.6186868686868687
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "execution_semantic_entropy_length_debiased",
+        "auc": 0.7262563131313131
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "likelihood_weighted_execution_entropy_length_debiased",
+        "auc": 0.7267045454545454
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "per_test_execution_entropy_length_debiased",
+        "auc": 0.7247506313131313
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "soft_nearest_neighbor_execution_uncertainty_length_debiased",
+        "auc": 0.6759406565656566
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "evidential_execution_entropy_adapted_length_debiased",
+        "auc": 0.7083712121212121
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "metric": "execution_structural_entropy_adapted_length_debiased",
+        "auc": 0.6658017676767677
+      }
+    ],
+    "screening": [
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "pass_observations": 14,
+        "residual": 8,
+        "public_failure_auc": null,
+        "conditional_auc": 0.78125,
+        "first_pass_pct": 1.8292682926829267,
+        "selected_pct": 16.463414634146343,
+        "cross_public_share_pct": null
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "pass_observations": 100,
+        "residual": 26,
+        "public_failure_auc": null,
+        "conditional_auc": 0.7663721413721414,
+        "first_pass_pct": 23.170731707317074,
+        "selected_pct": 33.84146341463415,
+        "cross_public_share_pct": null
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "pass_observations": 151,
+        "residual": 34,
+        "public_failure_auc": null,
+        "conditional_auc": 0.5384615384615384,
+        "first_pass_pct": 37.19512195121951,
+        "selected_pct": 55.79268292682927,
+        "cross_public_share_pct": null
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "pass_observations": 176,
+        "residual": 36,
+        "public_failure_auc": null,
+        "conditional_auc": 0.4581349206349206,
+        "first_pass_pct": 44.51219512195122,
+        "selected_pct": 63.109756097560975,
+        "cross_public_share_pct": null
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "pass_observations": 236,
+        "residual": 28,
+        "public_failure_auc": null,
+        "conditional_auc": 0.5794986263736264,
+        "first_pass_pct": 64.63414634146342,
+        "selected_pct": 83.23170731707317,
+        "cross_public_share_pct": null
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "pass_observations": 205,
+        "residual": 55,
+        "public_failure_auc": 0.9287963971389044,
+        "conditional_auc": 0.5870909090909091,
+        "first_pass_pct": 19.875,
+        "selected_pct": 37.875,
+        "cross_public_share_pct": 93.58226371061843
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "pass_observations": 210,
+        "residual": 52,
+        "public_failure_auc": 0.9262511839008243,
+        "conditional_auc": 0.4559396299902629,
+        "first_pass_pct": 21.125,
+        "selected_pct": 42.0,
+        "cross_public_share_pct": 98.30000850846592
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "pass_observations": 252,
+        "residual": 49,
+        "public_failure_auc": 0.9279553526128869,
+        "conditional_auc": 0.5352367548004423,
+        "first_pass_pct": 27.0,
+        "selected_pct": 48.625,
+        "cross_public_share_pct": 97.0622762648734
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "pass_observations": 347,
+        "residual": 64,
+        "public_failure_auc": 0.9215969151116384,
+        "conditional_auc": 0.5211185954063604,
+        "first_pass_pct": 36.5,
+        "selected_pct": 58.62500000000001,
+        "cross_public_share_pct": 97.98879945487842
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "pass_observations": 416,
+        "residual": 71,
+        "public_failure_auc": 0.8984848484848484,
+        "conditional_auc": 0.5412329046744233,
+        "first_pass_pct": 45.0,
+        "selected_pct": 61.5,
+        "cross_public_share_pct": 96.15793321959542
+      }
+    ],
+    "replacement": [
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "endpoint": "normalized",
+        "estimate_pp": 0.9187568814898008,
+        "ci95_pp": [
+          -0.27395923367968933,
+          2.1878426857672686
+        ],
+        "family6_ci_pp": [
+          -0.5830950740566183,
+          2.8505405139818634
+        ]
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "endpoint": "raw",
+        "estimate_pp": -0.0012168645709017658,
+        "ci95_pp": [
+          -0.9130038981427279,
+          0.9356644281830311
+        ],
+        "family6_ci_pp": [
+          -1.2566084054008644,
+          1.2390880738582313
+        ]
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "endpoint": "normalized",
+        "estimate_pp": 2.996645474906345,
+        "ci95_pp": [
+          1.382619288522351,
+          4.823852685856465
+        ],
+        "family6_ci_pp": [
+          0.7280092604672505,
+          5.656081564441396
+        ]
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "endpoint": "raw",
+        "estimate_pp": 1.4155995460343287,
+        "ci95_pp": [
+          0.2148285829394434,
+          2.747820941136843
+        ],
+        "family6_ci_pp": [
+          -0.1892062266269694,
+          3.381910945112242
+        ]
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "endpoint": "normalized",
+        "estimate_pp": 0.6961562799571218,
+        "ci95_pp": [
+          -1.602739926668956,
+          3.747762824936738
+        ],
+        "family6_ci_pp": [
+          -2.4604687787685102,
+          4.834667515078192
+        ]
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "endpoint": "raw",
+        "estimate_pp": 1.2191884364920835,
+        "ci95_pp": [
+          -1.3688977875117274,
+          3.8594160726277233
+        ],
+        "family6_ci_pp": [
+          -2.5059491103422262,
+          4.900100124058207
+        ]
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "endpoint": "normalized",
+        "estimate_pp": 1.1963295941178504,
+        "ci95_pp": [
+          0.3370138130275829,
+          2.034023929319148
+        ],
+        "family6_ci_pp": [
+          0.08491792779136507,
+          2.415623082151895
+        ]
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "endpoint": "raw",
+        "estimate_pp": 0.9043120367249626,
+        "ci95_pp": [
+          0.14957283333445365,
+          1.6911872284161085
+        ],
+        "family6_ci_pp": [
+          -0.05886306814260667,
+          1.9175671285332954
+        ]
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "endpoint": "normalized",
+        "estimate_pp": 0.8860376045240644,
+        "ci95_pp": [
+          -0.40054692386155927,
+          2.051404704720736
+        ],
+        "family6_ci_pp": [
+          -0.7889867875314701,
+          2.4931900694420075
+        ]
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "endpoint": "raw",
+        "estimate_pp": 0.6227814934835808,
+        "ci95_pp": [
+          -0.7179763050038156,
+          1.8299209387048478
+        ],
+        "family6_ci_pp": [
+          -1.0030719042868048,
+          2.1939790468844462
+        ]
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "endpoint": "normalized",
+        "estimate_pp": 0.9629742534154301,
+        "ci95_pp": [
+          -0.436561819764778,
+          2.0609056498597096
+        ],
+        "family6_ci_pp": [
+          -0.905732976072603,
+          2.4499758582175324
+        ]
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "endpoint": "raw",
+        "estimate_pp": 1.0743747163783928,
+        "ci95_pp": [
+          -0.26693413336490385,
+          2.1796676086617395
+        ],
+        "family6_ci_pp": [
+          -0.6612185151485156,
+          2.5830929387019697
+        ]
+      }
+    ],
+    "per_model": [
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "scope": "All",
+        "trials": 328,
+        "successes": 6,
+        "Token": 0.5010351966873706,
+        "Source code": 0.21066252587991718,
+        "Hidden state": 0.3416149068322981,
+        "Execution": 0.6363871635610766,
+        "Multiview": 0.25414078674948243
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "codellama7b",
+        "scope": "Pass",
+        "trials": 14,
+        "successes": 6,
+        "Token": 0.32291666666666663,
+        "Source code": 0.2916666666666667,
+        "Hidden state": 0.20833333333333334,
+        "Execution": 0.6145833333333334,
+        "Multiview": 0.30208333333333337
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "scope": "All",
+        "trials": 328,
+        "successes": 76,
+        "Token": 0.7350668337510442,
+        "Source code": 0.7780388471177945,
+        "Hidden state": 0.6750730994152048,
+        "Execution": 0.8194444444444444,
+        "Multiview": 0.8312708855472013
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "deepseek1.3b",
+        "scope": "Pass",
+        "trials": 100,
+        "successes": 74,
+        "Token": 0.6647609147609148,
+        "Source code": 0.6616424116424117,
+        "Hidden state": 0.6164241164241164,
+        "Execution": 0.7360966735966736,
+        "Multiview": 0.7390852390852392
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "scope": "All",
+        "trials": 328,
+        "successes": 122,
+        "Token": 0.5839865510106637,
+        "Source code": 0.6994668152156613,
+        "Hidden state": 0.6365589686455515,
+        "Execution": 0.7183570746458698,
+        "Multiview": 0.715462358745822
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen3b",
+        "scope": "Pass",
+        "trials": 151,
+        "successes": 117,
+        "Token": 0.4375314228255405,
+        "Source code": 0.5661136249371543,
+        "Hidden state": 0.4553795877325289,
+        "Execution": 0.51596279537456,
+        "Multiview": 0.527526395173454
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "scope": "All",
+        "trials": 328,
+        "successes": 146,
+        "Token": 0.5321955441818456,
+        "Source code": 0.669087761553515,
+        "Hidden state": 0.5893045310853531,
+        "Execution": 0.7257733704651512,
+        "Multiview": 0.7253311756736415
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_base",
+        "scope": "Pass",
+        "trials": 176,
+        "successes": 140,
+        "Token": 0.4493055555555555,
+        "Source code": 0.498015873015873,
+        "Hidden state": 0.4255952380952381,
+        "Execution": 0.45188492063492064,
+        "Multiview": 0.4785714285714286
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "scope": "All",
+        "trials": 328,
+        "successes": 212,
+        "Token": 0.6491541964866623,
+        "Source code": 0.7057173064411191,
+        "Hidden state": 0.6778830513988289,
+        "Execution": 0.7550219583604424,
+        "Multiview": 0.7673023747560181
+      },
+      {
+        "dataset": "HumanEval",
+        "model": "qwen7b_instruct",
+        "scope": "Pass",
+        "trials": 236,
+        "successes": 208,
+        "Token": 0.5351133241758241,
+        "Source code": 0.5745192307692307,
+        "Hidden state": 0.5679086538461539,
+        "Execution": 0.5781679258241759,
+        "Multiview": 0.6361607142857143
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "scope": "All",
+        "trials": 800,
+        "successes": 159,
+        "Token": 0.5368626065797348,
+        "Source code": 0.6621925254368666,
+        "Hidden state": 0.5610779148147058,
+        "Execution": 0.8031819385982987,
+        "Multiview": 0.8101188198471334
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "scope": "Pass",
+        "trials": 205,
+        "successes": 150,
+        "Token": 0.4693333333333333,
+        "Source code": 0.5426666666666666,
+        "Hidden state": 0.4447878787878788,
+        "Execution": 0.5858181818181818,
+        "Multiview": 0.5715151515151515
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "scope": "All",
+        "trials": 800,
+        "successes": 169,
+        "Token": 0.5735096915762525,
+        "Source code": 0.558876208516584,
+        "Hidden state": 0.5590496910136067,
+        "Execution": 0.7225546000994008,
+        "Multiview": 0.698632770374816
+      },
+      {
+        "dataset": "MBPP",
+        "model": "deepseek1.3b",
+        "scope": "Pass",
+        "trials": 210,
+        "successes": 158,
+        "Token": 0.4773612463485881,
+        "Source code": 0.40993184031158714,
+        "Hidden state": 0.5136927945472249,
+        "Execution": 0.4659810126582279,
+        "Multiview": 0.47608325219084713
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "scope": "All",
+        "trials": 800,
+        "successes": 216,
+        "Token": 0.6538281646372399,
+        "Source code": 0.6328798833079655,
+        "Hidden state": 0.6069531646372399,
+        "Execution": 0.7522712138508372,
+        "Multiview": 0.7422152460679858
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen3b",
+        "scope": "Pass",
+        "trials": 252,
+        "successes": 203,
+        "Token": 0.48879059012767667,
+        "Source code": 0.5434301799537549,
+        "Hidden state": 0.4837136825173419,
+        "Execution": 0.5556197848597567,
+        "Multiview": 0.5772092088066754
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "scope": "All",
+        "trials": 800,
+        "successes": 292,
+        "Token": 0.6265033437601122,
+        "Source code": 0.6206821000970769,
+        "Hidden state": 0.6093210683852874,
+        "Execution": 0.7714057949520008,
+        "Multiview": 0.7524336641139036
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_base",
+        "scope": "Pass",
+        "trials": 347,
+        "successes": 283,
+        "Token": 0.43912875441696114,
+        "Source code": 0.5160666961130742,
+        "Hidden state": 0.4588670494699647,
+        "Execution": 0.5042237190812722,
+        "Multiview": 0.5488350265017667
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "scope": "All",
+        "trials": 800,
+        "successes": 360,
+        "Token": 0.6001073232323232,
+        "Source code": 0.6539520202020203,
+        "Hidden state": 0.6152209595959597,
+        "Execution": 0.7817124368686869,
+        "Multiview": 0.7784564393939394
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "scope": "Pass",
+        "trials": 416,
+        "successes": 345,
+        "Token": 0.48083282302510716,
+        "Source code": 0.6079403959991835,
+        "Hidden state": 0.5933047560726679,
+        "Execution": 0.5367830169422332,
+        "Multiview": 0.6052867932231067
+      }
+    ],
+    "family_means": [
+      {
+        "dataset": "HumanEval",
+        "scope": "All",
+        "omitted": null,
+        "Token": 0.6002876644235172,
+        "Source code": 0.6125946512416014,
+        "Hidden state": 0.5840869114754472,
+        "Execution": 0.7309968022953969,
+        "Multiview": 0.6587015162944331
+      },
+      {
+        "dataset": "HumanEval",
+        "scope": "All",
+        "omitted": "codellama7b",
+        "Token": 0.625100781357554,
+        "Source code": 0.7130776825820224,
+        "Hidden state": 0.6447049126362345,
+        "Execution": 0.7546492119789769,
+        "Multiview": 0.7598416986806708
+      },
+      {
+        "dataset": "HumanEval",
+        "scope": "All",
+        "omitted": "deepseek1.3b",
+        "Token": 0.5665928720916356,
+        "Source code": 0.5712336022725532,
+        "Hidden state": 0.561340364490508,
+        "Execution": 0.708884891758135,
+        "Multiview": 0.615559173981241
+      },
+      {
+        "dataset": "HumanEval",
+        "scope": "All",
+        "omitted": "qwen3b",
+        "Token": 0.6043629427767306,
+        "Source code": 0.5908766102480865,
+        "Hidden state": 0.5709688971829212,
+        "Execution": 0.7341567342077786,
+        "Multiview": 0.6445113056815859
+      },
+      {
+        "dataset": "HumanEval",
+        "scope": "All",
+        "omitted": "qwen7b_base",
+        "Token": 0.6173106944839352,
+        "Source code": 0.598471373663623,
+        "Hidden state": 0.5827825065729708,
+        "Execution": 0.7323026602529583,
+        "Multiview": 0.642044101449631
+      },
+      {
+        "dataset": "HumanEval",
+        "scope": "All",
+        "omitted": "qwen7b_instruct",
+        "Token": 0.588071031407731,
+        "Source code": 0.589313987441722,
+        "Hidden state": 0.5606378764946018,
+        "Execution": 0.7249905132791356,
+        "Multiview": 0.6315513016790368
+      },
+      {
+        "dataset": "HumanEval",
+        "scope": "Pass",
+        "omitted": null,
+        "Token": 0.4819255767969003,
+        "Source code": 0.5183915614062673,
+        "Hidden state": 0.4547281858862741,
+        "Execution": 0.5793391297527327,
+        "Multiview": 0.5366854220898338
+      },
+      {
+        "dataset": "HumanEval",
+        "scope": "Pass",
+        "omitted": "codellama7b",
+        "Token": 0.5216778043294588,
+        "Source code": 0.5750727850911674,
+        "Hidden state": 0.5163268990245093,
+        "Execution": 0.5705280788575825,
+        "Multiview": 0.595335944278959
+      },
+      {
+        "dataset": "HumanEval",
+        "scope": "Pass",
+        "omitted": "deepseek1.3b",
+        "Token": 0.4362167423058967,
+        "Source code": 0.4825788488472312,
+        "Hidden state": 0.41430420325181355,
+        "Execution": 0.5401497437917475,
+        "Multiview": 0.48608546784098255
+      },
+      {
+        "dataset": "HumanEval",
+        "scope": "Pass",
+        "omitted": "qwen3b",
+        "Token": 0.4930241152897403,
+        "Source code": 0.5064610455235455,
+        "Hidden state": 0.45456533542471045,
+        "Execution": 0.5951832133472759,
+        "Multiview": 0.5389751788189289
+      },
+      {
+        "dataset": "HumanEval",
+        "scope": "Pass",
+        "omitted": "qwen7b_base",
+        "Token": 0.4900805821072365,
+        "Source code": 0.5234854835038658,
+        "Hidden state": 0.4620114228340331,
+        "Execution": 0.6112026820321858,
+        "Multiview": 0.5512139204694352
+      },
+      {
+        "dataset": "HumanEval",
+        "scope": "Pass",
+        "omitted": "qwen7b_instruct",
+        "Token": 0.46862863995216936,
+        "Source code": 0.5043596440655265,
+        "Hidden state": 0.42643306889630417,
+        "Execution": 0.579631930734872,
+        "Multiview": 0.5118165990408637
+      },
+      {
+        "dataset": "MBPP",
+        "scope": "All",
+        "omitted": null,
+        "Token": 0.5981622259571325,
+        "Source code": 0.6257165475121027,
+        "Hidden state": 0.5903245596893599,
+        "Execution": 0.7662251968738448,
+        "Multiview": 0.7563713879595556
+      },
+      {
+        "dataset": "MBPP",
+        "scope": "All",
+        "omitted": "codellama7b",
+        "Token": 0.613487130801482,
+        "Source code": 0.6165975530309117,
+        "Hidden state": 0.5976362209080235,
+        "Execution": 0.7569860114427314,
+        "Multiview": 0.7429345299876612
+      },
+      {
+        "dataset": "MBPP",
+        "scope": "All",
+        "omitted": "deepseek1.3b",
+        "Token": 0.6043253595523526,
+        "Source code": 0.6424266322609823,
+        "Hidden state": 0.5981432768582982,
+        "Execution": 0.7771428460674559,
+        "Multiview": 0.7708060423557406
+      },
+      {
+        "dataset": "MBPP",
+        "scope": "All",
+        "omitted": "qwen3b",
+        "Token": 0.5842457412871057,
+        "Source code": 0.623925713563137,
+        "Hidden state": 0.5861674084523899,
+        "Execution": 0.7697136926295968,
+        "Multiview": 0.7599104234324481
+      },
+      {
+        "dataset": "MBPP",
+        "scope": "All",
+        "omitted": "qwen7b_base",
+        "Token": 0.5910769465063876,
+        "Source code": 0.6269751593658591,
+        "Hidden state": 0.585575432515378,
+        "Execution": 0.7649300473543059,
+        "Multiview": 0.7573558189209686
+      },
+      {
+        "dataset": "MBPP",
+        "scope": "All",
+        "omitted": "qwen7b_instruct",
+        "Token": 0.5976759516383349,
+        "Source code": 0.6186576793396232,
+        "Hidden state": 0.58410045971271,
+        "Execution": 0.7623533868751343,
+        "Multiview": 0.7508501251009597
+      },
+      {
+        "dataset": "MBPP",
+        "scope": "Pass",
+        "omitted": null,
+        "Token": 0.47108934945033326,
+        "Source code": 0.5240071558088533,
+        "Hidden state": 0.49887323227901564,
+        "Execution": 0.5296851430719344,
+        "Multiview": 0.5557858864475095
+      },
+      {
+        "dataset": "MBPP",
+        "scope": "Pass",
+        "omitted": "codellama7b",
+        "Token": 0.4715283534795833,
+        "Source code": 0.5193422780943999,
+        "Hidden state": 0.5123945706517998,
+        "Execution": 0.5156518833853725,
+        "Multiview": 0.551853570180599
+      },
+      {
+        "dataset": "MBPP",
+        "scope": "Pass",
+        "omitted": "deepseek1.3b",
+        "Token": 0.4695213752257696,
+        "Source code": 0.5525259846831698,
+        "Hidden state": 0.49516834171196333,
+        "Execution": 0.545611175675361,
+        "Multiview": 0.5757115450116751
+      },
+      {
+        "dataset": "MBPP",
+        "scope": "Pass",
+        "omitted": "qwen3b",
+        "Token": 0.4666640392809974,
+        "Source code": 0.5191513997726278,
+        "Hidden state": 0.5026631197194341,
+        "Execution": 0.5232014826249788,
+        "Multiview": 0.550430055857718
+      },
+      {
+        "dataset": "MBPP",
+        "scope": "Pass",
+        "omitted": "qwen7b_base",
+        "Token": 0.47907949820867635,
+        "Source code": 0.525992270732798,
+        "Hidden state": 0.5088747779812783,
+        "Execution": 0.5360504990695999,
+        "Multiview": 0.5575236014339452
+      },
+      {
+        "dataset": "MBPP",
+        "scope": "Pass",
+        "omitted": "qwen7b_instruct",
+        "Token": 0.46865348105663984,
+        "Source code": 0.5030238457612707,
+        "Hidden state": 0.4752653513306026,
+        "Execution": 0.5279106746043596,
+        "Multiview": 0.5434106597536101
+      }
+    ],
+    "mbpp_full_clean": {
+      "codellama7b": [
+        0.8489584866413524,
+        0.8489583333333334
+      ],
+      "deepseek1.3b": [
+        0.7755324037172141,
+        0.7781446218946219
+      ],
+      "qwen3b": [
+        0.7734929921359716,
+        0.7607938157914
+      ],
+      "qwen7b_base": [
+        0.8165920612663143,
+        0.8197131569252658
+      ],
+      "qwen7b_instruct": [
+        0.8237847222222222,
+        0.8224318403115871
+      ]
+    }
+  },
+  "rq2": {
+    "counts": {
+      "initial": 1641,
+      "allocation": 578,
+      "candidate": 47,
+      "gains": 10,
+      "losses": 6,
+      "joint_net": -3,
+      "E": 1665,
+      "E_rescues": 29,
+      "E_harms": 5,
+      "EU": 1669,
+      "EU_rescues": 32,
+      "EU_harms": 4
+    },
+    "unavailable": {
+      "candidates": 90,
+      "pools": 62,
+      "allocation_changes": 8,
+      "candidate_changes": 0,
+      "E_unavailable": 10,
+      "EU_unavailable": 10
+    },
+    "initial_failures": {
+      "lost_to_nll": 188,
+      "no_correct_candidate": 1814,
+      "no_correct_B_survivor": 43,
+      "rescuable": 117,
+      "excluded_by_A": 22
+    },
+    "ci95_pp": [
+      -0.07843137254901962,
+      0.28758169934640526
+    ],
+    "recorded_time": [
+      {
+        "model": "codellama7b",
+        "arm": "E",
+        "missing": 2,
+        "recorded_seconds": 21.996059007011354
+      },
+      {
+        "model": "codellama7b",
+        "arm": "EU",
+        "missing": 1,
+        "recorded_seconds": 21.78106205444783
+      },
+      {
+        "model": "deepseek1.3b",
+        "arm": "E",
+        "missing": 0,
+        "recorded_seconds": 65.18151097279042
+      },
+      {
+        "model": "deepseek1.3b",
+        "arm": "EU",
+        "missing": 2,
+        "recorded_seconds": 62.85228551924229
+      },
+      {
+        "model": "qwen3b",
+        "arm": "E",
+        "missing": 4,
+        "recorded_seconds": 53.64796934276819
+      },
+      {
+        "model": "qwen3b",
+        "arm": "EU",
+        "missing": 1,
+        "recorded_seconds": 91.64342374680564
+      },
+      {
+        "model": "qwen7b_base",
+        "arm": "E",
+        "missing": 2,
+        "recorded_seconds": 39.26647340040654
+      },
+      {
+        "model": "qwen7b_base",
+        "arm": "EU",
+        "missing": 1,
+        "recorded_seconds": 40.03137030592188
+      },
+      {
+        "model": "qwen7b_instruct",
+        "arm": "E",
+        "missing": 1,
+        "recorded_seconds": 53.13983480585739
+      },
+      {
+        "model": "qwen7b_instruct",
+        "arm": "EU",
+        "missing": 2,
+        "recorded_seconds": 32.59883358795196
+      }
+    ],
+    "ranking": [
+      {
+        "model": "codellama7b",
+        "failure_auc": 0.8804483072408862,
+        "rescue_auc": 0.7088859416445623
+      },
+      {
+        "model": "deepseek1.3b",
+        "failure_auc": 0.7965643941862739,
+        "rescue_auc": 0.47644946393254917
+      },
+      {
+        "model": "qwen3b",
+        "failure_auc": 0.7228371666643862,
+        "rescue_auc": 0.43892897301349326
+      },
+      {
+        "model": "qwen7b_base",
+        "failure_auc": 0.6832522686025408,
+        "rescue_auc": 0.37565381829886535
+      },
+      {
+        "model": "qwen7b_instruct",
+        "failure_auc": 0.813437139561707,
+        "rescue_auc": 0.46087606165460837
+      }
+    ],
+    "EU_minus_random_pp": 0.04012132085949848
+  },
+  "rq3": {
+    "delta_pp": {
+      "codellama7b": 13.505747126436782,
+      "qwen3b": 15.804597701149426,
+      "pooled": 14.655172413793101
+    },
+    "ci95_pp": [
+      10.057471264367816,
+      19.683908045977013
+    ]
+  },
+  "rq4": {
+    "online_counts": [
+      {
+        "cohort": "disjoint",
+        "model": "codellama7b",
+        "action": "counterfactual_recovery",
+        "raw": 4,
+        "normalized": 30
+      },
+      {
+        "cohort": "disjoint",
+        "model": "codellama7b",
+        "action": "latest",
+        "raw": 4,
+        "normalized": 30
+      },
+      {
+        "cohort": "disjoint",
+        "model": "qwen3b",
+        "action": "counterfactual_recovery",
+        "raw": 2,
+        "normalized": 4
+      },
+      {
+        "cohort": "disjoint",
+        "model": "qwen3b",
+        "action": "latest",
+        "raw": 2,
+        "normalized": 4
+      },
+      {
+        "cohort": "fixed",
+        "model": "codellama7b",
+        "action": "counterfactual_recovery",
+        "raw": 12,
+        "normalized": 46
+      },
+      {
+        "cohort": "fixed",
+        "model": "codellama7b",
+        "action": "latest",
+        "raw": 12,
+        "normalized": 44
+      },
+      {
+        "cohort": "fixed",
+        "model": "qwen3b",
+        "action": "counterfactual_recovery",
+        "raw": 8,
+        "normalized": 10
+      },
+      {
+        "cohort": "fixed",
+        "model": "qwen3b",
+        "action": "latest",
+        "raw": 8,
+        "normalized": 10
+      }
+    ],
+    "entropy_minus_latest_pp": 0.25773195876288657,
+    "ci95_pp": [
+      -1.2181056701030926,
+      1.4447897381645058
+    ]
+  },
+  "matched": {
+    "pairs": 2184,
+    "different_line": 196,
+    "different_raw_code": 12,
+    "different_raw_grade": 7
+  },
+  "sensitivity": {
+    "deferral": [
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "mode": "function_complete",
+        "scope": "all",
+        "n": 800,
+        "raw_pct": 4.625,
+        "normalized_pct": 26.375
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "mode": "function_complete",
+        "scope": "clean",
+        "n": 624,
+        "raw_pct": 4.807692307692308,
+        "normalized_pct": 27.403846153846157
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "mode": "statement_assert",
+        "scope": "all",
+        "n": 800,
+        "raw_pct": 2.25,
+        "normalized_pct": 18.5
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "mode": "statement_assert",
+        "scope": "clean",
+        "n": 624,
+        "raw_pct": 2.7243589743589745,
+        "normalized_pct": 19.55128205128205
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "mode": "statement_assert_defer",
+        "scope": "all",
+        "n": 800,
+        "raw_pct": 4.125,
+        "normalized_pct": 27.0
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "mode": "statement_assert_defer",
+        "scope": "clean",
+        "n": 624,
+        "raw_pct": 4.807692307692308,
+        "normalized_pct": 27.724358974358974
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "mode": "statement_assert_observe",
+        "scope": "all",
+        "n": 800,
+        "raw_pct": 4.75,
+        "normalized_pct": 26.25
+      },
+      {
+        "dataset": "MBPP",
+        "model": "codellama7b",
+        "mode": "statement_assert_observe",
+        "scope": "clean",
+        "n": 624,
+        "raw_pct": 5.128205128205128,
+        "normalized_pct": 27.24358974358974
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "mode": "function_complete",
+        "scope": "all",
+        "n": 800,
+        "raw_pct": 47.0,
+        "normalized_pct": 48.875
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "mode": "function_complete",
+        "scope": "clean",
+        "n": 624,
+        "raw_pct": 46.31410256410257,
+        "normalized_pct": 47.91666666666667
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "mode": "statement_assert",
+        "scope": "all",
+        "n": 800,
+        "raw_pct": 24.625,
+        "normalized_pct": 24.625
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "mode": "statement_assert",
+        "scope": "clean",
+        "n": 624,
+        "raw_pct": 23.557692307692307,
+        "normalized_pct": 23.557692307692307
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "mode": "statement_assert_defer",
+        "scope": "all",
+        "n": 800,
+        "raw_pct": 45.0,
+        "normalized_pct": 46.75
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "mode": "statement_assert_defer",
+        "scope": "clean",
+        "n": 624,
+        "raw_pct": 43.75,
+        "normalized_pct": 45.51282051282051
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "mode": "statement_assert_observe",
+        "scope": "all",
+        "n": 800,
+        "raw_pct": 45.625,
+        "normalized_pct": 47.5
+      },
+      {
+        "dataset": "MBPP",
+        "model": "qwen7b_instruct",
+        "mode": "statement_assert_observe",
+        "scope": "clean",
+        "n": 624,
+        "raw_pct": 44.871794871794876,
+        "normalized_pct": 46.47435897435898
+      },
+      {
+        "dataset": "humaneval",
+        "model": "codellama7b",
+        "mode": "function_complete",
+        "scope": "all",
+        "n": 320,
+        "raw_pct": 1.875,
+        "normalized_pct": 30.9375
+      },
+      {
+        "dataset": "humaneval",
+        "model": "codellama7b",
+        "mode": "function_complete",
+        "scope": "clean",
+        "n": 138,
+        "raw_pct": 2.898550724637681,
+        "normalized_pct": 28.26086956521739
+      },
+      {
+        "dataset": "humaneval",
+        "model": "codellama7b",
+        "mode": "statement_assert",
+        "scope": "all",
+        "n": 320,
+        "raw_pct": 1.25,
+        "normalized_pct": 19.375
+      },
+      {
+        "dataset": "humaneval",
+        "model": "codellama7b",
+        "mode": "statement_assert",
+        "scope": "clean",
+        "n": 138,
+        "raw_pct": 2.898550724637681,
+        "normalized_pct": 19.565217391304348
+      },
+      {
+        "dataset": "humaneval",
+        "model": "codellama7b",
+        "mode": "statement_assert_defer",
+        "scope": "all",
+        "n": 320,
+        "raw_pct": 1.875,
+        "normalized_pct": 31.5625
+      },
+      {
+        "dataset": "humaneval",
+        "model": "codellama7b",
+        "mode": "statement_assert_defer",
+        "scope": "clean",
+        "n": 138,
+        "raw_pct": 2.898550724637681,
+        "normalized_pct": 31.15942028985507
+      },
+      {
+        "dataset": "humaneval",
+        "model": "codellama7b",
+        "mode": "statement_assert_observe",
+        "scope": "all",
+        "n": 320,
+        "raw_pct": 1.875,
+        "normalized_pct": 31.874999999999996
+      },
+      {
+        "dataset": "humaneval",
+        "model": "codellama7b",
+        "mode": "statement_assert_observe",
+        "scope": "clean",
+        "n": 138,
+        "raw_pct": 2.898550724637681,
+        "normalized_pct": 28.985507246376812
+      },
+      {
+        "dataset": "humaneval",
+        "model": "qwen7b_instruct",
+        "mode": "function_complete",
+        "scope": "all",
+        "n": 320,
+        "raw_pct": 60.9375,
+        "normalized_pct": 76.5625
+      },
+      {
+        "dataset": "humaneval",
+        "model": "qwen7b_instruct",
+        "mode": "function_complete",
+        "scope": "clean",
+        "n": 138,
+        "raw_pct": 57.2463768115942,
+        "normalized_pct": 76.08695652173914
+      },
+      {
+        "dataset": "humaneval",
+        "model": "qwen7b_instruct",
+        "mode": "statement_assert",
+        "scope": "all",
+        "n": 320,
+        "raw_pct": 16.5625,
+        "normalized_pct": 24.375
+      },
+      {
+        "dataset": "humaneval",
+        "model": "qwen7b_instruct",
+        "mode": "statement_assert",
+        "scope": "clean",
+        "n": 138,
+        "raw_pct": 20.28985507246377,
+        "normalized_pct": 28.985507246376812
+      },
+      {
+        "dataset": "humaneval",
+        "model": "qwen7b_instruct",
+        "mode": "statement_assert_defer",
+        "scope": "all",
+        "n": 320,
+        "raw_pct": 56.25,
+        "normalized_pct": 70.625
+      },
+      {
+        "dataset": "humaneval",
+        "model": "qwen7b_instruct",
+        "mode": "statement_assert_defer",
+        "scope": "clean",
+        "n": 138,
+        "raw_pct": 52.89855072463768,
+        "normalized_pct": 70.28985507246377
+      },
+      {
+        "dataset": "humaneval",
+        "model": "qwen7b_instruct",
+        "mode": "statement_assert_observe",
+        "scope": "all",
+        "n": 320,
+        "raw_pct": 56.56250000000001,
+        "normalized_pct": 71.875
+      },
+      {
+        "dataset": "humaneval",
+        "model": "qwen7b_instruct",
+        "mode": "statement_assert_observe",
+        "scope": "clean",
+        "n": 138,
+        "raw_pct": 52.89855072463768,
+        "normalized_pct": 70.28985507246377
+      }
+    ],
+    "timing": [
+      {
+        "model": "codellama7b",
+        "mode": "function_complete",
+        "tokens": 77.0316091954023,
+        "seconds": 3.3840833333333333
+      },
+      {
+        "model": "codellama7b",
+        "mode": "statement_assert",
+        "tokens": 34.985632183908045,
+        "seconds": 1.271316091954023
+      },
+      {
+        "model": "codellama7b",
+        "mode": "statement_assert_observe",
+        "tokens": 76.10344827586206,
+        "seconds": 3.2228649425287355
+      },
+      {
+        "model": "codellama7b",
+        "mode": "statement_call_only",
+        "tokens": 72.83045977011494,
+        "seconds": 3.0412183908045978
+      },
+      {
+        "model": "qwen3b",
+        "mode": "function_complete",
+        "tokens": 44.833333333333336,
+        "seconds": 1.4819683908045977
+      },
+      {
+        "model": "qwen3b",
+        "mode": "statement_assert",
+        "tokens": 22.948275862068964,
+        "seconds": 0.7319770114942529
+      },
+      {
+        "model": "qwen3b",
+        "mode": "statement_assert_observe",
+        "tokens": 41.497126436781606,
+        "seconds": 1.3512241379310346
+      },
+      {
+        "model": "qwen3b",
+        "mode": "statement_call_only",
+        "tokens": 40.985632183908045,
+        "seconds": 1.3381896551724137
+      }
+    ],
+    "rq4_single_restart_aggregate": {
+      "model": "qwen7b_instruct",
+      "dataset": "humaneval",
+      "pairs": "252",
+      "different_line": "44",
+      "different_raw_code": "0",
+      "different_raw_grade": "0"
+    },
+    "rq4_mbpp_task_ids": {
+      "local": [
+        828,
+        829,
+        834,
+        836,
+        837,
+        842,
+        843,
+        845,
+        847,
+        853,
+        854,
+        860,
+        863,
+        864,
+        865,
+        867,
+        874,
+        875,
+        876,
+        878,
+        881,
+        882,
+        883,
+        884,
+        887,
+        888,
+        892,
+        893,
+        894,
+        896,
+        898,
+        899,
+        902,
+        904,
+        906,
+        909,
+        912,
+        913,
+        914,
+        915,
+        916,
+        918,
+        920,
+        924,
+        929,
+        937,
+        938,
+        939,
+        940,
+        941,
+        945,
+        947,
+        948,
+        949,
+        957,
+        961,
+        966,
+        968,
+        969,
+        972
+      ],
+      "fixed": [
+        6,
+        22,
+        58,
+        70,
+        71,
+        108,
+        127,
+        142,
+        153,
+        163,
+        168,
+        191,
+        266,
+        270,
+        284,
+        296,
+        334,
+        358,
+        367,
+        378,
+        385,
+        386,
+        404,
+        423,
+        430,
+        447,
+        448,
+        450,
+        452,
+        460,
+        465,
+        470,
+        488,
+        489,
+        508,
+        513,
+        516,
+        528,
+        540,
+        560,
+        569,
+        584,
+        585,
+        603,
+        628,
+        630,
+        634,
+        660,
+        697,
+        703,
+        705,
+        710,
+        738,
+        770,
+        792,
+        830,
+        868,
+        873,
+        886,
+        911
+      ],
+      "disjoint": [
+        16,
+        17,
+        28,
+        49,
+        52,
+        56,
+        74,
+        135,
+        162,
+        172,
+        173,
+        190,
+        197,
+        234,
+        239,
+        251,
+        265,
+        277,
+        278,
+        283,
+        313,
+        325,
+        329,
+        331,
+        339,
+        343,
+        348,
+        350,
+        351,
+        411,
+        422,
+        429,
+        438,
+        461,
+        496,
+        505,
+        554,
+        558,
+        570,
+        592,
+        595,
+        601,
+        619,
+        624,
+        644,
+        655,
+        662,
+        677,
+        679,
+        698,
+        707,
+        723,
+        733,
+        739,
+        744,
+        797,
+        820,
+        822,
+        838,
+        934
+      ]
+    }
+  }
+}

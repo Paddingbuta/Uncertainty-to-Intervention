@@ -1,0 +1,9 @@
+model,dataset,pairs,different_line,different_raw_code,different_raw_grade
+qwen7b_instruct,humaneval,252,44,0,0
+codellama7b,MBPP,276,32,0,0
+qwen7b_instruct,MBPP,256,20,0,0
+codellama7b,humaneval,272,4,0,0
+deepseek1.3b,humaneval,272,20,0,0
+deepseek1.3b,MBPP,316,16,4,1
+qwen3b,MBPP,264,36,4,4
+qwen3b,humaneval,276,24,4,2

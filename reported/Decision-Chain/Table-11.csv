@@ -1,0 +1,5 @@
+Model,Dataset,A pass,Resample pass,A minus resample [95% CI],A tokens,Resample tokens
+Base,HumanEval,28.57,41.07,"-12.50 [-22.32, -1.79]",716.9,676.4
+Base,MBPP,36.43,43.57,"-7.14 [-15.71, +1.43]",330.6,290.7
+Instruct,HumanEval,39.83,50.85,"-11.02 [-22.03, +0.00]",708.1,660.7
+Instruct,MBPP,40.00,42.14,"-2.14 [-10.71, +6.43]",696.2,619.5

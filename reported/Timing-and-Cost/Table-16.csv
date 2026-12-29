@@ -1,0 +1,9 @@
+Model,Dataset,Return,Tasks,Pairs,Difference (pp),95% interval
+CodeLlama7B,MBPP,Absent,307,580,3.79,"[1.709, 6.207]"
+CodeLlama7B,MBPP,Present,59,95,-2.11,"[-5.376, 0.000]"
+CodeLlama7B,HumanEval,Absent,130,250,0.80,"[-1.200, 3.200]"
+CodeLlama7B,HumanEval,Present,11,17,0.00,--
+Qwen7B-Inst,MBPP,Absent,293,557,31.60,"[26.353, 36.691]"
+Qwen7B-Inst,MBPP,Present,36,60,-13.33,"[-24.194, -3.772]"
+Qwen7B-Inst,HumanEval,Absent,125,243,53.09,"[45.082, 60.761]"
+Qwen7B-Inst,HumanEval,Present,6,9,-11.11,"[-42.857, 0.000]"

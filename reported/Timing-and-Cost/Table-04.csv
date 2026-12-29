@@ -1,0 +1,9 @@
+Model,Cohort,Grade,Call only,"Assert, observe","Assert, rollback",Function complete
+Qwen7B-Inst,Full,Normalized,71.56,71.56,24.38,78.44
+Qwen7B-Inst,Full,Raw,56.88,56.88,16.56,62.50
+Qwen7B-Inst,Clean,Normalized,73.19,73.19,28.99,80.43
+Qwen7B-Inst,Clean,Raw,53.62,53.62,18.12,59.42
+CodeLlama7B,Full,Normalized,31.56,31.56,15.94,30.63
+CodeLlama7B,Full,Raw,1.88,1.88,0.63,1.88
+CodeLlama7B,Clean,Normalized,34.06,34.06,14.49,32.61
+CodeLlama7B,Clean,Raw,3.62,3.62,0.72,3.62

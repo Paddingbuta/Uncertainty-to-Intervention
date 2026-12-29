@@ -1,0 +1,18 @@
+\section{Complete Detection-Score Catalog}
+\label{sec:metric_catalog}
+The following definitions cover all 39 constructions in the main-paper matrices; the catalog groups them by construction, while the matrices list their display names. They specify the inspected project implementation; method-inspired names do not assert reproduction of the corresponding published method. The original execution-time commit could not be independently recovered for every historical run.
+
+\subsection{Shared notation and implementation conventions}
+Each pool has $m=6$ candidates. Candidate $i$ has $L_i$ replay tokens, next-token distribution $p_{it}$, sampled token $y_{it}$, and token entropy $h_{it}=H(p_{it})$. Here $H(q)=-\sum_jq_j\log_2q_j$; NLL and explicitly written $\ln$ use natural logs. Probability-based rows first summarize tokens within a candidate and then take an equally weighted mean over candidates. They are assigned to the failure label of candidate 1. The generated-token field counts replay tokens after cleanup, including the documented one-token fallback for an empty suffix.
+
+Let $s_i$ be the public execution signature, $n_g$ its exact-group counts, and $q_g=n_g/m$. The distance routine $D(a,b)$ returns the fraction of mismatching components when either string contains the signature separator \texttt{|}. Otherwise it returns normalized character edit distance for strings of at most 256 characters, and one minus Python \texttt{SequenceMatcher} similarity on whitespace tokens for longer strings. Equal strings have distance zero; one empty string has distance one. The same routine is reused for whitespace-normalized source text, including its separator branch. Thus its lexical distance is an implementation convention, not a pure edit metric on every program.
+
+For a distance matrix $D$, define $K_{ij}=\exp[-D_{ij}^2/(2b^2)]$ and $d_i=m^{-1}\sum_jK_{ij}$, including self-similarity. The bandwidth is $b=0.35$ for execution, lexical, and AST views, and $b=0.2$ for hidden states. Write $V(K)$ for Shannon entropy of the eigenvalues of the symmetrized $K/\operatorname{tr}K$, after clipping negative eigenvalues to zero and renormalizing. This numerical operation does not prove that the original distance kernel is positive semidefinite. Write $R_2(K)=-\log_2\operatorname{tr}[(K/\operatorname{tr}K)^2]$; this implementation does not apply eigenvalue clipping to $R_2$. Numerical floors use $\epsilon=10^{-12}$.
+
+AST features count node types, normalized identifier occurrences, constant types, and operator types. Identifier names and arguments are renamed in encounter order. A syntax error receives a single SyntaxError feature. Pairwise AST distances are base-2 Jensen--Shannon divergences of normalized feature histograms. Each hidden vector is the mean last-layer state over replay tokens, normalized to unit length and saved to six decimal places. Hidden distance is $D^H_{ij}=(1-\cos(e_i,e_j))/2$, clipped to $[0,1]$ with diagonal zero. AST and lexical views use the full prompt plus retained completion.
+
+\subsection{Token and syntax measures (rows 1--11)}
+
+
+
+Rows 1--11, 20, 22--24, and 30 use model outputs, code, or hidden states without public execution. Execution rows use public inputs; row 16 additionally uses expected public outcomes, row 13 also uses likelihood, and rows 31--32 combine all views. Length adjustment inherits the information requirements of its base score. None of these formulas uses held-out correctness labels. The catalog contains related transformations and diagnostics; its 39 rows are not 39 independent published algorithms.

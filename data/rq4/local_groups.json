@@ -1,0 +1,2143 @@
+{
+  "budgets": [
+    2,
+    4
+  ],
+  "group_summaries": {
+    "uq_MBPP_s20261050_codellama7b_statement_call_only_cfprobe2_cap5": {
+      "different_action_events": 206,
+      "events": 223,
+      "legacy_pass": 9,
+      "mean_main_tokens": 129.1,
+      "mean_probe_tokens": 1563.4833333333333,
+      "mean_wall_seconds": 26.54215,
+      "methods": {
+        "adaptive": {
+          "events_scored": 223,
+          "heldout_recovery": 0.074,
+          "oracle_regret": 0.098
+        },
+        "back_1": {
+          "events_scored": 223,
+          "heldout_recovery": 0.064,
+          "oracle_regret": 0.108
+        },
+        "back_3": {
+          "events_scored": 223,
+          "heldout_recovery": 0.068,
+          "oracle_regret": 0.10400000000000001
+        },
+        "behavior_entropy": {
+          "events_scored": 223,
+          "heldout_recovery": 0.078,
+          "oracle_regret": 0.094
+        },
+        "change_point": {
+          "events_scored": 223,
+          "heldout_recovery": 0.076,
+          "oracle_regret": 0.096
+        },
+        "counterfactual_recovery": {
+          "events_scored": 223,
+          "heldout_recovery": 0.074,
+          "oracle_regret": 0.098
+        },
+        "latest": {
+          "events_scored": 223,
+          "heldout_recovery": 0.078,
+          "oracle_regret": 0.094
+        },
+        "max_entropy": {
+          "events_scored": 223,
+          "heldout_recovery": 0.082,
+          "oracle_regret": 0.09000000000000001
+        }
+      },
+      "model": "codellama7b",
+      "multi_candidate_tasks": 49,
+      "probe_samples": 2,
+      "raw_pass": 4,
+      "seed": 20261050,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261050_codellama7b_statement_call_only_cfprobe4_cap5": {
+      "different_action_events": 198,
+      "events": 213,
+      "legacy_pass": 9,
+      "mean_main_tokens": 133.53333333333333,
+      "mean_probe_tokens": 2954.4166666666665,
+      "mean_wall_seconds": 26.601316666666666,
+      "methods": {
+        "adaptive": {
+          "events_scored": 213,
+          "heldout_recovery": 0.103,
+          "oracle_regret": 0.127
+        },
+        "back_1": {
+          "events_scored": 213,
+          "heldout_recovery": 0.092,
+          "oracle_regret": 0.138
+        },
+        "back_3": {
+          "events_scored": 213,
+          "heldout_recovery": 0.136,
+          "oracle_regret": 0.094
+        },
+        "behavior_entropy": {
+          "events_scored": 213,
+          "heldout_recovery": 0.102,
+          "oracle_regret": 0.128
+        },
+        "change_point": {
+          "events_scored": 213,
+          "heldout_recovery": 0.111,
+          "oracle_regret": 0.119
+        },
+        "counterfactual_recovery": {
+          "events_scored": 213,
+          "heldout_recovery": 0.13,
+          "oracle_regret": 0.1
+        },
+        "latest": {
+          "events_scored": 213,
+          "heldout_recovery": 0.103,
+          "oracle_regret": 0.127
+        },
+        "max_entropy": {
+          "events_scored": 213,
+          "heldout_recovery": 0.145,
+          "oracle_regret": 0.085
+        }
+      },
+      "model": "codellama7b",
+      "multi_candidate_tasks": 49,
+      "probe_samples": 4,
+      "raw_pass": 4,
+      "seed": 20261050,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261050_deepseek1.3b_statement_call_only_cfprobe2_cap5": {
+      "different_action_events": 167,
+      "events": 180,
+      "legacy_pass": 16,
+      "mean_main_tokens": 127.16666666666667,
+      "mean_probe_tokens": 1264.3166666666666,
+      "mean_wall_seconds": 17.4293,
+      "methods": {
+        "adaptive": {
+          "events_scored": 180,
+          "heldout_recovery": 0.13798449612403102,
+          "oracle_regret": 0.11705426356589148
+        },
+        "back_1": {
+          "events_scored": 180,
+          "heldout_recovery": 0.13023255813953488,
+          "oracle_regret": 0.1248062015503876
+        },
+        "back_3": {
+          "events_scored": 180,
+          "heldout_recovery": 0.10155038759689923,
+          "oracle_regret": 0.15348837209302327
+        },
+        "behavior_entropy": {
+          "events_scored": 180,
+          "heldout_recovery": 0.1325581395348837,
+          "oracle_regret": 0.12248062015503876
+        },
+        "change_point": {
+          "events_scored": 180,
+          "heldout_recovery": 0.12325581395348838,
+          "oracle_regret": 0.13178294573643412
+        },
+        "counterfactual_recovery": {
+          "events_scored": 180,
+          "heldout_recovery": 0.13798449612403102,
+          "oracle_regret": 0.11705426356589148
+        },
+        "latest": {
+          "events_scored": 180,
+          "heldout_recovery": 0.1325581395348837,
+          "oracle_regret": 0.12248062015503876
+        },
+        "max_entropy": {
+          "events_scored": 180,
+          "heldout_recovery": 0.087984496124031,
+          "oracle_regret": 0.16705426356589148
+        }
+      },
+      "model": "deepseek1.3b",
+      "multi_candidate_tasks": 43,
+      "probe_samples": 2,
+      "raw_pass": 10,
+      "seed": 20261050,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261050_deepseek1.3b_statement_call_only_cfprobe4_cap5": {
+      "different_action_events": 174,
+      "events": 181,
+      "legacy_pass": 15,
+      "mean_main_tokens": 130.73333333333332,
+      "mean_probe_tokens": 2499.5833333333335,
+      "mean_wall_seconds": 20.336566666666666,
+      "methods": {
+        "adaptive": {
+          "events_scored": 181,
+          "heldout_recovery": 0.17829457364341086,
+          "oracle_regret": 0.08023255813953488
+        },
+        "back_1": {
+          "events_scored": 181,
+          "heldout_recovery": 0.10232558139534884,
+          "oracle_regret": 0.1562015503875969
+        },
+        "back_3": {
+          "events_scored": 181,
+          "heldout_recovery": 0.11705426356589148,
+          "oracle_regret": 0.14147286821705427
+        },
+        "behavior_entropy": {
+          "events_scored": 181,
+          "heldout_recovery": 0.16472868217054262,
+          "oracle_regret": 0.0937984496124031
+        },
+        "change_point": {
+          "events_scored": 181,
+          "heldout_recovery": 0.13372093023255813,
+          "oracle_regret": 0.1248062015503876
+        },
+        "counterfactual_recovery": {
+          "events_scored": 181,
+          "heldout_recovery": 0.14806201550387596,
+          "oracle_regret": 0.11046511627906977
+        },
+        "latest": {
+          "events_scored": 181,
+          "heldout_recovery": 0.1697674418604651,
+          "oracle_regret": 0.08875968992248062
+        },
+        "max_entropy": {
+          "events_scored": 181,
+          "heldout_recovery": 0.16395348837209303,
+          "oracle_regret": 0.09457364341085271
+        }
+      },
+      "model": "deepseek1.3b",
+      "multi_candidate_tasks": 43,
+      "probe_samples": 4,
+      "raw_pass": 9,
+      "seed": 20261050,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261050_qwen3b_statement_call_only_cfprobe2_cap5": {
+      "different_action_events": 122,
+      "events": 202,
+      "legacy_pass": 17,
+      "mean_main_tokens": 93.26666666666667,
+      "mean_probe_tokens": 760.6333333333333,
+      "mean_wall_seconds": 18.701433333333334,
+      "methods": {
+        "adaptive": {
+          "events_scored": 202,
+          "heldout_recovery": 0.2931372549019608,
+          "oracle_regret": 0.11568627450980393
+        },
+        "back_1": {
+          "events_scored": 202,
+          "heldout_recovery": 0.25326797385620914,
+          "oracle_regret": 0.15555555555555556
+        },
+        "back_3": {
+          "events_scored": 202,
+          "heldout_recovery": 0.3062091503267974,
+          "oracle_regret": 0.10261437908496732
+        },
+        "behavior_entropy": {
+          "events_scored": 202,
+          "heldout_recovery": 0.2833333333333333,
+          "oracle_regret": 0.12549019607843137
+        },
+        "change_point": {
+          "events_scored": 202,
+          "heldout_recovery": 0.26372549019607844,
+          "oracle_regret": 0.1450980392156863
+        },
+        "counterfactual_recovery": {
+          "events_scored": 202,
+          "heldout_recovery": 0.2931372549019608,
+          "oracle_regret": 0.11568627450980393
+        },
+        "latest": {
+          "events_scored": 202,
+          "heldout_recovery": 0.2833333333333333,
+          "oracle_regret": 0.12549019607843137
+        },
+        "max_entropy": {
+          "events_scored": 202,
+          "heldout_recovery": 0.28856209150326795,
+          "oracle_regret": 0.12026143790849673
+        }
+      },
+      "model": "qwen3b",
+      "multi_candidate_tasks": 46,
+      "probe_samples": 2,
+      "raw_pass": 13,
+      "seed": 20261050,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261050_qwen3b_statement_call_only_cfprobe4_cap5": {
+      "different_action_events": 142,
+      "events": 201,
+      "legacy_pass": 16,
+      "mean_main_tokens": 96.78333333333333,
+      "mean_probe_tokens": 1406.8166666666666,
+      "mean_wall_seconds": 22.002066666666668,
+      "methods": {
+        "adaptive": {
+          "events_scored": 201,
+          "heldout_recovery": 0.33839869281045754,
+          "oracle_regret": 0.08088235294117647
+        },
+        "back_1": {
+          "events_scored": 201,
+          "heldout_recovery": 0.35081699346405226,
+          "oracle_regret": 0.0684640522875817
+        },
+        "back_3": {
+          "events_scored": 201,
+          "heldout_recovery": 0.31209150326797386,
+          "oracle_regret": 0.10718954248366014
+        },
+        "behavior_entropy": {
+          "events_scored": 201,
+          "heldout_recovery": 0.3277777777777778,
+          "oracle_regret": 0.09150326797385622
+        },
+        "change_point": {
+          "events_scored": 201,
+          "heldout_recovery": 0.31584967320261437,
+          "oracle_regret": 0.10343137254901962
+        },
+        "counterfactual_recovery": {
+          "events_scored": 201,
+          "heldout_recovery": 0.35408496732026146,
+          "oracle_regret": 0.06519607843137255
+        },
+        "latest": {
+          "events_scored": 201,
+          "heldout_recovery": 0.3099673202614379,
+          "oracle_regret": 0.10931372549019608
+        },
+        "max_entropy": {
+          "events_scored": 201,
+          "heldout_recovery": 0.32826797385620915,
+          "oracle_regret": 0.09101307189542483
+        }
+      },
+      "model": "qwen3b",
+      "multi_candidate_tasks": 46,
+      "probe_samples": 4,
+      "raw_pass": 11,
+      "seed": 20261050,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261051_codellama7b_statement_call_only_cfprobe2_cap5": {
+      "different_action_events": 182,
+      "events": 199,
+      "legacy_pass": 15,
+      "mean_main_tokens": 120.95,
+      "mean_probe_tokens": 1407.5166666666667,
+      "mean_wall_seconds": 23.41395,
+      "methods": {
+        "adaptive": {
+          "events_scored": 199,
+          "heldout_recovery": 0.09963768115942029,
+          "oracle_regret": 0.18297101449275363
+        },
+        "back_1": {
+          "events_scored": 199,
+          "heldout_recovery": 0.10615942028985507,
+          "oracle_regret": 0.17644927536231883
+        },
+        "back_3": {
+          "events_scored": 199,
+          "heldout_recovery": 0.11268115942028986,
+          "oracle_regret": 0.16992753623188406
+        },
+        "behavior_entropy": {
+          "events_scored": 199,
+          "heldout_recovery": 0.11376811594202899,
+          "oracle_regret": 0.16884057971014493
+        },
+        "change_point": {
+          "events_scored": 199,
+          "heldout_recovery": 0.09202898550724638,
+          "oracle_regret": 0.19057971014492753
+        },
+        "counterfactual_recovery": {
+          "events_scored": 199,
+          "heldout_recovery": 0.09963768115942029,
+          "oracle_regret": 0.18297101449275363
+        },
+        "latest": {
+          "events_scored": 199,
+          "heldout_recovery": 0.11376811594202899,
+          "oracle_regret": 0.16884057971014493
+        },
+        "max_entropy": {
+          "events_scored": 199,
+          "heldout_recovery": 0.11884057971014493,
+          "oracle_regret": 0.16376811594202897
+        }
+      },
+      "model": "codellama7b",
+      "multi_candidate_tasks": 46,
+      "probe_samples": 2,
+      "raw_pass": 5,
+      "seed": 20261051,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261051_codellama7b_statement_call_only_cfprobe4_cap5": {
+      "different_action_events": 180,
+      "events": 185,
+      "legacy_pass": 15,
+      "mean_main_tokens": 121.65,
+      "mean_probe_tokens": 2606.883333333333,
+      "mean_wall_seconds": 22.980716666666666,
+      "methods": {
+        "adaptive": {
+          "events_scored": 185,
+          "heldout_recovery": 0.12608695652173912,
+          "oracle_regret": 0.10036231884057971
+        },
+        "back_1": {
+          "events_scored": 185,
+          "heldout_recovery": 0.11304347826086956,
+          "oracle_regret": 0.11340579710144928
+        },
+        "back_3": {
+          "events_scored": 185,
+          "heldout_recovery": 0.13405797101449277,
+          "oracle_regret": 0.0923913043478261
+        },
+        "behavior_entropy": {
+          "events_scored": 185,
+          "heldout_recovery": 0.125,
+          "oracle_regret": 0.10144927536231885
+        },
+        "change_point": {
+          "events_scored": 185,
+          "heldout_recovery": 0.11304347826086956,
+          "oracle_regret": 0.11340579710144928
+        },
+        "counterfactual_recovery": {
+          "events_scored": 185,
+          "heldout_recovery": 0.11123188405797102,
+          "oracle_regret": 0.11521739130434783
+        },
+        "latest": {
+          "events_scored": 185,
+          "heldout_recovery": 0.11630434782608695,
+          "oracle_regret": 0.11014492753623188
+        },
+        "max_entropy": {
+          "events_scored": 185,
+          "heldout_recovery": 0.12101449275362319,
+          "oracle_regret": 0.10543478260869565
+        }
+      },
+      "model": "codellama7b",
+      "multi_candidate_tasks": 46,
+      "probe_samples": 4,
+      "raw_pass": 4,
+      "seed": 20261051,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261051_deepseek1.3b_statement_call_only_cfprobe2_cap5": {
+      "different_action_events": 171,
+      "events": 187,
+      "legacy_pass": 14,
+      "mean_main_tokens": 131.13333333333333,
+      "mean_probe_tokens": 1279.6333333333334,
+      "mean_wall_seconds": 18.151516666666666,
+      "methods": {
+        "adaptive": {
+          "events_scored": 187,
+          "heldout_recovery": 0.15612244897959185,
+          "oracle_regret": 0.17687074829931973
+        },
+        "back_1": {
+          "events_scored": 187,
+          "heldout_recovery": 0.15034013605442176,
+          "oracle_regret": 0.1826530612244898
+        },
+        "back_3": {
+          "events_scored": 187,
+          "heldout_recovery": 0.2282312925170068,
+          "oracle_regret": 0.10476190476190476
+        },
+        "behavior_entropy": {
+          "events_scored": 187,
+          "heldout_recovery": 0.1292517006802721,
+          "oracle_regret": 0.20374149659863947
+        },
+        "change_point": {
+          "events_scored": 187,
+          "heldout_recovery": 0.14965986394557823,
+          "oracle_regret": 0.18333333333333335
+        },
+        "counterfactual_recovery": {
+          "events_scored": 187,
+          "heldout_recovery": 0.15612244897959185,
+          "oracle_regret": 0.17687074829931973
+        },
+        "latest": {
+          "events_scored": 187,
+          "heldout_recovery": 0.1292517006802721,
+          "oracle_regret": 0.20374149659863947
+        },
+        "max_entropy": {
+          "events_scored": 187,
+          "heldout_recovery": 0.19319727891156463,
+          "oracle_regret": 0.13979591836734695
+        }
+      },
+      "model": "deepseek1.3b",
+      "multi_candidate_tasks": 48,
+      "probe_samples": 2,
+      "raw_pass": 5,
+      "seed": 20261051,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261051_deepseek1.3b_statement_call_only_cfprobe4_cap5": {
+      "different_action_events": 182,
+      "events": 188,
+      "legacy_pass": 14,
+      "mean_main_tokens": 132.88333333333333,
+      "mean_probe_tokens": 2551.7166666666667,
+      "mean_wall_seconds": 19.1874,
+      "methods": {
+        "adaptive": {
+          "events_scored": 188,
+          "heldout_recovery": 0.12585034013605442,
+          "oracle_regret": 0.1251700680272109
+        },
+        "back_1": {
+          "events_scored": 188,
+          "heldout_recovery": 0.12976190476190477,
+          "oracle_regret": 0.12125850340136055
+        },
+        "back_3": {
+          "events_scored": 188,
+          "heldout_recovery": 0.13707482993197279,
+          "oracle_regret": 0.11394557823129252
+        },
+        "behavior_entropy": {
+          "events_scored": 188,
+          "heldout_recovery": 0.11768707482993197,
+          "oracle_regret": 0.13333333333333333
+        },
+        "change_point": {
+          "events_scored": 188,
+          "heldout_recovery": 0.13214285714285715,
+          "oracle_regret": 0.11887755102040816
+        },
+        "counterfactual_recovery": {
+          "events_scored": 188,
+          "heldout_recovery": 0.1469387755102041,
+          "oracle_regret": 0.10408163265306122
+        },
+        "latest": {
+          "events_scored": 188,
+          "heldout_recovery": 0.1360544217687075,
+          "oracle_regret": 0.11496598639455782
+        },
+        "max_entropy": {
+          "events_scored": 188,
+          "heldout_recovery": 0.15680272108843538,
+          "oracle_regret": 0.09421768707482993
+        }
+      },
+      "model": "deepseek1.3b",
+      "multi_candidate_tasks": 48,
+      "probe_samples": 4,
+      "raw_pass": 6,
+      "seed": 20261051,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261051_qwen3b_statement_call_only_cfprobe2_cap5": {
+      "different_action_events": 139,
+      "events": 219,
+      "legacy_pass": 13,
+      "mean_main_tokens": 107.53333333333333,
+      "mean_probe_tokens": 805.7833333333333,
+      "mean_wall_seconds": 20.491833333333332,
+      "methods": {
+        "adaptive": {
+          "events_scored": 219,
+          "heldout_recovery": 0.28117283950617283,
+          "oracle_regret": 0.12407407407407407
+        },
+        "back_1": {
+          "events_scored": 219,
+          "heldout_recovery": 0.3117283950617284,
+          "oracle_regret": 0.09351851851851851
+        },
+        "back_3": {
+          "events_scored": 219,
+          "heldout_recovery": 0.2814814814814815,
+          "oracle_regret": 0.12376543209876543
+        },
+        "behavior_entropy": {
+          "events_scored": 219,
+          "heldout_recovery": 0.2774691358024691,
+          "oracle_regret": 0.12777777777777777
+        },
+        "change_point": {
+          "events_scored": 219,
+          "heldout_recovery": 0.26635802469135805,
+          "oracle_regret": 0.1388888888888889
+        },
+        "counterfactual_recovery": {
+          "events_scored": 219,
+          "heldout_recovery": 0.28117283950617283,
+          "oracle_regret": 0.12407407407407407
+        },
+        "latest": {
+          "events_scored": 219,
+          "heldout_recovery": 0.2774691358024691,
+          "oracle_regret": 0.12777777777777777
+        },
+        "max_entropy": {
+          "events_scored": 219,
+          "heldout_recovery": 0.33209876543209876,
+          "oracle_regret": 0.07314814814814814
+        }
+      },
+      "model": "qwen3b",
+      "multi_candidate_tasks": 50,
+      "probe_samples": 2,
+      "raw_pass": 8,
+      "seed": 20261051,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261051_qwen3b_statement_call_only_cfprobe4_cap5": {
+      "different_action_events": 162,
+      "events": 218,
+      "legacy_pass": 13,
+      "mean_main_tokens": 107.63333333333334,
+      "mean_probe_tokens": 1563.5833333333333,
+      "mean_wall_seconds": 21.854516666666665,
+      "methods": {
+        "adaptive": {
+          "events_scored": 218,
+          "heldout_recovery": 0.33240740740740743,
+          "oracle_regret": 0.07222222222222223
+        },
+        "back_1": {
+          "events_scored": 218,
+          "heldout_recovery": 0.2895061728395062,
+          "oracle_regret": 0.11512345679012347
+        },
+        "back_3": {
+          "events_scored": 218,
+          "heldout_recovery": 0.2564814814814815,
+          "oracle_regret": 0.14814814814814814
+        },
+        "behavior_entropy": {
+          "events_scored": 218,
+          "heldout_recovery": 0.3080246913580247,
+          "oracle_regret": 0.09660493827160493
+        },
+        "change_point": {
+          "events_scored": 218,
+          "heldout_recovery": 0.28966049382716047,
+          "oracle_regret": 0.11496913580246913
+        },
+        "counterfactual_recovery": {
+          "events_scored": 218,
+          "heldout_recovery": 0.337037037037037,
+          "oracle_regret": 0.06759259259259259
+        },
+        "latest": {
+          "events_scored": 218,
+          "heldout_recovery": 0.30972222222222223,
+          "oracle_regret": 0.09490740740740741
+        },
+        "max_entropy": {
+          "events_scored": 218,
+          "heldout_recovery": 0.31527777777777777,
+          "oracle_regret": 0.08935185185185185
+        }
+      },
+      "model": "qwen3b",
+      "multi_candidate_tasks": 50,
+      "probe_samples": 4,
+      "raw_pass": 8,
+      "seed": 20261051,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261052_codellama7b_statement_call_only_cfprobe2_cap5": {
+      "different_action_events": 173,
+      "events": 185,
+      "legacy_pass": 13,
+      "mean_main_tokens": 119.03333333333333,
+      "mean_probe_tokens": 1300.1333333333334,
+      "mean_wall_seconds": 24.2067,
+      "methods": {
+        "adaptive": {
+          "events_scored": 185,
+          "heldout_recovery": 0.11705426356589148,
+          "oracle_regret": 0.11744186046511627
+        },
+        "back_1": {
+          "events_scored": 185,
+          "heldout_recovery": 0.08255813953488372,
+          "oracle_regret": 0.15193798449612403
+        },
+        "back_3": {
+          "events_scored": 185,
+          "heldout_recovery": 0.1573643410852713,
+          "oracle_regret": 0.07713178294573643
+        },
+        "behavior_entropy": {
+          "events_scored": 185,
+          "heldout_recovery": 0.11085271317829458,
+          "oracle_regret": 0.12364341085271317
+        },
+        "change_point": {
+          "events_scored": 185,
+          "heldout_recovery": 0.10155038759689923,
+          "oracle_regret": 0.13294573643410854
+        },
+        "counterfactual_recovery": {
+          "events_scored": 185,
+          "heldout_recovery": 0.11705426356589148,
+          "oracle_regret": 0.11744186046511627
+        },
+        "latest": {
+          "events_scored": 185,
+          "heldout_recovery": 0.11085271317829458,
+          "oracle_regret": 0.12364341085271317
+        },
+        "max_entropy": {
+          "events_scored": 185,
+          "heldout_recovery": 0.09844961240310078,
+          "oracle_regret": 0.13604651162790699
+        }
+      },
+      "model": "codellama7b",
+      "multi_candidate_tasks": 42,
+      "probe_samples": 2,
+      "raw_pass": 8,
+      "seed": 20261052,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261052_codellama7b_statement_call_only_cfprobe4_cap5": {
+      "different_action_events": 173,
+      "events": 182,
+      "legacy_pass": 15,
+      "mean_main_tokens": 119.98333333333333,
+      "mean_probe_tokens": 2546.95,
+      "mean_wall_seconds": 25.629066666666667,
+      "methods": {
+        "adaptive": {
+          "events_scored": 182,
+          "heldout_recovery": 0.12732558139534883,
+          "oracle_regret": 0.1312015503875969
+        },
+        "back_1": {
+          "events_scored": 182,
+          "heldout_recovery": 0.12209302325581395,
+          "oracle_regret": 0.13643410852713178
+        },
+        "back_3": {
+          "events_scored": 182,
+          "heldout_recovery": 0.15484496124031008,
+          "oracle_regret": 0.10368217054263566
+        },
+        "behavior_entropy": {
+          "events_scored": 182,
+          "heldout_recovery": 0.11317829457364341,
+          "oracle_regret": 0.14534883720930233
+        },
+        "change_point": {
+          "events_scored": 182,
+          "heldout_recovery": 0.11085271317829458,
+          "oracle_regret": 0.14767441860465116
+        },
+        "counterfactual_recovery": {
+          "events_scored": 182,
+          "heldout_recovery": 0.16763565891472867,
+          "oracle_regret": 0.09089147286821705
+        },
+        "latest": {
+          "events_scored": 182,
+          "heldout_recovery": 0.1056201550387597,
+          "oracle_regret": 0.15290697674418605
+        },
+        "max_entropy": {
+          "events_scored": 182,
+          "heldout_recovery": 0.11027131782945737,
+          "oracle_regret": 0.14825581395348839
+        }
+      },
+      "model": "codellama7b",
+      "multi_candidate_tasks": 42,
+      "probe_samples": 4,
+      "raw_pass": 9,
+      "seed": 20261052,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261052_deepseek1.3b_statement_call_only_cfprobe2_cap5": {
+      "different_action_events": 163,
+      "events": 182,
+      "legacy_pass": 12,
+      "mean_main_tokens": 129.05,
+      "mean_probe_tokens": 1231.15,
+      "mean_wall_seconds": 12.941383333333333,
+      "methods": {
+        "adaptive": {
+          "events_scored": 182,
+          "heldout_recovery": 0.08863636363636364,
+          "oracle_regret": 0.11893939393939394
+        },
+        "back_1": {
+          "events_scored": 182,
+          "heldout_recovery": 0.13484848484848486,
+          "oracle_regret": 0.07272727272727272
+        },
+        "back_3": {
+          "events_scored": 182,
+          "heldout_recovery": 0.06136363636363636,
+          "oracle_regret": 0.1462121212121212
+        },
+        "behavior_entropy": {
+          "events_scored": 182,
+          "heldout_recovery": 0.0659090909090909,
+          "oracle_regret": 0.14166666666666666
+        },
+        "change_point": {
+          "events_scored": 182,
+          "heldout_recovery": 0.0659090909090909,
+          "oracle_regret": 0.14166666666666666
+        },
+        "counterfactual_recovery": {
+          "events_scored": 182,
+          "heldout_recovery": 0.08863636363636364,
+          "oracle_regret": 0.11893939393939394
+        },
+        "latest": {
+          "events_scored": 182,
+          "heldout_recovery": 0.0659090909090909,
+          "oracle_regret": 0.14166666666666666
+        },
+        "max_entropy": {
+          "events_scored": 182,
+          "heldout_recovery": 0.05454545454545454,
+          "oracle_regret": 0.15303030303030304
+        }
+      },
+      "model": "deepseek1.3b",
+      "multi_candidate_tasks": 43,
+      "probe_samples": 2,
+      "raw_pass": 7,
+      "seed": 20261052,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261052_deepseek1.3b_statement_call_only_cfprobe4_cap5": {
+      "different_action_events": 173,
+      "events": 178,
+      "legacy_pass": 13,
+      "mean_main_tokens": 132.26666666666668,
+      "mean_probe_tokens": 2424.133333333333,
+      "mean_wall_seconds": 16.325183333333335,
+      "methods": {
+        "adaptive": {
+          "events_scored": 178,
+          "heldout_recovery": 0.13352272727272727,
+          "oracle_regret": 0.11931818181818182
+        },
+        "back_1": {
+          "events_scored": 178,
+          "heldout_recovery": 0.0875,
+          "oracle_regret": 0.1653409090909091
+        },
+        "back_3": {
+          "events_scored": 178,
+          "heldout_recovery": 0.1318181818181818,
+          "oracle_regret": 0.12102272727272727
+        },
+        "behavior_entropy": {
+          "events_scored": 178,
+          "heldout_recovery": 0.12329545454545454,
+          "oracle_regret": 0.12954545454545455
+        },
+        "change_point": {
+          "events_scored": 178,
+          "heldout_recovery": 0.13465909090909092,
+          "oracle_regret": 0.11818181818181818
+        },
+        "counterfactual_recovery": {
+          "events_scored": 178,
+          "heldout_recovery": 0.13125,
+          "oracle_regret": 0.1215909090909091
+        },
+        "latest": {
+          "events_scored": 178,
+          "heldout_recovery": 0.12670454545454546,
+          "oracle_regret": 0.12613636363636363
+        },
+        "max_entropy": {
+          "events_scored": 178,
+          "heldout_recovery": 0.12215909090909091,
+          "oracle_regret": 0.13068181818181818
+        }
+      },
+      "model": "deepseek1.3b",
+      "multi_candidate_tasks": 43,
+      "probe_samples": 4,
+      "raw_pass": 8,
+      "seed": 20261052,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261052_qwen3b_statement_call_only_cfprobe2_cap5": {
+      "different_action_events": 136,
+      "events": 202,
+      "legacy_pass": 18,
+      "mean_main_tokens": 104.38333333333334,
+      "mean_probe_tokens": 807.5,
+      "mean_wall_seconds": 15.115833333333333,
+      "methods": {
+        "adaptive": {
+          "events_scored": 202,
+          "heldout_recovery": 0.37724358974358974,
+          "oracle_regret": 0.16153846153846155
+        },
+        "back_1": {
+          "events_scored": 202,
+          "heldout_recovery": 0.3766025641025641,
+          "oracle_regret": 0.1621794871794872
+        },
+        "back_3": {
+          "events_scored": 202,
+          "heldout_recovery": 0.3647435897435897,
+          "oracle_regret": 0.17403846153846153
+        },
+        "behavior_entropy": {
+          "events_scored": 202,
+          "heldout_recovery": 0.3733974358974359,
+          "oracle_regret": 0.16538461538461538
+        },
+        "change_point": {
+          "events_scored": 202,
+          "heldout_recovery": 0.39326923076923076,
+          "oracle_regret": 0.14551282051282052
+        },
+        "counterfactual_recovery": {
+          "events_scored": 202,
+          "heldout_recovery": 0.37724358974358974,
+          "oracle_regret": 0.16153846153846155
+        },
+        "latest": {
+          "events_scored": 202,
+          "heldout_recovery": 0.3733974358974359,
+          "oracle_regret": 0.16538461538461538
+        },
+        "max_entropy": {
+          "events_scored": 202,
+          "heldout_recovery": 0.3801282051282051,
+          "oracle_regret": 0.15865384615384615
+        }
+      },
+      "model": "qwen3b",
+      "multi_candidate_tasks": 49,
+      "probe_samples": 2,
+      "raw_pass": 14,
+      "seed": 20261052,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261052_qwen3b_statement_call_only_cfprobe4_cap5": {
+      "different_action_events": 146,
+      "events": 198,
+      "legacy_pass": 20,
+      "mean_main_tokens": 107.35,
+      "mean_probe_tokens": 1500.7,
+      "mean_wall_seconds": 16.461166666666667,
+      "methods": {
+        "adaptive": {
+          "events_scored": 198,
+          "heldout_recovery": 0.366025641025641,
+          "oracle_regret": 0.0983974358974359
+        },
+        "back_1": {
+          "events_scored": 198,
+          "heldout_recovery": 0.35705128205128206,
+          "oracle_regret": 0.10737179487179488
+        },
+        "back_3": {
+          "events_scored": 198,
+          "heldout_recovery": 0.3701923076923077,
+          "oracle_regret": 0.09423076923076923
+        },
+        "behavior_entropy": {
+          "events_scored": 198,
+          "heldout_recovery": 0.3317307692307692,
+          "oracle_regret": 0.1326923076923077
+        },
+        "change_point": {
+          "events_scored": 198,
+          "heldout_recovery": 0.3019230769230769,
+          "oracle_regret": 0.1625
+        },
+        "counterfactual_recovery": {
+          "events_scored": 198,
+          "heldout_recovery": 0.3769230769230769,
+          "oracle_regret": 0.0875
+        },
+        "latest": {
+          "events_scored": 198,
+          "heldout_recovery": 0.3346153846153846,
+          "oracle_regret": 0.12980769230769232
+        },
+        "max_entropy": {
+          "events_scored": 198,
+          "heldout_recovery": 0.35865384615384616,
+          "oracle_regret": 0.10576923076923077
+        }
+      },
+      "model": "qwen3b",
+      "multi_candidate_tasks": 49,
+      "probe_samples": 4,
+      "raw_pass": 13,
+      "seed": 20261052,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261053_codellama7b_statement_call_only_cfprobe2_cap5": {
+      "different_action_events": 171,
+      "events": 188,
+      "legacy_pass": 15,
+      "mean_main_tokens": 108.53333333333333,
+      "mean_probe_tokens": 1278.1666666666667,
+      "mean_wall_seconds": 19.888,
+      "methods": {
+        "adaptive": {
+          "events_scored": 188,
+          "heldout_recovery": 0.075,
+          "oracle_regret": 0.1340909090909091
+        },
+        "back_1": {
+          "events_scored": 188,
+          "heldout_recovery": 0.05378787878787879,
+          "oracle_regret": 0.1553030303030303
+        },
+        "back_3": {
+          "events_scored": 188,
+          "heldout_recovery": 0.11136363636363636,
+          "oracle_regret": 0.09772727272727273
+        },
+        "behavior_entropy": {
+          "events_scored": 188,
+          "heldout_recovery": 0.10227272727272728,
+          "oracle_regret": 0.10681818181818183
+        },
+        "change_point": {
+          "events_scored": 188,
+          "heldout_recovery": 0.10681818181818183,
+          "oracle_regret": 0.10227272727272728
+        },
+        "counterfactual_recovery": {
+          "events_scored": 188,
+          "heldout_recovery": 0.075,
+          "oracle_regret": 0.1340909090909091
+        },
+        "latest": {
+          "events_scored": 188,
+          "heldout_recovery": 0.10227272727272728,
+          "oracle_regret": 0.10681818181818183
+        },
+        "max_entropy": {
+          "events_scored": 188,
+          "heldout_recovery": 0.12348484848484849,
+          "oracle_regret": 0.0856060606060606
+        }
+      },
+      "model": "codellama7b",
+      "multi_candidate_tasks": 43,
+      "probe_samples": 2,
+      "raw_pass": 7,
+      "seed": 20261053,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261053_codellama7b_statement_call_only_cfprobe4_cap5": {
+      "different_action_events": 182,
+      "events": 191,
+      "legacy_pass": 15,
+      "mean_main_tokens": 110.61666666666666,
+      "mean_probe_tokens": 2588.45,
+      "mean_wall_seconds": 17.850066666666667,
+      "methods": {
+        "adaptive": {
+          "events_scored": 191,
+          "heldout_recovery": 0.1240530303030303,
+          "oracle_regret": 0.08049242424242424
+        },
+        "back_1": {
+          "events_scored": 191,
+          "heldout_recovery": 0.08106060606060607,
+          "oracle_regret": 0.12348484848484849
+        },
+        "back_3": {
+          "events_scored": 191,
+          "heldout_recovery": 0.10265151515151515,
+          "oracle_regret": 0.1018939393939394
+        },
+        "behavior_entropy": {
+          "events_scored": 191,
+          "heldout_recovery": 0.12443181818181819,
+          "oracle_regret": 0.08011363636363636
+        },
+        "change_point": {
+          "events_scored": 191,
+          "heldout_recovery": 0.10700757575757576,
+          "oracle_regret": 0.09753787878787878
+        },
+        "counterfactual_recovery": {
+          "events_scored": 191,
+          "heldout_recovery": 0.13371212121212123,
+          "oracle_regret": 0.07083333333333333
+        },
+        "latest": {
+          "events_scored": 191,
+          "heldout_recovery": 0.11382575757575758,
+          "oracle_regret": 0.09071969696969696
+        },
+        "max_entropy": {
+          "events_scored": 191,
+          "heldout_recovery": 0.09905303030303031,
+          "oracle_regret": 0.10549242424242425
+        }
+      },
+      "model": "codellama7b",
+      "multi_candidate_tasks": 43,
+      "probe_samples": 4,
+      "raw_pass": 7,
+      "seed": 20261053,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261053_deepseek1.3b_statement_call_only_cfprobe2_cap5": {
+      "different_action_events": 193,
+      "events": 215,
+      "legacy_pass": 10,
+      "mean_main_tokens": 137.35,
+      "mean_probe_tokens": 1448.9,
+      "mean_wall_seconds": 16.320066666666666,
+      "methods": {
+        "adaptive": {
+          "events_scored": 215,
+          "heldout_recovery": 0.09183673469387756,
+          "oracle_regret": 0.11224489795918367
+        },
+        "back_1": {
+          "events_scored": 215,
+          "heldout_recovery": 0.11428571428571428,
+          "oracle_regret": 0.08979591836734695
+        },
+        "back_3": {
+          "events_scored": 215,
+          "heldout_recovery": 0.0673469387755102,
+          "oracle_regret": 0.13673469387755102
+        },
+        "behavior_entropy": {
+          "events_scored": 215,
+          "heldout_recovery": 0.07959183673469387,
+          "oracle_regret": 0.12448979591836735
+        },
+        "change_point": {
+          "events_scored": 215,
+          "heldout_recovery": 0.07142857142857142,
+          "oracle_regret": 0.1326530612244898
+        },
+        "counterfactual_recovery": {
+          "events_scored": 215,
+          "heldout_recovery": 0.09183673469387756,
+          "oracle_regret": 0.11224489795918367
+        },
+        "latest": {
+          "events_scored": 215,
+          "heldout_recovery": 0.07959183673469387,
+          "oracle_regret": 0.12448979591836735
+        },
+        "max_entropy": {
+          "events_scored": 215,
+          "heldout_recovery": 0.10204081632653061,
+          "oracle_regret": 0.10204081632653061
+        }
+      },
+      "model": "deepseek1.3b",
+      "multi_candidate_tasks": 46,
+      "probe_samples": 2,
+      "raw_pass": 8,
+      "seed": 20261053,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261053_deepseek1.3b_statement_call_only_cfprobe4_cap5": {
+      "different_action_events": 188,
+      "events": 207,
+      "legacy_pass": 12,
+      "mean_main_tokens": 136.88333333333333,
+      "mean_probe_tokens": 2762.766666666667,
+      "mean_wall_seconds": 15.9542,
+      "methods": {
+        "adaptive": {
+          "events_scored": 207,
+          "heldout_recovery": 0.0782312925170068,
+          "oracle_regret": 0.058503401360544216
+        },
+        "back_1": {
+          "events_scored": 207,
+          "heldout_recovery": 0.06904761904761905,
+          "oracle_regret": 0.06768707482993197
+        },
+        "back_3": {
+          "events_scored": 207,
+          "heldout_recovery": 0.08027210884353742,
+          "oracle_regret": 0.05646258503401361
+        },
+        "behavior_entropy": {
+          "events_scored": 207,
+          "heldout_recovery": 0.08231292517006802,
+          "oracle_regret": 0.05442176870748299
+        },
+        "change_point": {
+          "events_scored": 207,
+          "heldout_recovery": 0.0673469387755102,
+          "oracle_regret": 0.06938775510204082
+        },
+        "counterfactual_recovery": {
+          "events_scored": 207,
+          "heldout_recovery": 0.0870748299319728,
+          "oracle_regret": 0.04965986394557823
+        },
+        "latest": {
+          "events_scored": 207,
+          "heldout_recovery": 0.0761904761904762,
+          "oracle_regret": 0.06054421768707483
+        },
+        "max_entropy": {
+          "events_scored": 207,
+          "heldout_recovery": 0.08095238095238096,
+          "oracle_regret": 0.055782312925170066
+        }
+      },
+      "model": "deepseek1.3b",
+      "multi_candidate_tasks": 46,
+      "probe_samples": 4,
+      "raw_pass": 9,
+      "seed": 20261053,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261053_qwen3b_statement_call_only_cfprobe2_cap5": {
+      "different_action_events": 131,
+      "events": 213,
+      "legacy_pass": 15,
+      "mean_main_tokens": 99.2,
+      "mean_probe_tokens": 765.0,
+      "mean_wall_seconds": 15.434099999999999,
+      "methods": {
+        "adaptive": {
+          "events_scored": 213,
+          "heldout_recovery": 0.284640522875817,
+          "oracle_regret": 0.09509803921568627
+        },
+        "back_1": {
+          "events_scored": 213,
+          "heldout_recovery": 0.22156862745098038,
+          "oracle_regret": 0.15816993464052287
+        },
+        "back_3": {
+          "events_scored": 213,
+          "heldout_recovery": 0.28431372549019607,
+          "oracle_regret": 0.09542483660130718
+        },
+        "behavior_entropy": {
+          "events_scored": 213,
+          "heldout_recovery": 0.2169934640522876,
+          "oracle_regret": 0.1627450980392157
+        },
+        "change_point": {
+          "events_scored": 213,
+          "heldout_recovery": 0.22483660130718955,
+          "oracle_regret": 0.15490196078431373
+        },
+        "counterfactual_recovery": {
+          "events_scored": 213,
+          "heldout_recovery": 0.284640522875817,
+          "oracle_regret": 0.09509803921568627
+        },
+        "latest": {
+          "events_scored": 213,
+          "heldout_recovery": 0.2169934640522876,
+          "oracle_regret": 0.1627450980392157
+        },
+        "max_entropy": {
+          "events_scored": 213,
+          "heldout_recovery": 0.2326797385620915,
+          "oracle_regret": 0.14705882352941177
+        }
+      },
+      "model": "qwen3b",
+      "multi_candidate_tasks": 48,
+      "probe_samples": 2,
+      "raw_pass": 9,
+      "seed": 20261053,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261053_qwen3b_statement_call_only_cfprobe4_cap5": {
+      "different_action_events": 148,
+      "events": 209,
+      "legacy_pass": 14,
+      "mean_main_tokens": 102.43333333333334,
+      "mean_probe_tokens": 1517.45,
+      "mean_wall_seconds": 17.56345,
+      "methods": {
+        "adaptive": {
+          "events_scored": 209,
+          "heldout_recovery": 0.3058823529411765,
+          "oracle_regret": 0.06601307189542484
+        },
+        "back_1": {
+          "events_scored": 209,
+          "heldout_recovery": 0.24215686274509804,
+          "oracle_regret": 0.12973856209150328
+        },
+        "back_3": {
+          "events_scored": 209,
+          "heldout_recovery": 0.29869281045751633,
+          "oracle_regret": 0.07320261437908497
+        },
+        "behavior_entropy": {
+          "events_scored": 209,
+          "heldout_recovery": 0.23709150326797385,
+          "oracle_regret": 0.13480392156862744
+        },
+        "change_point": {
+          "events_scored": 209,
+          "heldout_recovery": 0.23823529411764707,
+          "oracle_regret": 0.13366013071895425
+        },
+        "counterfactual_recovery": {
+          "events_scored": 209,
+          "heldout_recovery": 0.31470588235294117,
+          "oracle_regret": 0.057189542483660136
+        },
+        "latest": {
+          "events_scored": 209,
+          "heldout_recovery": 0.22941176470588234,
+          "oracle_regret": 0.14248366013071895
+        },
+        "max_entropy": {
+          "events_scored": 209,
+          "heldout_recovery": 0.24934640522875817,
+          "oracle_regret": 0.12254901960784313
+        }
+      },
+      "model": "qwen3b",
+      "multi_candidate_tasks": 48,
+      "probe_samples": 4,
+      "raw_pass": 8,
+      "seed": 20261053,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261054_codellama7b_statement_call_only_cfprobe2_cap5": {
+      "different_action_events": 180,
+      "events": 195,
+      "legacy_pass": 16,
+      "mean_main_tokens": 110.43333333333334,
+      "mean_probe_tokens": 1343.1833333333334,
+      "mean_wall_seconds": 17.632816666666667,
+      "methods": {
+        "adaptive": {
+          "events_scored": 195,
+          "heldout_recovery": 0.09777777777777778,
+          "oracle_regret": 0.14777777777777779
+        },
+        "back_1": {
+          "events_scored": 195,
+          "heldout_recovery": 0.10777777777777778,
+          "oracle_regret": 0.13777777777777778
+        },
+        "back_3": {
+          "events_scored": 195,
+          "heldout_recovery": 0.1411111111111111,
+          "oracle_regret": 0.10444444444444445
+        },
+        "behavior_entropy": {
+          "events_scored": 195,
+          "heldout_recovery": 0.12222222222222222,
+          "oracle_regret": 0.12333333333333334
+        },
+        "change_point": {
+          "events_scored": 195,
+          "heldout_recovery": 0.12666666666666668,
+          "oracle_regret": 0.11888888888888889
+        },
+        "counterfactual_recovery": {
+          "events_scored": 195,
+          "heldout_recovery": 0.09777777777777778,
+          "oracle_regret": 0.14777777777777779
+        },
+        "latest": {
+          "events_scored": 195,
+          "heldout_recovery": 0.12222222222222222,
+          "oracle_regret": 0.12333333333333334
+        },
+        "max_entropy": {
+          "events_scored": 195,
+          "heldout_recovery": 0.13111111111111112,
+          "oracle_regret": 0.11444444444444445
+        }
+      },
+      "model": "codellama7b",
+      "multi_candidate_tasks": 45,
+      "probe_samples": 2,
+      "raw_pass": 10,
+      "seed": 20261054,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261054_codellama7b_statement_call_only_cfprobe4_cap5": {
+      "different_action_events": 180,
+      "events": 189,
+      "legacy_pass": 16,
+      "mean_main_tokens": 110.68333333333334,
+      "mean_probe_tokens": 2624.1,
+      "mean_wall_seconds": 18.39068333333333,
+      "methods": {
+        "adaptive": {
+          "events_scored": 189,
+          "heldout_recovery": 0.10648148148148148,
+          "oracle_regret": 0.10555555555555556
+        },
+        "back_1": {
+          "events_scored": 189,
+          "heldout_recovery": 0.11592592592592593,
+          "oracle_regret": 0.0961111111111111
+        },
+        "back_3": {
+          "events_scored": 189,
+          "heldout_recovery": 0.13314814814814815,
+          "oracle_regret": 0.07888888888888888
+        },
+        "behavior_entropy": {
+          "events_scored": 189,
+          "heldout_recovery": 0.09203703703703704,
+          "oracle_regret": 0.12
+        },
+        "change_point": {
+          "events_scored": 189,
+          "heldout_recovery": 0.1087037037037037,
+          "oracle_regret": 0.10333333333333333
+        },
+        "counterfactual_recovery": {
+          "events_scored": 189,
+          "heldout_recovery": 0.12314814814814815,
+          "oracle_regret": 0.08888888888888889
+        },
+        "latest": {
+          "events_scored": 189,
+          "heldout_recovery": 0.1087037037037037,
+          "oracle_regret": 0.10333333333333333
+        },
+        "max_entropy": {
+          "events_scored": 189,
+          "heldout_recovery": 0.10314814814814816,
+          "oracle_regret": 0.10888888888888888
+        }
+      },
+      "model": "codellama7b",
+      "multi_candidate_tasks": 45,
+      "probe_samples": 4,
+      "raw_pass": 10,
+      "seed": 20261054,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261054_deepseek1.3b_statement_call_only_cfprobe2_cap5": {
+      "different_action_events": 167,
+      "events": 207,
+      "legacy_pass": 12,
+      "mean_main_tokens": 131.2,
+      "mean_probe_tokens": 1373.0666666666666,
+      "mean_wall_seconds": 13.9649,
+      "methods": {
+        "adaptive": {
+          "events_scored": 207,
+          "heldout_recovery": 0.15978260869565217,
+          "oracle_regret": 0.1108695652173913
+        },
+        "back_1": {
+          "events_scored": 207,
+          "heldout_recovery": 0.13804347826086957,
+          "oracle_regret": 0.13260869565217392
+        },
+        "back_3": {
+          "events_scored": 207,
+          "heldout_recovery": 0.175,
+          "oracle_regret": 0.09565217391304348
+        },
+        "behavior_entropy": {
+          "events_scored": 207,
+          "heldout_recovery": 0.09130434782608696,
+          "oracle_regret": 0.1793478260869565
+        },
+        "change_point": {
+          "events_scored": 207,
+          "heldout_recovery": 0.09782608695652174,
+          "oracle_regret": 0.17282608695652174
+        },
+        "counterfactual_recovery": {
+          "events_scored": 207,
+          "heldout_recovery": 0.15978260869565217,
+          "oracle_regret": 0.1108695652173913
+        },
+        "latest": {
+          "events_scored": 207,
+          "heldout_recovery": 0.09130434782608696,
+          "oracle_regret": 0.1793478260869565
+        },
+        "max_entropy": {
+          "events_scored": 207,
+          "heldout_recovery": 0.10108695652173913,
+          "oracle_regret": 0.16956521739130434
+        }
+      },
+      "model": "deepseek1.3b",
+      "multi_candidate_tasks": 45,
+      "probe_samples": 2,
+      "raw_pass": 8,
+      "seed": 20261054,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261054_deepseek1.3b_statement_call_only_cfprobe4_cap5": {
+      "different_action_events": 186,
+      "events": 202,
+      "legacy_pass": 13,
+      "mean_main_tokens": 132.1,
+      "mean_probe_tokens": 2704.5833333333335,
+      "mean_wall_seconds": 22.574,
+      "methods": {
+        "adaptive": {
+          "events_scored": 202,
+          "heldout_recovery": 0.1141304347826087,
+          "oracle_regret": 0.06141304347826087
+        },
+        "back_1": {
+          "events_scored": 202,
+          "heldout_recovery": 0.0625,
+          "oracle_regret": 0.11304347826086956
+        },
+        "back_3": {
+          "events_scored": 202,
+          "heldout_recovery": 0.09130434782608696,
+          "oracle_regret": 0.08423913043478261
+        },
+        "behavior_entropy": {
+          "events_scored": 202,
+          "heldout_recovery": 0.08152173913043478,
+          "oracle_regret": 0.09402173913043478
+        },
+        "change_point": {
+          "events_scored": 202,
+          "heldout_recovery": 0.09456521739130434,
+          "oracle_regret": 0.08097826086956522
+        },
+        "counterfactual_recovery": {
+          "events_scored": 202,
+          "heldout_recovery": 0.09945652173913043,
+          "oracle_regret": 0.07608695652173914
+        },
+        "latest": {
+          "events_scored": 202,
+          "heldout_recovery": 0.0967391304347826,
+          "oracle_regret": 0.07880434782608696
+        },
+        "max_entropy": {
+          "events_scored": 202,
+          "heldout_recovery": 0.09130434782608696,
+          "oracle_regret": 0.08423913043478261
+        }
+      },
+      "model": "deepseek1.3b",
+      "multi_candidate_tasks": 45,
+      "probe_samples": 4,
+      "raw_pass": 8,
+      "seed": 20261054,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261054_qwen3b_statement_call_only_cfprobe2_cap5": {
+      "different_action_events": 143,
+      "events": 226,
+      "legacy_pass": 17,
+      "mean_main_tokens": 94.9,
+      "mean_probe_tokens": 820.0833333333334,
+      "mean_wall_seconds": 15.633116666666666,
+      "methods": {
+        "adaptive": {
+          "events_scored": 226,
+          "heldout_recovery": 0.32253086419753085,
+          "oracle_regret": 0.06913580246913581
+        },
+        "back_1": {
+          "events_scored": 226,
+          "heldout_recovery": 0.32901234567901233,
+          "oracle_regret": 0.06265432098765432
+        },
+        "back_3": {
+          "events_scored": 226,
+          "heldout_recovery": 0.2938271604938272,
+          "oracle_regret": 0.0978395061728395
+        },
+        "behavior_entropy": {
+          "events_scored": 226,
+          "heldout_recovery": 0.2910493827160494,
+          "oracle_regret": 0.10061728395061728
+        },
+        "change_point": {
+          "events_scored": 226,
+          "heldout_recovery": 0.2953703703703704,
+          "oracle_regret": 0.0962962962962963
+        },
+        "counterfactual_recovery": {
+          "events_scored": 226,
+          "heldout_recovery": 0.32253086419753085,
+          "oracle_regret": 0.06913580246913581
+        },
+        "latest": {
+          "events_scored": 226,
+          "heldout_recovery": 0.2910493827160494,
+          "oracle_regret": 0.10061728395061728
+        },
+        "max_entropy": {
+          "events_scored": 226,
+          "heldout_recovery": 0.3021604938271605,
+          "oracle_regret": 0.08950617283950617
+        }
+      },
+      "model": "qwen3b",
+      "multi_candidate_tasks": 51,
+      "probe_samples": 2,
+      "raw_pass": 8,
+      "seed": 20261054,
+      "tasks": 60
+    },
+    "uq_MBPP_s20261054_qwen3b_statement_call_only_cfprobe4_cap5": {
+      "different_action_events": 172,
+      "events": 225,
+      "legacy_pass": 17,
+      "mean_main_tokens": 96.41666666666667,
+      "mean_probe_tokens": 1618.55,
+      "mean_wall_seconds": 16.789416666666668,
+      "methods": {
+        "adaptive": {
+          "events_scored": 225,
+          "heldout_recovery": 0.3330246913580247,
+          "oracle_regret": 0.05030864197530864
+        },
+        "back_1": {
+          "events_scored": 225,
+          "heldout_recovery": 0.271141975308642,
+          "oracle_regret": 0.11219135802469136
+        },
+        "back_3": {
+          "events_scored": 225,
+          "heldout_recovery": 0.24861111111111112,
+          "oracle_regret": 0.13472222222222222
+        },
+        "behavior_entropy": {
+          "events_scored": 225,
+          "heldout_recovery": 0.2902777777777778,
+          "oracle_regret": 0.09305555555555556
+        },
+        "change_point": {
+          "events_scored": 225,
+          "heldout_recovery": 0.28410493827160493,
+          "oracle_regret": 0.0992283950617284
+        },
+        "counterfactual_recovery": {
+          "events_scored": 225,
+          "heldout_recovery": 0.3314814814814815,
+          "oracle_regret": 0.05185185185185185
+        },
+        "latest": {
+          "events_scored": 225,
+          "heldout_recovery": 0.3029320987654321,
+          "oracle_regret": 0.08040123456790124
+        },
+        "max_entropy": {
+          "events_scored": 225,
+          "heldout_recovery": 0.3055555555555556,
+          "oracle_regret": 0.07777777777777778
+        }
+      },
+      "model": "qwen3b",
+      "multi_candidate_tasks": 51,
+      "probe_samples": 4,
+      "raw_pass": 8,
+      "seed": 20261054,
+      "tasks": 60
+    }
+  },
+  "limitations": [
+    "same task manifest across all five seeds; this estimates seed stability, not task-level external generalization",
+    "at least 11 of 60 tasks overlap with previously accessible MBPP records; full historical manifest unavailable",
+    "bootstrap resamples tasks as clusters; intervals are unadjusted for multiple comparisons",
+    "candidate-level held-out outcomes use only one or two eval suffixes per location; correlations are noisy",
+    "active generation policy is counterfactual_recovery; selector-only event comparisons do not identify each selector's final pass rate"
+  ],
+  "models": [
+    "qwen3b",
+    "deepseek1.3b",
+    "codellama7b"
+  ],
+  "seeds": [
+    20261050,
+    20261051,
+    20261052,
+    20261053,
+    20261054
+  ],
+  "selector_contrasts": {
+    "codellama7b": {
+      "adaptive": {
+        "budget4_minus_2": [
+          0.04096045197740113,
+          0.007627118644067795,
+          0.07532485875706214,
+          59
+        ],
+        "minus_back_3": [
+          -0.019034839924670432,
+          -0.046852636534839925,
+          0.010383709981167609,
+          59
+        ],
+        "minus_latest": [
+          -0.005404896421845573,
+          -0.022019774011299433,
+          0.008107344632768363,
+          59
+        ]
+      },
+      "back_1": {
+        "budget4_minus_2": [
+          0.032749529190207155,
+          0.0011723163841807903,
+          0.06405367231638417,
+          59
+        ],
+        "minus_back_3": [
+          -0.04039077212806026,
+          -0.062339924670433144,
+          -0.01946563088512241,
+          59
+        ],
+        "minus_latest": [
+          -0.026760828625235406,
+          -0.05853813559322034,
+          0.00041431261770244737,
+          59
+        ]
+      },
+      "back_3": {},
+      "behavior_entropy": {
+        "budget4_minus_2": [
+          0.009689265536723163,
+          -0.024872881355932203,
+          0.04449152542372881,
+          59
+        ],
+        "minus_back_3": [
+          -0.013926553672316383,
+          -0.04192090395480226,
+          0.013820621468926554,
+          59
+        ],
+        "minus_latest": [
+          -0.00029661016949152525,
+          -0.007062146892655367,
+          0.005508474576271186,
+          59
+        ]
+      },
+      "change_point": {
+        "budget4_minus_2": [
+          0.014138418079096044,
+          -0.022245762711864406,
+          0.051129943502824855,
+          59
+        ],
+        "minus_back_3": [
+          -0.021927966101694917,
+          -0.04852401129943503,
+          0.004858757062146892,
+          59
+        ],
+        "minus_latest": [
+          -0.008298022598870056,
+          -0.02676553672316384,
+          0.00711864406779661,
+          59
+        ]
+      },
+      "counterfactual_recovery": {
+        "budget4_minus_2": [
+          0.06084745762711864,
+          0.024745762711864402,
+          0.0965677966101695,
+          59
+        ],
+        "minus_back_3": [
+          -0.009091337099811676,
+          -0.03581920903954802,
+          0.02004943502824859,
+          59
+        ],
+        "minus_latest": [
+          0.004538606403013183,
+          -0.0135334274952919,
+          0.020042372881355932,
+          59
+        ]
+      },
+      "latest": {},
+      "max_entropy": {
+        "budget4_minus_2": [
+          0.01831920903954802,
+          -0.019449152542372884,
+          0.05644067796610169,
+          59
+        ],
+        "minus_back_3": [
+          -0.003735875706214689,
+          -0.03023305084745763,
+          0.025112994350282487,
+          59
+        ],
+        "minus_latest": [
+          0.00989406779661017,
+          -0.007048022598870057,
+          0.027040960451977403,
+          59
+        ]
+      }
+    },
+    "deepseek1.3b": {
+      "adaptive": {
+        "budget4_minus_2": [
+          0.00047685185185184967,
+          -0.03527314814814815,
+          0.03662268518518518,
+          60
+        ],
+        "minus_back_3": [
+          0.007247685185185184,
+          -0.014267361111111113,
+          0.030871527777777776,
+          60
+        ],
+        "minus_latest": [
+          0.01615972222222222,
+          0.002548611111111111,
+          0.030685185185185183,
+          60
+        ]
+      },
+      "back_1": {
+        "budget4_minus_2": [
+          -0.05109490740740741,
+          -0.08687037037037038,
+          -0.01704861111111111,
+          60
+        ],
+        "minus_back_3": [
+          -0.005866898148148149,
+          -0.026547453703703705,
+          0.015217592592592592,
+          60
+        ],
+        "minus_latest": [
+          0.0030451388888888893,
+          -0.02091550925925926,
+          0.02806712962962963,
+          60
+        ]
+      },
+      "back_3": {},
+      "behavior_entropy": {
+        "budget4_minus_2": [
+          0.011407407407407406,
+          -0.025699074074074076,
+          0.047706018518518516,
+          60
+        ],
+        "minus_back_3": [
+          -0.014800925925925926,
+          -0.03980671296296296,
+          0.010406249999999999,
+          60
+        ],
+        "minus_latest": [
+          -0.005888888888888889,
+          -0.01672222222222222,
+          0.001777777777777778,
+          60
+        ]
+      },
+      "change_point": {
+        "budget4_minus_2": [
+          0.005224537037037036,
+          -0.03203009259259259,
+          0.0421412037037037,
+          60
+        ],
+        "minus_back_3": [
+          -0.013072916666666667,
+          -0.03308449074074074,
+          0.007783564814814815,
+          60
+        ],
+        "minus_latest": [
+          -0.00416087962962963,
+          -0.017967592592592594,
+          0.010943287037037036,
+          60
+        ]
+      },
+      "counterfactual_recovery": {
+        "budget4_minus_2": [
+          -0.0006273148148148151,
+          -0.03356944444444444,
+          0.034430555555555555,
+          60
+        ],
+        "minus_back_3": [
+          0.006695601851851851,
+          -0.012891203703703703,
+          0.02663310185185185,
+          60
+        ],
+        "minus_latest": [
+          0.01560763888888889,
+          -0.002978009259259259,
+          0.03563425925925926,
+          60
+        ]
+      },
+      "latest": {},
+      "max_entropy": {
+        "budget4_minus_2": [
+          0.01481712962962963,
+          -0.015398148148148149,
+          0.044550925925925924,
+          60
+        ],
+        "minus_back_3": [
+          -0.0026840277777777787,
+          -0.024850694444444446,
+          0.019883101851851853,
+          60
+        ],
+        "minus_latest": [
+          0.006228009259259259,
+          -0.011001157407407407,
+          0.02326388888888889,
+          60
+        ]
+      }
+    },
+    "qwen3b": {
+      "adaptive": {
+        "budget4_minus_2": [
+          0.026071759259259256,
+          -0.004895833333333335,
+          0.05649537037037037,
+          60
+        ],
+        "minus_back_3": [
+          0.02417708333333333,
+          -0.004923611111111111,
+          0.05245138888888889,
+          60
+        ],
+        "minus_latest": [
+          0.03246527777777778,
+          0.015166666666666667,
+          0.052034722222222225,
+          60
+        ]
+      },
+      "back_1": {
+        "budget4_minus_2": [
+          0.009687499999999998,
+          -0.03052777777777778,
+          0.05274768518518518,
+          60
+        ],
+        "minus_back_3": [
+          -0.003454861111111111,
+          -0.03373263888888889,
+          0.024836805555555556,
+          60
+        ],
+        "minus_latest": [
+          0.004833333333333335,
+          -0.015298611111111108,
+          0.023194444444444445,
+          60
+        ]
+      },
+      "back_3": {},
+      "behavior_entropy": {
+        "budget4_minus_2": [
+          0.011474537037037037,
+          -0.016972222222222222,
+          0.040546296296296296,
+          60
+        ],
+        "minus_back_3": [
+          -0.006737268518518518,
+          -0.03528819444444445,
+          0.022187500000000002,
+          60
+        ],
+        "minus_latest": [
+          0.0015509259259259259,
+          -0.008003472222222223,
+          0.010638888888888889,
+          60
+        ]
+      },
+      "change_point": {
+        "budget4_minus_2": [
+          -0.002571759259259259,
+          -0.033888888888888885,
+          0.029296296296296296,
+          60
+        ],
+        "minus_back_3": [
+          -0.013677083333333334,
+          -0.04159375,
+          0.014684027777777778,
+          60
+        ],
+        "minus_latest": [
+          -0.005388888888888888,
+          -0.013138888888888887,
+          0.0017361111111111114,
+          60
+        ]
+      },
+      "counterfactual_recovery": {
+        "budget4_minus_2": [
+          0.03239120370370371,
+          0.00012731481481481453,
+          0.06452314814814815,
+          60
+        ],
+        "minus_back_3": [
+          0.027336805555555555,
+          -0.003322916666666667,
+          0.05611111111111111,
+          60
+        ],
+        "minus_latest": [
+          0.035625000000000004,
+          0.016979166666666667,
+          0.05636111111111111,
+          60
+        ]
+      },
+      "latest": {},
+      "max_entropy": {
+        "budget4_minus_2": [
+          0.0031087962962962957,
+          -0.0261875,
+          0.03393287037037037,
+          60
+        ],
+        "minus_back_3": [
+          0.00923263888888889,
+          -0.015680555555555555,
+          0.035513888888888887,
+          60
+        ],
+        "minus_latest": [
+          0.017520833333333333,
+          0.0015555555555555555,
+          0.03309722222222222,
+          60
+        ]
+      }
+    }
+  },
+  "task_ids": [
+    828,
+    829,
+    834,
+    836,
+    837,
+    842,
+    843,
+    845,
+    847,
+    853,
+    854,
+    860,
+    863,
+    864,
+    865,
+    867,
+    874,
+    875,
+    876,
+    878,
+    881,
+    882,
+    883,
+    884,
+    887,
+    888,
+    892,
+    893,
+    894,
+    896,
+    898,
+    899,
+    902,
+    904,
+    906,
+    909,
+    912,
+    913,
+    914,
+    915,
+    916,
+    918,
+    920,
+    924,
+    929,
+    937,
+    938,
+    939,
+    940,
+    941,
+    945,
+    947,
+    948,
+    949,
+    957,
+    961,
+    966,
+    968,
+    969,
+    972
+  ]
+}

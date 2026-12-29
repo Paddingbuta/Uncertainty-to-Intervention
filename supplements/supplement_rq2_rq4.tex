@@ -1,0 +1,187 @@
+% Load T1 before IEEEtran so XeTeX/Tectonic uses the class fonts during setup.
+\RequirePackage[T1]{fontenc}
+\documentclass[10pt,journal,compsoc,onecolumn]{IEEEtran}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{colortbl}
+\usepackage[nocompress]{cite}
+\usepackage{float}
+\usepackage{balance}
+\usepackage{url}
+\definecolor{TableHeader}{RGB}{228,233,238}
+\definecolor{TableStripe}{RGB}{244,247,249}
+\definecolor{TableRule}{RGB}{72,78,86}
+\title{Supplementary Data: Timing and Cost}
+\author{}
+\raggedbottom
+\setlength{\intextsep}{7pt plus 1pt minus 1pt}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\begin{document}
+\maketitle
+
+\section{Test allocation on BigCodeBench}
+A fixed hash split 1,140 tasks into 340 development and 800 sealed tasks. The reference program failed on 34 sealed tasks with the full tests and on one more after partitioning. For each remaining task, a fixed partition assigned one test method to A and a second to B. The remaining methods graded the submission. Only the evaluator saw these grades on sealed tasks.
+
+We fitted ridge regressions on 1,613 complete pools from 328 development tasks, using an unpenalized intercept, unit penalty and equal total weight per task. E uses 24 features in candidate order. E+U adds five summaries computed from them. Standardization used development rows. Predictions ranked tasks separately for each model, breaking ties by task ID. We froze the rankings before joining the B and held-out outcomes.
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Sealed BigCodeBench held-out pass rate (\%). Exact rates underlying the main article's routing-change figure. Every row has 765 eligible tasks from an 800-task inventory; 35 reference-invalid tasks are excluded by the frozen rule. E and E+U each buy B on 191 tasks per model. Full B buys it on all eligible tasks and is a costlier diagnostic.}
+\label{tab:bigcode_confirmation}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+\rowcolor{TableHeader} \textbf{Model} & \textbf{A only} & \textbf{E} & \textbf{E+U} & \textbf{$\Delta$ (pp)} & \textbf{Full B} \\
+\midrule
+Qwen3B & 51.50 & 51.76 & 51.63 & -0.13 & 54.64 \\
+\rowcolor{TableStripe} DeepSeek1.3B & 29.93 & 30.72 & 30.85 & +0.13 & 33.07 \\
+CodeLlama7B & 24.31 & 24.71 & 24.71 & 0.00 & 25.62 \\
+\rowcolor{TableStripe} Qwen7B-Base & 62.09 & 63.27 & 63.79 & +0.52 & 66.41 \\
+Qwen7B-Inst & 46.67 & 47.19 & 47.19 & 0.00 & 48.63 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\raggedright $\Delta$ denotes E+U minus E.
+\end{table}
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Sealed BigCodeBench diagnostics. Random is the expected held-out pass rate (\%) at the same 191-task B quota. Each policy allocates 1,146 candidate calls per model. Times sum available B measurements. Across models, nine timings are missing for E and seven for E+U.}
+\label{tab:bigcode_cost}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\rowcolor{TableHeader} \textbf{Model} & \textbf{Random (\%)} & \textbf{E (s)} & \textbf{E+U (s)} \\
+\midrule
+Qwen3B & 52.29 & 53.65 & 91.64 \\
+\rowcolor{TableStripe} DeepSeek1.3B & 30.72 & 65.18 & 62.85 \\
+CodeLlama7B & 24.64 & 22.00 & 21.78 \\
+\rowcolor{TableStripe} Qwen7B Base & 63.17 & 39.27 & 40.03 \\
+Qwen7B Instruct & 47.16 & 53.14 & 32.60 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Missing observations and inference}
+For 90 of 22,950 candidates, 75 unresolved timeouts and 15 missing harness results supplied no B or held-out result. We coded these as failures. Both policies selected the same candidate in each of the 62 affected pools. Execution totals exclude missing measurements.
+
+We resampled 765 tasks 10,000 times with all models paired and allocations fixed. The E+U minus E difference was +0.105 pp [$-0.078$, $+0.288$]. Relative to the expected rate under random assignment (probability $191/765$), E differed by $-0.064$ pp [$-0.300$, $+0.184$] and E+U gained +0.040 pp [$-0.202$, $+0.295$].
+
+\subsection{Sensitivity to the selector and predictor}
+The primary interval lies below the prespecified two-point reference. An oracle with the same quota and access to outcomes could gain only 2.431 pp over E, so this reference corresponds to 82.3\% of the available gain.
+
+Giving B to every task reversed 117 initial failures and lost 11 passes. Requiring A, B and the held-out tests jointly changed the E+U minus E contrast to $-0.078$ pp [$-0.314$, $+0.157$]. Skipping the 698 pools with just one A passer and refilling each quota reduced the held-out contrast to one pass (+0.026 pp [$-0.157$, $+0.235$]). With histogram gradient boosting selected by grouped development folds, the held-out differences were $-0.078$ pp in the original candidate order and $-0.026$ pp in canonical order. Both intervals included zero. Across 1,000 task-bootstrap refits, the median overlap with the original purchase sets was about 62\%.
+
+\section{Timing of feedback}
+Of 120 reserved MBPP tasks, four failed reference checks before generation. Each run allowed 384 new tokens and three rollback events at temperature 0.2. We resampled the 116 tasks 10,000 times, retaining all policies, seeds and models within each draw.
+\begin{table}[H]
+\centering
+\small
+\caption{Frozen feedback-timing confirmation on 116 independent MBPP tasks. Each completed model/mode cell contains three seed observations per task (348 runs). The endpoint is normalized-program pass on the archived outcome suite; 27 tasks contain public/outcome assertion overlap. Token and time columns are per run. Within each model, the four modes correspond to Call only, Observe, Roll back and At end in the main article's timing-cost figure.}
+\label{tab:timing}
+\begin{tabular}{llrrr}
+\toprule
+\rowcolor{TableHeader} \textbf{Model} & \textbf{Mode} & \textbf{Normalized pass (\%)} & \textbf{Generated tokens} & \textbf{Seconds} \\ 
+\midrule
+Qwen3B & Partial call only & 31.32 & 41.0 & 1.34 \\
+\rowcolor{TableStripe} Qwen3B & Partial assert, observe & 30.46 & 41.5 & 1.35 \\
+Qwen3B & Partial assert, rollback & 14.66 & 22.9 & 0.73 \\
+\rowcolor{TableStripe} Qwen3B & Function-complete assert & 33.91 & 44.8 & 1.48 \\
+CodeLlama7B & Partial call only & 32.18 & 72.8 & 3.04 \\
+\rowcolor{TableStripe} CodeLlama7B & Partial assert, observe & 32.18 & 76.1 & 3.22 \\
+CodeLlama7B & Partial assert, rollback & 18.68 & 35.0 & 1.27 \\
+\rowcolor{TableStripe} CodeLlama7B & Function-complete assert & 30.75 & 77.0 & 3.38 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[!ht]
+\centering
+\footnotesize
+\caption{RQ3 outcome pass-rate contrasts (percentage points; 95\% task-cluster intervals). Rows 1--3 compare observation with immediate rollback. The last row is function-complete minus call-only. The 89-task column is a post-hoc population sensitivity, not a new confirmation.}
+\label{tab:rq3_integrity}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+\rowcolor{TableHeader} \textbf{Contrast} & \textbf{Full: 116 tasks} & \textbf{Retained: 89 tasks} \\
+\midrule
+Pooled primary & +14.66 [10.06, 19.68] & +13.30 [8.05, 18.73] \\
+\rowcolor{TableStripe} Qwen3B primary & +15.80 [9.48, 22.70] & +11.61 [5.62, 18.35] \\
+CodeLlama primary & +13.51 [8.05, 19.54] & +14.98 [8.61, 22.10] \\
+\rowcolor{TableStripe} Complete--call & +0.57 [-1.01, 2.44] & +0.94 [-0.94, 3.37] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For the HumanEval replication, independent re-execution reproduced the normalized grades when four audit timeouts counted as failures. The grading suite uses the original HumanEval tests.
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Fresh HumanEval timing replication, all four policies and both graded forms. Full = 160 independent tasks; clean = 69 nonoverlapping tasks. Rates are percentages over two seeds per task. Raw grades the stored suffix before controller cleanup.}
+\label{tab:humaneval160_all_modes}
+\begin{tabular}{lllrrrr}
+\toprule
+\textbf{Model} & \textbf{Cohort} & \textbf{Grade} & \textbf{Call only} & \textbf{Assert, observe} & \textbf{Assert, rollback} & \textbf{Function complete} \\
+\midrule
+Qwen7B-Inst & Full & Normalized & 71.56 & 71.56 & 24.38 & 78.44 \\
+\rowcolor{TableStripe} Qwen7B-Inst & Full & Raw & 56.88 & 56.88 & 16.56 & 62.50 \\
+Qwen7B-Inst & Clean & Normalized & 73.19 & 73.19 & 28.99 & 80.43 \\
+\rowcolor{TableStripe} Qwen7B-Inst & Clean & Raw & 53.62 & 53.62 & 18.12 & 59.42 \\
+CodeLlama7B & Full & Normalized & 31.56 & 31.56 & 15.94 & 30.63 \\
+\rowcolor{TableStripe} CodeLlama7B & Full & Raw & 1.88 & 1.88 & 0.63 & 1.88 \\
+CodeLlama7B & Clean & Normalized & 34.06 & 34.06 & 14.49 & 32.61 \\
+\rowcolor{TableStripe} CodeLlama7B & Clean & Raw & 3.62 & 3.62 & 0.72 & 3.62 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{What remained after a failed assertion}
+We saved prefixes before and after rollback on MBPP and HumanEval with Qwen7B Instruct and CodeLlama, two seeds and a twelve-event cap. Of 2,240 paired trajectories, 1,799 shared the same history up to the first partial assertion failure. In 371 pairs, the retained branch appended code without rollback and passed. Its counterpart failed in 305 of these pairs. After test exclusions, 195 of 1,228 matched pairs exhibited this pattern.
+
+\subsection{Delaying the decision}
+Wait checks the assertion again after one more executable statement and rolls back if it still fails. In this separate four-policy run, the budget was 384 tokens and twelve rollback events. Cleanup converted 1,215 failures into passes, all of which crossed the parsing boundary. No raw pass became a failure.
+\begin{table}[H]
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Completed fixed-deferral comparison: raw-program pass rates (percent), two models, two new seeds, 400 MBPP and 160 HumanEval tasks per model, four policies (8,960 independently audited trajectories). Clean denotes the 312-task MBPP or 69-task HumanEval integrity subset. These timing suites differ from the RQ1 suites; HumanEval uses the original hidden tests.}
+\label{tab:deferral_completed}
+\begin{tabular}{llrrrrl}\toprule
+\rowcolor{TableHeader} \textbf{Model} & \textbf{Tasks} & \textbf{Immediate} & \textbf{Observe} & \textbf{At end} & \textbf{Wait} & \textbf{Wait $-$ Observe (pp) [CI]} \\ \midrule
+Qwen7B-Inst & MBPP 400 & 24.63 & 45.63 & 47.00 & 45.00 & -0.63 [-2.00, +0.75] \\
+\rowcolor{TableStripe} Qwen7B-Inst & MBPP 312 clean & 23.56 & 44.87 & 46.31 & 43.75 & -1.12 [-2.88, +0.64] \\
+Qwen7B-Inst & HumanEval 160 & 16.56 & 56.56 & 60.94 & 56.25 & -0.31 [-3.13, +2.50] \\
+\rowcolor{TableStripe} Qwen7B-Inst & HumanEval 69 clean & 20.29 & 52.90 & 57.25 & 52.90 & +0.00 [-4.35, +3.62] \\
+CodeLlama7B & MBPP 400 & 2.25 & 4.75 & 4.63 & 4.13 & -0.63 [-2.00, +0.75] \\
+\rowcolor{TableStripe} CodeLlama7B & MBPP 312 clean & 2.72 & 5.13 & 4.81 & 4.81 & -0.32 [-1.92, +1.28] \\
+CodeLlama7B & HumanEval 160 & 1.25 & 1.88 & 1.88 & 1.88 & +0.00 [-1.25, +1.25] \\
+\rowcolor{TableStripe} CodeLlama7B & HumanEval 69 clean & 2.90 & 2.90 & 2.90 & 2.90 & +0.00 [-2.17, +2.17] \\
+\bottomrule\end{tabular}
+\par\smallskip\raggedright Wait postpones a partial assertion rollback until at least one additional executable AST statement is present. All policies use a 384-token budget and twelve-event limit. Nominal 95\% intervals use 2,000 paired task-bootstrap draws retaining both seeds; these post-hoc contrasts are not multiplicity-adjusted.
+\end{table}
+
+Of 2,240 Observe--Immediate pairs in the deferral study, 1,811 shared the first failure history. We grouped prefixes by the presence of a return statement in the prepared function. For Qwen7B Instruct on MBPP, Observe gained 31.60 pp [26.35, 36.69] on raw code without a return (557 pairs) and lost 13.33 pp [3.77, 24.19] with one (60 pairs). A return statement can lie on an unexecuted path. The Decision Chain supplement evaluates a rule using observed returns.
+
+\section{Cost of probing}
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Exploratory two-to-eight-probe dose comparison. Dose contrasts use 26 paired seed--manifest units per model from the pooled complete groups. Pass rates use the runner's terminal check; tokens are means per task.}
+\label{tab:probe_cost}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+\rowcolor{TableHeader} \textbf{Model} & \textbf{\shortstack{Pass (\%)\\2 $\rightarrow$ 8}} & \textbf{\shortstack{Difference (pp)\\95\% CI}} & \textbf{\shortstack{Probe tokens\\2 $\rightarrow$ 8}} \\
+\midrule
+\addlinespace[3pt]
+Qwen3B & \shortstack{28.01 $\rightarrow$ 29.55} & \shortstack{+1.54\\{[0.13, 3.08]}} & 788 $\rightarrow$ 3,086 \\
+\addlinespace[3pt]
+\rowcolor{TableStripe} DeepSeek1.3B & \shortstack{21.22 $\rightarrow$ 23.59} & \shortstack{+2.37\\{[1.09, 3.97]}} & 1,353 $\rightarrow$ 5,206 \\
+\addlinespace[3pt]
+CodeLlama7B & \shortstack{24.62 $\rightarrow$ 25.90} & \shortstack{+1.28\\{[0.13, 2.31]}} & 1,351 $\rightarrow$ 5,225 \\
+\addlinespace[3pt]
+\bottomrule
+\end{tabular}
+\end{table}
+
+The probe comparison changes total generation cost. The equal-token comparison in the Decision Chain supplement instead charges every probe to the same 768-token allowance as resampling.
+\end{document}

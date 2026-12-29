@@ -1,0 +1,6 @@
+Model,Support full,Support 288,Public fail 288,Selection full (%),Selection 288 (%)
+Qwen3B,0.773,0.761,0.921,48.62,48.09
+DeepSeek1.3B,0.776,0.778,0.920,42.00,44.10
+CodeLlama7B,0.849,0.849,0.918,37.88,39.41
+Qwen7B-Base,0.817,0.820,0.916,58.63,59.20
+Qwen7B-Inst,0.824,0.822,0.890,61.50,59.38

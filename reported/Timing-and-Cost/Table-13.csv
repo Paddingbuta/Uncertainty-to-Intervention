@@ -1,0 +1,17 @@
+Model,Dataset,Policy,Runs,Gains,Parse restored,Losses
+CodeLlama7B,MBPP,At end,800,174,174,0
+CodeLlama7B,MBPP,Immediate,800,130,130,0
+CodeLlama7B,MBPP,Wait,800,183,183,0
+CodeLlama7B,MBPP,Observe,800,172,172,0
+CodeLlama7B,HumanEval,At end,320,93,93,0
+CodeLlama7B,HumanEval,Immediate,320,58,58,0
+CodeLlama7B,HumanEval,Wait,320,95,95,0
+CodeLlama7B,HumanEval,Observe,320,96,96,0
+Qwen7B-Inst,MBPP,At end,800,15,15,0
+Qwen7B-Inst,MBPP,Immediate,800,0,0,0
+Qwen7B-Inst,MBPP,Wait,800,14,14,0
+Qwen7B-Inst,MBPP,Observe,800,15,15,0
+Qwen7B-Inst,HumanEval,At end,320,50,50,0
+Qwen7B-Inst,HumanEval,Immediate,320,25,25,0
+Qwen7B-Inst,HumanEval,Wait,320,46,46,0
+Qwen7B-Inst,HumanEval,Observe,320,49,49,0

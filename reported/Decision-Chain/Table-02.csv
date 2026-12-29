@@ -1,0 +1,5 @@
+Dataset,Model,Event-cap stop difference,Token difference
+HumanEval,CodeLlama7B,"25.12 [16.43, 34.30]",-54.95
+HumanEval,Qwen3B,"20.77 [12.56, 29.47]",-32.12
+MBPP,DeepSeek1.3B,"31.90 [23.56, 40.23]",-43.35
+MBPP,Qwen7B Base,"31.61 [23.85, 39.37]",-12.64

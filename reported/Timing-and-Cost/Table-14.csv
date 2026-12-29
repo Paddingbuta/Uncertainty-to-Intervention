@@ -1,0 +1,7 @@
+Endpoint,Learner/order,E+U minus E (pp),95% interval
+Heldout,Ridge,0.105,"[-0.078, 0.314]"
+Heldout,"HGB, original",-0.078,"[-0.340, 0.183]"
+Heldout,"HGB, canonical",-0.026,"[-0.261, 0.183]"
+Joint,Ridge,-0.078,"[-0.314, 0.157]"
+Joint,"HGB, original",-0.131,"[-0.366, 0.105]"
+Joint,"HGB, canonical",-0.026,"[-0.209, 0.183]"

@@ -1,0 +1,9 @@
+Model,Dataset,Screened,RQ3 eligible,RQ3 ineligible,RQ4 eligible/80,RQ3 runs,RQ4 runs
+Qwen3B,MBPP,400,194,206,66/80,1552,792
+Qwen3B,HumanEval,160,126,34,69/80,1008,828
+DeepSeek1.3B,MBPP,400,375,25,79/80,3000,948
+DeepSeek1.3B,HumanEval,160,121,39,68/80,968,816
+CodeLlama7B,MBPP,400,326,74,69/80,2608,828
+CodeLlama7B,HumanEval,160,133,27,68/80,1064,816
+Qwen7B-Inst,MBPP,400,287,113,64/80,2296,768
+Qwen7B-Inst,HumanEval,160,123,37,63/80,984,756
